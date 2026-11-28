@@ -6,8 +6,8 @@
     "crashed": false
   },
   "auto_collect_google_news.py": {
-    "last_attempt": 1795863041.971731,
-    "returncode": 0,
+    "last_attempt": 1795890706.800952,
+    "returncode": 1,
     "last_success": 1795863042.9878182,
     "crashed": false
   },
@@ -30,15 +30,15 @@
     "crashed": false
   },
   "auto_collect_magazine_rss.py": {
-    "last_attempt": 1795778851.7999241,
+    "last_attempt": 1795890755.2770903,
     "returncode": 0,
-    "last_success": 1795778860.8881218,
+    "last_success": 1795890762.7573252,
     "crashed": false
   },
   "auto_collect_youtube_feeds.py": {
-    "last_attempt": 1795863042.9899254,
+    "last_attempt": 1795890707.8216617,
     "returncode": 0,
-    "last_success": 1795863044.0059717,
+    "last_success": 1795890708.988101,
     "crashed": false
   },
   "check_links.py": {
@@ -48,7 +48,7 @@
     "crashed": false
   },
   "official_evidence.py": {
-    "last_attempt": 1795863044.006993,
+    "last_attempt": 1795890708.9915192,
     "returncode": 1,
     "crashed": false
   },
@@ -59,9 +59,9 @@
     "crashed": false
   },
   "youtube_archive.py": {
-    "last_attempt": 1795778846.721375,
+    "last_attempt": 1795890717.5247445,
     "returncode": 0,
-    "last_success": 1795778851.7986608,
+    "last_success": 1795890755.2759926,
     "crashed": false
   }
 }
