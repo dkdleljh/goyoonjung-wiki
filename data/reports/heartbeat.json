@@ -1,40 +1,40 @@
 {
   "kind": "fast",
   "executor": "github-actions",
-  "started_at": "2026-11-29T21:28:05.785647+00:00",
-  "timestamp": "2026-11-29T21:28:57.394748+00:00",
-  "duration_seconds": 51.61,
+  "started_at": "2026-11-30T02:51:07.200997+00:00",
+  "timestamp": "2026-11-30T02:51:26.991842+00:00",
+  "duration_seconds": 19.79,
   "status": "partial",
   "steps": [
     {
       "name": "auto_collect_google_news.py",
       "returncode": 0,
       "crashed": false,
-      "duration_seconds": 0.92
+      "duration_seconds": 1.32
     },
     {
       "name": "auto_collect_youtube_feeds.py",
       "returncode": 0,
       "crashed": false,
-      "duration_seconds": 0.97
+      "duration_seconds": 0.87
     },
     {
       "name": "official_evidence.py",
       "returncode": 1,
       "crashed": false,
-      "duration_seconds": 8.44
+      "duration_seconds": 6.03
     },
     {
-      "name": "youtube_archive.py",
+      "name": "auto_collect_google_news_sites.py",
       "returncode": 0,
       "crashed": false,
-      "duration_seconds": 35.0
+      "duration_seconds": 1.23
     },
     {
-      "name": "auto_collect_magazine_rss.py",
+      "name": "review_candidates.py",
       "returncode": 0,
       "crashed": false,
-      "duration_seconds": 5.58
+      "duration_seconds": 9.69
     },
     {
       "name": "sync_media_watch_sources.py",
