@@ -290,3 +290,8 @@
 - [배우 시상식인 줄…류승룡·고윤정·김무열까지, 골든디스크 시상자 라인업 '깜짝'](https://www.xportsnews.com/article/2221567) · 엑스포츠뉴스 · 내용은 원문 보도 기준
 - [リュ・スンリョン、キム・ムヨル、ジ・チャンウク、ファン・インヨプ、コ・ユンジョン、『第41回ゴールデンディスク』授賞者として登場 - スポータルコリア](https://jp.sportalkorea.com/news/articleView.html?idxno=48984) · JA_CAST · 내용은 원문 보도 기준
 - [류승룡·김무열·지창욱·황인엽·고윤정, '골디 어워즈' 시상자 출격](https://fnnews.com/news/202611201440321928) · VARIETY_WORK · 내용은 원문 보도 기준
+- [［화보］ “고윤정처럼 우아하게”···디디에 두보, 하이엔드 감도 온라인 출시](https://sports.khan.co.kr/article/202612022253003) · 스포츠경향 · 내용은 원문 보도 기준
+- [［한강로 컷］ 고윤정, 가디건과 플랩백으로 완성한 감각적인 스타일링](https://www.sportsworldi.com/newsView/20261202507076) · 스포츠월드 · 내용은 원문 보도 기준
+- [고윤정, 샤넬 가디건에 플립백·선글라스까지…고급스럽게 편안한 공항패션](https://biz.chosun.com/entertainment/tv/2026/12/02/GA3DIMJSMFSDANTCGRQWCY3EMU?outputType=amp) · Chosunbiz · 내용은 원문 보도 기준
+- [고윤정, 명품백 보다 더 눈길 똥머리에 니트 카디건! 시선올킬 수수한 꾸안꾸 로마 출국룩](https://v.daum.net/v/5oepCjlwgR) · Daum · 내용은 원문 보도 기준
+- [심쿵 유발 풀코스 포즈 고윤정의 다정한 출국길](https://www.starnewskorea.com/media/shorts/24690) · 스타뉴스 · 내용은 원문 보도 기준
