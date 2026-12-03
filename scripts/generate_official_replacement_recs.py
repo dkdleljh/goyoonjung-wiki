@@ -109,7 +109,7 @@ def main() -> int:
             if not official_alts:
                 continue
 
-            items.append((str(p), idx, main_url, official_alts[0], ln.strip()[:180]))
+            items.append((str(p), idx, main_url, official_alts[0], ln.strip()[:180].rstrip()))
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
 

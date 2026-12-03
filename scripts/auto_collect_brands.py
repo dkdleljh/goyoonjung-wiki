@@ -46,7 +46,7 @@ def main() -> int:
             items.append(
                 {
                     "page": path.relative_to(PAGES.parent).as_posix(),
-                    "line": line.strip()[:240],
+                    "line": line.strip()[:240].rstrip(),
                     "urls": urls,
                     "hosts": [host_for_url(url) for url in urls],
                     "grades": [policy.grade_for_url(url) for url in urls],
