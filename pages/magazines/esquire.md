@@ -33,4 +33,6 @@
 - [손석구와고윤정처럼 미대 출신인 셀럽은?](https://www.esquirekorea.co.kr/article/1876898)  _(출처: interviews.md)_
 
 - [‘무빙’ 마지막화 공개 직전! 희수 그 자체인고윤정TMI 12](https://www.esquirekorea.co.kr/article/80691)  _(출처: interviews.md)_
+
+- [변우석·고윤정·라이즈 총출동! '2026 AAA' 라인업 총정리](https://www.esquirekorea.co.kr/article/1914299)  _(출처: interviews.md)_
 <!-- AUTO-CANDIDATES:END -->

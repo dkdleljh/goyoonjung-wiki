@@ -1,11 +1,11 @@
 # Operational Scorecard (auto)
 
-> Updated: 2026-11-22 (Asia/Seoul)
+> Updated: 2026-12-03 (Asia/Seoul)
 
 ## Snapshot
 - pages_total: 124
-- urls_total(markdown): 1073
-- seen_urls(db): 494
+- urls_total(markdown): 1185
+- seen_urls(db): 581
 - allowlist_domains: 105
 - google_news_sites: 40
 - google_news_queries(lines): 20
@@ -29,35 +29,35 @@
 - observability: 100  (status/daily/lint reports)
 - runtime_guards: 100  (file presence only; does not prove deployment)
 
-### C. Content scale heuristic: **76/100**
+### C. Content scale heuristic: **77/100**
 
-- C_current: 76  (actual accumulated scale (grows over time))
+- C_current: 77  (actual accumulated scale (grows over time))
 - C_capacity: 100  (system capacity / coverage potential)
-- urls_total: 1073  (unique Markdown URLs, not independent facts)
-- seen_urls_db: 494  (dedupe DB size)
+- urls_total: 1185  (unique Markdown URLs, not independent facts)
+- seen_urls_db: 581  (dedupe DB size)
 - source_width: 100  (allowlist/sites/queries/yt)
 - work_pages: 17  (pages/works/*.md)
 - i18n: 100  (i18n query support)
 
 ### D. Content quality heuristic: **30/100**
 
-- placeholder: 0  (debt=457)
+- placeholder: 0  (debt=460)
 - link_health: 0  (measured results and report age)
 - lint: 100  (actual findings)
 - provenance: 100  (official vs press vs secondary)
 - coverage_readiness: 0  (official coverage audit)
 
 ## Top URL-heavy pages (top 10)
-- 284: pages/reviewed-news.md
+- 290: pages/reviewed-news.md
+- 218: pages/link-health.md
 - 209: pages/pictorials/editorial.md
-- 129: pages/verification-queue.md
-- 128: pages/youtube-archive.md
+- 130: pages/verification-queue.md
+- 129: pages/youtube-archive.md
 - 123: pages/pictorials/by-year.md
-- 109: pages/candidate-pool.md
+- 110: pages/candidate-pool.md
 - 95: pages/notes/translation-love-filming-locations-google-maps.md
-- 57: pages/interviews.md
-- 56: pages/appearances.md
-- 54: pages/official-platform-watch.md
+- 90: pages/promotion-queue.md
+- 58: pages/interviews.md
 
 ## Notes
 - A and B component values describe tooling presence; B headline uses actual run freshness and outcome.

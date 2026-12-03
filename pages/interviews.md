@@ -698,3 +698,11 @@
 - 링크(원문): https://www.esquirekorea.co.kr/article/80691
 - 상태: 원문 메타데이터 수집
 - id: https://www.esquirekorea.co.kr/article/80691
+
+- 날짜: (페이지 내 표기 확인 필요)
+- 매체: Esquire Korea
+- 구분: 화보/기사(공식 출처)
+- 제목: 변우석·고윤정·라이즈 총출동! '2026 AAA' 라인업 총정리
+- 링크(원문): https://www.esquirekorea.co.kr/article/1914299
+- 상태: 원문 메타데이터 수집
+- id: https://www.esquirekorea.co.kr/article/1914299

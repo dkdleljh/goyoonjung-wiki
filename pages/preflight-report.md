@@ -1,6 +1,6 @@
 # Automation Preflight Report (auto)
 
-> Updated: 2026-11-22 00:02 (Asia/Seoul)
+> Updated: 2026-12-03 21:50 (Asia/Seoul)
 
 ## Summary
 - status: WARN
@@ -8,11 +8,11 @@
 ## Checks
 | check | state | detail |
 |---|---|---|
-| .venv/bin/python | OK | present |
-| .venv/bin/ruff | OK | present |
-| .venv/bin/bandit | OK | present |
-| .venv/bin/pytest | OK | present |
+| .venv/bin/python | WARN | missing |
+| .venv/bin/ruff | WARN | missing |
+| .venv/bin/bandit | WARN | missing |
+| .venv/bin/pytest | WARN | missing |
 | Discord webhook | OK | configured |
-| disk free | OK | 330350 MiB |
+| disk free | OK | 88626 MiB |
 | run lock | WARN | present |
-| goyoonjung-wiki-daily.timer | WARN | no next run |
+| goyoonjung-wiki-daily.timer | WARN | not listed |

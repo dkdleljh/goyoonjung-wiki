@@ -3,23 +3,23 @@
   "checks": [
     [
       ".venv/bin/python",
-      "OK",
-      "present"
+      "WARN",
+      "missing"
     ],
     [
       ".venv/bin/ruff",
-      "OK",
-      "present"
+      "WARN",
+      "missing"
     ],
     [
       ".venv/bin/bandit",
-      "OK",
-      "present"
+      "WARN",
+      "missing"
     ],
     [
       ".venv/bin/pytest",
-      "OK",
-      "present"
+      "WARN",
+      "missing"
     ],
     [
       "Discord webhook",
@@ -29,7 +29,7 @@
     [
       "disk free",
       "OK",
-      "330350 MiB"
+      "88626 MiB"
     ],
     [
       "run lock",
@@ -39,7 +39,7 @@
     [
       "goyoonjung-wiki-daily.timer",
       "WARN",
-      "no next run"
+      "not listed"
     ]
   ]
 }
