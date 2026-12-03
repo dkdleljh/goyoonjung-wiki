@@ -1,9 +1,14 @@
 """Report a completed daily run separately from optional source warnings."""
 import json
+import os
 from datetime import UTC, datetime
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[1]
+# The primary host ran the daily pipeline every six hours; a hosted schedule runs
+# it once a day. Workflows export the matching window so a healthy run kept for a
+# day is not reported as stale.
+MAX_AGE_HOURS = float(os.environ.get('DAILY_MAX_AGE_HOURS', '8'))
 OPTIONAL = {'RC_COLLECT', 'RC_GNEWS_SITES', 'RC_GNEWS_QUERIES', 'RC_MAG_RSS',
             'RC_PORTAL_NEWS', 'RC_AGENCY', 'RC_ENCY', 'RC_VISUAL', 'RC_LINK',
             'RC_AWARD_PROOF', 'RC_AWARD_PROOF_AUTO', 'RC_YT_DATES', 'RC_ENDO_DATES',
@@ -13,7 +18,7 @@ OPTIONAL = {'RC_COLLECT', 'RC_GNEWS_SITES', 'RC_GNEWS_QUERIES', 'RC_MAG_RSS',
 def classify(row):
     errors, warnings = [], []
     age = (datetime.now(UTC) - datetime.fromisoformat(row['timestamp'])).total_seconds()
-    if not -300 <= age <= 8 * 3600:
+    if not -300 <= age <= MAX_AGE_HOURS * 3600:
         errors.append('Daily result is stale or future-dated')
     if row['status'] not in {'success', 'partial'}:
         errors.append('Daily execution did not complete')
