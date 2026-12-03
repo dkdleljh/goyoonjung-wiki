@@ -1,0 +1,48 @@
+name: daily
+on:
+  schedule:
+    # 06:12 Asia/Seoul. The primary host ran this from a systemd timer every six
+    # hours; the hosted schedule replaces it so no local machine has to be on.
+    - cron: '12 21 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TZ: Asia/Seoul
+      COLLECT_ONLY: '1'
+      # The website rebuilds from the new wiki revision; cross-repository dispatch
+      # is impossible with GITHUB_TOKEN, and the publisher already handles that.
+      PUBLISH_ASYNC: '1'
+      GH_TOKEN: ${{ github.token }}
+      # One hosted run a day: keep the recorded result valid until the next one.
+      DAILY_MAX_AGE_HOURS: '26'
+      # The six-hour skip guard exists for the local timer; a hosted run always runs.
+      FORCE: '1'
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install collector dependencies
+        run: pip install -r requirements.txt
+      - name: Prepare the automation identity
+        run: |
+          git remote set-url origin https://github.com/dkdleljh/goyoonjung-wiki.git
+          git config user.name 'goyoonjung-wiki automation'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Restore last verified collector state
+        run: python scripts/remote_backup.py --restore-database
+      - name: Collect, publish and verify today's wiki
+        run: bash scripts/collect_and_sync_website.sh
+      - name: Store verified off-host backup
+        run: python scripts/remote_backup.py
+      - name: Report the recorded daily result
+        run: python scripts/daily_status.py

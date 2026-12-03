@@ -1,34 +1,52 @@
 name: automation-health
 on:
   schedule:
-    - cron: '1,16,31,46 * * * *'
+    # Four checks a day, each after the daily run of the day has had time to publish.
+    - cron: '37 22,4,10,16 * * *'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   freshness:
     runs-on: ubuntu-latest
+    env:
+      # The hosted daily pipeline runs once a day, so its recorded result stays
+      # valid until the next scheduled run.
+      DAILY_MAX_AGE_HOURS: '26'
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Check recorded pipeline freshness and outcome
+      - name: Check recorded daily pipeline outcome
+        run: python scripts/daily_status.py
+      - name: Report fast-layer heartbeat
         run: |
-          python scripts/operational_status.py --alerts
           python - <<'PYCODE'
-          import json, urllib.request
+          import json
           from datetime import datetime, timezone
           from pathlib import Path
-          data = json.loads(Path('data/reports/heartbeat.json').read_text())
-          age = (datetime.now(timezone.utc) - datetime.fromisoformat(data['timestamp'])).total_seconds()
-          if not -300 <= age <= 1800:
-              raise SystemExit(f'Stale fast collector: {age:.0f}s')
-          print(f'Fast collector heartbeat age {age:.0f}s; status {data["status"]}')
+          try:
+              heartbeat = json.loads(Path('data/reports/heartbeat.json').read_text())
+              age = (datetime.now(timezone.utc) - datetime.fromisoformat(heartbeat['timestamp'])).total_seconds()
+          except (OSError, ValueError, KeyError, TypeError) as exc:
+              print(f'::warning::Fast collector heartbeat unreadable: {exc}')
+              raise SystemExit(0)
+          print(f'Fast collector heartbeat age {age:.0f}s; status {heartbeat.get("status")}')
+          if not -300 <= age <= 6 * 3600:
+              print(f'::warning::Fast collector heartbeat is {age:.0f}s old; '
+                    'the hosted fallback runs on its own schedule')
+          PYCODE
+      - name: Check the published website snapshot
+        run: |
+          python - <<'PYCODE'
+          import json, os, urllib.request
+          from datetime import datetime, timezone
+          limit = float(os.environ['DAILY_MAX_AGE_HOURS']) * 3600
           with urllib.request.urlopen('https://dkdleljh.github.io/goyounjung/sync.json', timeout=30) as response:
               public = json.load(response)
           published_age = (datetime.now(timezone.utc) - datetime.fromisoformat(public['latestRun']['timestamp'])).total_seconds()
-          if not -300 <= published_age <= 3600:
-              raise SystemExit(f'Published website collector snapshot stale: {published_age:.0f}s')
-          print(f'Public website reachable; collection snapshot age {published_age:.0f}s')
+          if not -300 <= published_age <= limit:
+              raise SystemExit(f'Published website collection snapshot stale: {published_age:.0f}s')
+          print(f'Public website reachable; latest published run age {published_age:.0f}s')
           PYCODE

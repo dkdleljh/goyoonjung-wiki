@@ -1,7 +1,9 @@
 name: Collector failover
 on:
   schedule:
-    - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
+    # Hosted runners cannot honour a five-minute schedule; they drop most runs.
+    # Check hourly and recover only when the daily pipeline or fast layer is stale.
+    - cron: '23 * * * *'
   workflow_dispatch:
     inputs:
       force:
@@ -22,9 +24,10 @@ jobs:
       TZ: Asia/Seoul
       GH_TOKEN: ${{ github.token }}
       PUBLISH_ASYNC: '1'
+      DAILY_MAX_AGE_HOURS: '26'
     steps:
       - uses: actions/checkout@v6
-      - name: Inspect primary heartbeat without refreshing it
+      - name: Inspect primary results without refreshing them
         id: health
         env:
           FORCE_RECOVERY: ${{ inputs.force }}
@@ -33,17 +36,30 @@ jobs:
           import json, os
           from datetime import datetime, timezone
           from pathlib import Path
-          try:
-              heartbeat = json.loads(Path('data/reports/heartbeat.json').read_text())
-              unavailable = heartbeat.get('executor') == 'github-actions' or heartbeat.get('status') == 'failure'
-              age = (datetime.now(timezone.utc) - datetime.fromisoformat(heartbeat['timestamp'])).total_seconds()
-          except (OSError, ValueError, KeyError):
-              age = 999999
-              unavailable = True
-          due = unavailable or age > 1200 or age < -300 or os.environ.get('FORCE_RECOVERY') == 'true'
+
+          def load(path):
+              try:
+                  return json.loads(Path(path).read_text())
+              except (OSError, ValueError):
+                  return {}
+
+          def age_of(row):
+              try:
+                  return (datetime.now(timezone.utc) - datetime.fromisoformat(row['timestamp'])).total_seconds()
+              except (KeyError, ValueError, TypeError):
+                  return None
+
+          daily = load('data/reports/daily-status.json')
+          fast = load('data/reports/heartbeat.json')
+          daily_limit = float(os.environ.get('DAILY_MAX_AGE_HOURS', '26')) * 3600
+          daily_age, fast_age = age_of(daily), age_of(fast)
+          daily_stale = (daily_age is None or not -300 <= daily_age <= daily_limit
+                         or daily.get('status') not in {'success', 'partial'})
+          fast_stale = fast_age is None or not -300 <= fast_age <= 6 * 3600
+          due = daily_stale or fast_stale or os.environ.get('FORCE_RECOVERY') == 'true'
           with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
               output.write(f'due={str(due).lower()}\n')
-          print(f'Primary heartbeat age: {age:.0f}s; recovery required: {due}')
+          print(f'Daily result age: {daily_age}s; fast heartbeat age: {fast_age}s; recovery required: {due}')
           PY
       - uses: actions/setup-python@v6
         if: steps.health.outputs.due == 'true'
@@ -55,12 +71,15 @@ jobs:
       - name: Restore last verified state
         if: steps.health.outputs.due == 'true'
         run: python scripts/remote_backup.py --restore-database
-      - name: Collect and publish recovery snapshot
+      - name: Prepare the automation identity
         if: steps.health.outputs.due == 'true'
         run: |
           git remote set-url origin https://github.com/dkdleljh/goyoonjung-wiki.git
           git config user.name 'goyoonjung-wiki automation'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Collect and publish recovery snapshot
+        if: steps.health.outputs.due == 'true'
+        run: |
           rc=0
           python scripts/fast_collect.py || rc=$?
           if [ "$rc" -gt 1 ]; then exit "$rc"; fi
