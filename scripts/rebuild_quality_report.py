@@ -99,7 +99,7 @@ def main() -> int:
                 if pattern.search(ln):
                     counts[label] += 1
                     if len(hits[label]) < 15:
-                        hits[label].append(f"- {rel(path)}:{i} · {ln.strip()[:140]}")
+                        hits[label].append(f"- {rel(path)}:{i} · {ln.strip()[:140].rstrip()}")
 
     out = [
         "# 품질 리포트(자동)",
