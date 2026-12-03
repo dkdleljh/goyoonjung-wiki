@@ -114,13 +114,15 @@ def check_whitespace() -> None:
     findings visible in the run log instead of failing the daily publication.
     """
     for args in (("diff", "--check"), ("diff", "--cached", "--check")):
-        result = subprocess.run(["git", "-c", "core.hooksPath=/dev/null", *args], cwd=BASE,
-                                env={**os.environ, "NO_HOOK_NOTIFY": "1",
-                                     "GOYOONJUNG_WIKI_AUTOMATION_PUSH": "1"},
-                                text=True, capture_output=True, timeout=180)
-        if result.returncode not in {0, 2}:
-            raise RuntimeError(f"git {' '.join(args)} failed: {result.stderr.strip()}")
-        findings = [line for line in result.stdout.splitlines() if line.strip()]
+        try:
+            output = run("git", *args)
+        except subprocess.CalledProcessError as exc:
+            # --check exits 2 when it finds whitespace defects; anything else is a
+            # real git failure and still stops publication.
+            if exc.returncode != 2:
+                raise
+            output = exc.output or ""
+        findings = [line for line in output.splitlines() if line.strip()]
         if findings:
             print("::warning::Whitespace findings in content to publish: " + " | ".join(findings[:20]))
 
