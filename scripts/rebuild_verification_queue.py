@@ -73,7 +73,8 @@ def main() -> int:
         rel = path.relative_to(BASE)
         for idx, line in enumerate(lines, start=1):
             if detect(line):
-                items.append(f"- [{rel}:{idx}] {line.strip()[:180]}")
+                # Truncation can cut after a space; never leave trailing whitespace in generated lines.
+                items.append(f"- [{rel}:{idx}] {line.strip()[:180].rstrip()}")
 
     header = [
         "# Verification Queue (auto)",
