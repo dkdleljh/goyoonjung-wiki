@@ -8,7 +8,9 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: daily-update
+  # The failover workflow writes the same branch; a shared group keeps the two
+  # from collecting and pushing over each other.
+  group: wiki-main-publish
   cancel-in-progress: false
 jobs:
   update:
