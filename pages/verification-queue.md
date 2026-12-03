@@ -290,10 +290,10 @@
 - [pages/youtube-archive.md:117] - [YouTube/NetflixKorea] [Lee Jae-wook & Go Youn-jung being Daeho’s best couple in Alchemy of Souls Part 2 | #SwoonWorthy ［EN］](https://www.youtube.com/watch?v=xnoS32kajcU) · 과거 업로
 - [pages/youtube-archive.md:118] - [YouTube/NetflixKorea] [Lee Jae-wook and Go Youn-jung make a perfect pair together ⚔️ | Alchemy of Souls Part 2 Ep 10 ［EN］](https://www.youtube.com/watch?v=T5wffWl2DQI) · 과거 업로드,
 - [pages/youtube-archive.md:119] - [YouTube/NetflixKorea] [Lee Jae-wook and Go Youn-jung are officially husband and wife | Alchemy of Souls Part 2 Ep 10 ［EN］](https://www.youtube.com/watch?v=P-4LO1vgNgY) · 과거 업로드,
-- [pages/youtube-archive.md:120] - [YouTube/NetflixKorea] [Go Youn-jung tearfully leaves Lee Jae-wook behind | Alchemy of Souls Part 2 Ep 8 ［ENG SUB］](https://www.youtube.com/watch?v=IpXM0VrhAYo) · 과거 업로드, 게시일 확인 
+- [pages/youtube-archive.md:120] - [YouTube/NetflixKorea] [Go Youn-jung tearfully leaves Lee Jae-wook behind | Alchemy of Souls Part 2 Ep 8 ［ENG SUB］](https://www.youtube.com/watch?v=IpXM0VrhAYo) · 과거 업로드, 게시일 확인
 - [pages/youtube-archive.md:121] - [YouTube/NetflixKorea] [Lee Jae-wook responds to Go Youn-jung’s words with a kiss | Alchemy of Souls Part 2 Ep 7 ［ENG SUB］](https://www.youtube.com/watch?v=LF1rmoy0qBw) · 과거 업로드,
 - [pages/youtube-archive.md:122] - [YouTube/NetflixKorea] [Go Youn-jung and Shin Seung-ho try to  save Hwang Min-hyun | Alchemy of Souls Part 2 Ep 7 ［ENG SUB］](https://www.youtube.com/watch?v=9F0-Q3dwmN4) · 과거 업로드
-- [pages/youtube-archive.md:123] - [YouTube/NetflixKorea] [Lee Jae-wook is jealous of Go Youn-jung’s date with Hwang Min-hyun | Alchemy of Souls Part 2 Ep 6](https://www.youtube.com/watch?v=RkT8I_kVDX4) · 과거 업로드, 
+- [pages/youtube-archive.md:123] - [YouTube/NetflixKorea] [Lee Jae-wook is jealous of Go Youn-jung’s date with Hwang Min-hyun | Alchemy of Souls Part 2 Ep 6](https://www.youtube.com/watch?v=RkT8I_kVDX4) · 과거 업로드,
 - [pages/youtube-archive.md:124] - [YouTube/NetflixKorea] [Lee Jae-wook, Go Youn-jung, Hwang Min-hyun, Shin Seung-ho, & Yoo In-soo play Jenga ［ENG SUB］](https://www.youtube.com/watch?v=bQZxwsK6A7E) · 과거 업로드, 게시일 확
 - [pages/youtube-archive.md:125] - [YouTube/NetflixKorea] [Lee Jae-wook pulls Go Youn-jung in for a kiss | Alchemy of Souls Part 2 Ep 4 ［ENG SUB］](https://www.youtube.com/watch?v=EVYGOTtUB9o) · 과거 업로드, 게시일 확인 필요
 - [pages/youtube-archive.md:126] - [YouTube/NetflixKorea] [Lee Jae-wook secretly helps Go Youn-jung find her way back | Alchemy of Souls Part 2 Ep 4 ［EN SUB］](https://www.youtube.com/watch?v=c1xmSFeGqbE) · 과거 업로드,
@@ -302,5 +302,5 @@
 - [pages/youtube-archive.md:129] - [YouTube/NetflixKorea] [Go Youn-jung is excited to spend the night with Lee Jae-wook | Alchemy of Souls Part 2 Ep 2 ［EN SUB］](https://www.youtube.com/watch?v=bts1JhfvtFc) · 과거 업로
 - [pages/youtube-archive.md:130] - [YouTube/NetflixKorea] [Go Youn-jung asks Lee Jae-wook to marry her | Alchemy of Souls Part 2 Ep 1 ［ENG SUB］](https://www.youtube.com/watch?v=ukxvimnPlhY) · 과거 업로드, 게시일 확인 필요
 - [pages/youtube-archive.md:131] - [YouTube/DisneyPlusKR] [고윤정의 당찬 첫인상!ㅣ［무빙］ 짤터뷰ㅣ디즈니+](https://www.youtube.com/watch?v=jOQbCBiAiQw) · 과거 업로드, 게시일 확인 필요
-- [pages/youtube-archive.md:132] - [YouTube/TVING] [［You Quiz on the Block］ Go Yoon-jung, giving everything from long padded jackets to paintings as ...](https://www.youtube.com/watch?v=pZkZPgCHA1A) · 과거 업로드, 게시일 
+- [pages/youtube-archive.md:132] - [YouTube/TVING] [［You Quiz on the Block］ Go Yoon-jung, giving everything from long padded jackets to paintings as ...](https://www.youtube.com/watch?v=pZkZPgCHA1A) · 과거 업로드, 게시일
 - [pages/youtube-archive.md:133] - [YouTube/TVING] [［Resident Playbook］ I’ll curse them out for you, Go Youn-jung🤬ㅣ#shortsㅣTVING](https://www.youtube.com/watch?v=i1AFR1cvby8) · 과거 업로드, 게시일 확인 필요

@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-03 21:58 (Asia/Seoul)
+> Updated: 2026-12-03 22:17 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,21 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-03 · grade=A · 스타뉴스 · [고윤정 '감탄사를 부르는 미모!' [STARPIC] GoYounJung Departure at Incheon Airport 20261130 - 스타뉴스](https://www.starnewskorea.com/media/video/24667)
+- 2026-12-03 · grade=A · 스타뉴스 · [고윤정 '너무 예쁘시네요' - 스타뉴스](https://www.starnewskorea.com/media/photo/202611301224366385)
+- 2026-12-03 · grade=A · 마이데일리 · [[MD포토] 고윤정 `단아한 매력` - 마이데일리](https://mydaily.co.kr/page/view/2026113012091315539)
+- 2026-12-03 · grade=A · OSEN · [[사진]고윤정,'공항 런웨이' - OSEN](https://www.osen.co.kr/article/G1112916868)
+- 2026-12-03 · grade=A · OSEN · [고윤정,’아침을 깨우는 러블리 미소’ [O! STAR 숏폼] - OSEN](https://www.osen.co.kr/article/G1112916903)
+- 2026-12-03 · grade=A · OSEN · [[사진]고윤정,'사랑스러운 손키스' - OSEN](http://www.osen.co.kr/article/G1112916877)
+- 2026-12-03 · grade=A · 마이데일리 · [[MD포토] 로마 출국하는 고윤정 `청아한 매력` - 마이데일리](https://www.mydaily.co.kr/page/view/2026113012075878131)
+- 2026-12-03 · grade=A · 마이데일리 · [[MD포토] `러블리 요정` 고윤정, 미소를 만드는 미소 - 마이데일리](https://www.mydaily.co.kr/page/view/2026113012124462204)
+- 2026-12-03 · grade=A · JA_ALL · [コ・ユンジョン「笑顔＋ハート」 [★フォト] - 스타뉴스](https://www.starnewskorea.com/ja/music/2026/11/30/2026113012173355039)
+- 2026-12-03 · grade=A · JA_ALL · [コ・ユンジョン、朝を目覚めさせるラブリーな笑顔 - 조선일보](https://www.chosun.com/jp/culture-life-jp/2026/11/30/MNDCKQ75ZRHAJD44JBGG5BZVBQ)
+- 2026-12-03 · grade=A · JA_ALL · [コ・ユンジョン「きれいに～！ コツコツ [★フォト] - 스타뉴스](https://www.starnewskorea.com/ja/music/2026/11/30/2026113012144955770)
+- 2026-12-03 · grade=A · JA_ALL · [コ・ユンジョン「とても綺麗ですね' [★フォト] - 스타뉴스](https://www.starnewskorea.com/ja/music/2026/11/30/2026113012213041433)
+- 2026-12-03 · grade=A · JA_ALL · [コ・ユンジョン「頬にハートをポンポン！' [★フォト] - 스타뉴스](https://www.starnewskorea.com/ja/music/2026/11/30/2026113012182187704)
+- 2026-12-03 · grade=A · JA_ALL · [コ・ユンジョン「感嘆詞が出る美貌！' [★動画] - 스타뉴스](https://www.starnewskorea.com/ja/music/2026/11/30/2026113011595049230)
+- 2026-12-03 · grade=A · JA_ALL · [「42歳未婚」のキム・デホ、コ・ユンジョンからキム・ジウォンへ..変わった理想のタイプ - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/11/30/2026113018534865323)
 - 2026-12-03 · grade=A · EN_CAST · [[Photo] Go Youn-jung gives heart - Chosunbiz](https://biz.chosun.com/en/en-photo-ent/2026/11/30/3GGVPBPFCVASJK5EWUOLUD7FTE)
 - 2026-12-03 · grade=A · EN_CAST · [[Photo] Go Youn-jung looks lovely - Chosunbiz](https://biz.chosun.com/en/en-photo-ent/2026/11/30/RLBQIHZJQ5G2PL6INWBQ5VMWZM)
 - 2026-12-03 · grade=A · EN_CAST · [[Photo] Go Youn-jung blows lovely hand kiss - Chosunbiz](https://biz.chosun.com/en/en-photo-ent/2026/11/30/D6CUAAK77JCWFJKRO7POXGTM2E?outputType=amp)
