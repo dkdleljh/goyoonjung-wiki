@@ -102,6 +102,23 @@ systemctl --user list-timers --all | rg 'goyoonjung-wiki'
 
 중요: `sync_hub.sh`는 기본적으로 전체 daily update를 실행하지 않습니다. 전체 수집/커밋/푸시는 daily timer 또는 `SYNC_RUN_DAILY_UPDATE=1`을 명시한 수동 실행이 담당합니다.
 
+### 3-1. 호스트 없이 도는 GitHub Actions 스케줄 (2026-12-03 추가)
+
+PC가 꺼져 있어도 위키가 갱신되도록 daily 파이프라인을 GitHub Actions로 옮겼습니다.
+
+| 워크플로 | 스케줄 | 하는 일 |
+|---|---|---|
+| `daily` | 매일 06:12 KST (`12 21 * * *` UTC) | `scripts/collect_and_sync_website.sh` 전체 실행 → 수집·게시(푸시)·검증된 오프호스트 백업 |
+| `Collector failover` | 매시 :23 | daily 결과가 26시간 또는 빠른 수집 heartbeat가 6시간 넘게 오래됐을 때만 복구 수집 |
+| `automation-health` | 01:37·07:37·13:37·19:37 KST | 기록된 daily 결과(26시간 창)와 공개 사이트 스냅샷 확인 |
+
+- 두 파이프라인은 `concurrency: wiki-main-publish`를 공유해 같은 브랜치에 동시에 푸시하지 않습니다.
+- 추가 시크릿은 없습니다. 러너의 `GITHUB_TOKEN`으로 커밋·푸시·백업 브랜치(`automation-backups`) 쓰기를 합니다.
+- `DAILY_MAX_AGE_HOURS`(기본 8)는 워크플로에서 26으로 넘겨 하루 1회 스케줄에 맞춥니다.
+- `pages/`에 흰 공백이 섞여도 게시를 막지 않고 `::warning::`으로만 남깁니다(게시 전 경로·JSON 검증은 그대로 수행).
+- 호스트 timer를 다시 켜면 hosted daily와 겹칠 수 있으므로, PC 자동화는 끄는 편이 좋습니다:
+  `systemctl --user disable --now goyoonjung-wiki-daily.timer goyoonjung-wiki-sync.timer`
+
 ---
 
 ## 4. 운영자가 가장 자주 보는 산출물
