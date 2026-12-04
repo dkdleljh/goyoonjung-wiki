@@ -27,12 +27,6 @@
 - (없음)
 
 ## (페이지 내 표기 확인 필요) (상위 15개 위치)
-- pages/interviews.md:662 · - 날짜: (페이지 내 표기 확인 필요)
-- pages/interviews.md:670 · - 날짜: (페이지 내 표기 확인 필요)
-- pages/interviews.md:678 · - 날짜: (페이지 내 표기 확인 필요)
-- pages/interviews.md:686 · - 날짜: (페이지 내 표기 확인 필요)
-- pages/interviews.md:694 · - 날짜: (페이지 내 표기 확인 필요)
-- pages/interviews.md:702 · - 날짜: (페이지 내 표기 확인 필요)
 - pages/appearances.md:157 · - 날짜: (페이지 내 표기 확인 필요)
 - pages/appearances.md:165 · - 날짜: (페이지 내 표기 확인 필요)
 - pages/appearances.md:173 · - 날짜: (페이지 내 표기 확인 필요)
@@ -42,23 +36,29 @@
 - pages/appearances.md:205 · - 날짜: (페이지 내 표기 확인 필요)
 - pages/appearances.md:213 · - 날짜: (페이지 내 표기 확인 필요)
 - pages/appearances.md:221 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:229 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:237 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:245 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:253 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:261 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:269 · - 날짜: (페이지 내 표기 확인 필요)
 
 ## (확인 필요) (상위 15개 위치)
-- pages/sns.md:14 · - 상태: **미확정(교차확인 필요)**
-- pages/youtube-archive.md:5 · - [YouTube/NetflixKorea] [Christmas Message from Kim Seon-ho & Go Youn-jung #CanThisLoveBeTranslated #Netflix](https://www.youtube.com/watch
-- pages/youtube-archive.md:6 · - [YouTube/TEO] [The trio of Jung Hae-in, Go Yoon-jung, and Kim Do-hoon who are serious about Korean street food #...](https://www.youtube.c
-- pages/youtube-archive.md:7 · - [YouTube/TEO] [［Episode 7 Preview］ Jung Hae-in X Go Yoon-jung X Kim Do-hoon, Challenging Myung-soo with a Three-...](https://www.youtube.c
-- pages/youtube-archive.md:8 · - [YouTube/TEO] [Go Yoon-jung's Hand Thermometer #ManitoClub](https://www.youtube.com/watch?v=slDGgsnI9_w) · 과거 업로드, 게시일 확인 필요
-- pages/youtube-archive.md:9 · - [YouTube/TEO] [［Episode 5 Pre-release］ Park Myung-soo's secret story? The bold Manito Go Youn-jung | Manito Club](https://www.youtube.com/
-- pages/youtube-archive.md:10 · - [YouTube/TEO] [When Go Youn-jung feels successful #ManittoClub #PaidAd](https://www.youtube.com/watch?v=0EpoSxBqm6A) · 과거 업로드, 게시일 확인 필요
-- pages/youtube-archive.md:11 · - [YouTube/TEO] [변장한 정해인 본능적으로 추격하는 고윤정ㅋㅋ #마니또클럽](https://www.youtube.com/watch?v=PhmAIoXoLRc) · 과거 업로드, 게시일 확인 필요
-- pages/youtube-archive.md:12 · - [YouTube/TEO] [Go Yoon-jung: Myung-soo, it's your Secret Santa! #SecretSantaClub](https://www.youtube.com/watch?v=pcOnx6lup6I) · 과거 업로드, 게
-- pages/youtube-archive.md:13 · - [YouTube/TEO] [Jung Hae-in mulling over Go Youn-jung's unexpected side lol #ManitoClub](https://www.youtube.com/watch?v=xk1G-IxgcQM) · 과거 
-- pages/youtube-archive.md:14 · - [YouTube/TEO] [［Episode 5 Full Preview］ Secret Santa Go Yoon-jung, who makes Jung Hae-in's heart race! | Secret ...](https://www.youtube.c
-- pages/youtube-archive.md:15 · - [YouTube/TEO] [［Episode 4 Preview］ Go Yoon-jung → Park Myung-soo Gift Throw Successful? | Secret Santa Club](https://www.youtube.com/watch
-- pages/youtube-archive.md:16 · - [YouTube/TEO] [［Ep. 4 Pre-release］ Revealing the Manito of Jung Hae-in x Go Youn-jung x Park Myung-soo x Hong Ji...](https://www.youtube.c
-- pages/youtube-archive.md:17 · - [YouTube/JTBC Drama] [Bae Jong-ok Provoking Go Youn-jung](https://www.youtube.com/watch?v=ZqY2aicD2TY) · 과거 업로드, 게시일 확인 필요
-- pages/youtube-archive.md:18 · - [YouTube/JTBC Drama] [(Tears) Go Yoon-jung reveals to Han Sun-hwa that she is Bae Jong-ok’s biological daughter🫂 | Ever...](https://www.yo
+- pages/appearances.md:157 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:165 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:173 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:181 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:189 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:197 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:205 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:213 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:221 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:229 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:237 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:245 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:253 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:261 · - 날짜: (페이지 내 표기 확인 필요)
+- pages/appearances.md:269 · - 날짜: (페이지 내 표기 확인 필요)
 
 ## 검증불가 (상위 13개 위치)
 - pages/awards.md:41 · | 2025 | 대한민국 대중문화예술상 | 문화체육관광부 장관 표창 |  | 수상 | 검증불가(공식 근거 링크 미확보) |  |  |

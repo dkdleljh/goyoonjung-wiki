@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-03 22:17 (Asia/Seoul)
+> Updated: 2026-12-04 19:48 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,23 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-04 · grade=A · EN_ALL · [Go Youn-jung's casual airport look hides a staggering luxury price tag - The Korea Times](https://www.koreatimes.co.kr/amp/lifestyle/trends/20261130/go-youn-jungs-casual-airport-look-hides-a-staggering-luxury-price-tag)
+- 2026-12-04 · grade=A · EN_ALL · [[Photo] Go Youn-jung makes a fresh heart with her cheeks - Chosunbiz](https://biz.chosun.com/en/en-photo-ent/2026/11/30/J326SEDPMBBYHIHH3GTDHWFGGM)
+- 2026-12-04 · grade=A · EN_ALL · [[Photo] Go Youn-jung makes a graceful entrance - Chosunbiz](https://biz.chosun.com/en/en-photo-ent/2026/11/30/XFRVQISSFVHFFFSGQJFMNL4SMI)
+- 2026-12-04 · grade=A · EN_ALL · [[Photo] Go Youn-jung heads to Rome - Chosunbiz](https://biz.chosun.com/en/en-photo-ent/2026/11/30/TO5CO62K7ZCWTNAMAFI4C5PYPM?outputType=amp)
+- 2026-12-04 · grade=A · EN_ALL · [[Photo] Go Youn-jung charms airport with adorable cheek poke - Chosunbiz](https://biz.chosun.com/en/en-photo-ent/2026/11/30/P7EOSIYSRBC45HJEUJVDQZE2BA?outputType=amp)
+- 2026-12-04 · grade=A · WORKS · [[사진]고윤정,'영화 속 한 장면처럼' - 조선일보](https://www.chosun.com/entertainments/entertain_photo/2026/11/30/HA3TSNRRGZQWINZVHBTDIOLBMU)
+- 2026-12-04 · grade=A · WORKS · [[사진]고윤정,'영화 속 한 장면처럼' - OSEN](https://www.osen.co.kr/article/G1112916861)
+- 2026-12-04 · grade=A · WORKS · [고윤정, 할머니 옷장서 꺼낸 듯한 카디건도 찰떡‥얼굴이 다 했네 - 뉴스엔](https://newsen.com/news_view.php?uid=202612021054235710)
+- 2026-12-04 · grade=A · WORKS · [[사진]고윤정,'영화 속 한 장면처럼' - Chosunbiz](https://biz.chosun.com/entertainment/entertainment_photo/2026/11/30/MU2DOZJXGZSDGYRQHFRTGZBYGQ)
+- 2026-12-04 · grade=A · WORKS · [고윤정, 로마가 발칵! 샤넬쇼 홀린 청초한 몽환미 은은한 블루 시스루 드레스룩 - Daum](https://v.daum.net/v/GOKVCTpXNR)
+- 2026-12-04 · grade=A · 엑스포츠뉴스 · [고윤정 '씩씩한 워킹'[엑's HD포토] - 엑스포츠뉴스](https://www.xportsnews.com/article/2224364)
+- 2026-12-04 · grade=A · Chosunbiz · [고윤정, 로마에서 완성한 우아한 샤넬 룩…감각적인 분위기 포착 - Chosunbiz](https://biz.chosun.com/entertainment/enter_general/2026/12/04/MU3GMYJRMEZGCNLEG4ZDCOBUMQ)
+- 2026-12-04 · grade=A · 마이데일리 · [`샤넬` 고윤정, 로마의 여신 - 마이데일리](https://www.mydaily.co.kr/page/view/2026120416200243528)
+- 2026-12-04 · grade=A · 일간스포츠 · [샤넬 앰버서더 고윤정, 2027 공방 컬렉션 참석…로마 감성 담은 샤넬룩 선보여 - 일간스포츠](https://isplus.com/article/view/isp202612040167)
+- 2026-12-04 · grade=A · 스포츠서울 · [고윤정, 양손 교차해 만든 재치 만점 ‘더블 C’ 포즈…시스루 드레스 자태까지 완벽 - 스포츠서울](https://www.sportsseoul.com/news/read/1654285)
+- 2026-12-04 · grade=A · 마이데일리 · [`국보급 미모` 고윤정, 시스루 드레스 입고 로마 홀렸다 - 마이데일리](https://mydaily.co.kr/page/view/2026120411500534791)
+- 2026-12-04 · grade=A · 톱스타뉴스 · [고윤정, 샤넬 패션쇼에서 근황 - 톱스타뉴스](https://www.topstarnews.net/news/articleView.html?idxno=16292894)
 - 2026-12-03 · grade=A · 스타뉴스 · [고윤정 '감탄사를 부르는 미모!' [STARPIC] GoYounJung Departure at Incheon Airport 20261130 - 스타뉴스](https://www.starnewskorea.com/media/video/24667)
 - 2026-12-03 · grade=A · 스타뉴스 · [고윤정 '너무 예쁘시네요' - 스타뉴스](https://www.starnewskorea.com/media/photo/202611301224366385)
 - 2026-12-03 · grade=A · 마이데일리 · [[MD포토] 고윤정 `단아한 매력` - 마이데일리](https://mydaily.co.kr/page/view/2026113012091315539)

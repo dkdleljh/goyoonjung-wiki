@@ -1,10 +1,10 @@
 # 데일리 리포트
 
-> 갱신: 2026-12-03 22:21 (Asia/Seoul)
+> 갱신: 2026-12-04 19:51 (Asia/Seoul)
 
 ## 1) 최신 커밋
 
-- f5de62c 2026-12-03 22:12:05 +0900 fix: keep the whitespace report on the mocked git runner path
+- 57d9b3b 2026-12-04 17:20:35 +0900 docs: sync collected wiki content for website
 
 ## 2) 변경 파일(최근 커밋 기준)
 
@@ -129,7 +129,7 @@
 - docs/unmanned-collection-automation-roadmap.md
 - docs/ux-automation-system.md
 
-## 3) 오늘 실행 상태(news/2026-12-03.md)
+## 3) 오늘 실행 상태(news/2026-12-04.md)
 
 ## 실행 상태
 
@@ -143,11 +143,11 @@
 ## 5) KPI 스냅샷
 
 ## Daily Metrics
-- new_urls: 27
+- new_urls: 18
 - landed_urls: 0
-- duplicate_rate: 22.08% (17/77)
+- duplicate_rate: 46.25% (37/80)
 - collected_urls_by_source_grade (fact verification is separate):
   - S: 0
-  - A: 27
-  - B: 0
+  - A: 17
+  - B: 1
 
