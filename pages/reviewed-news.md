@@ -295,3 +295,8 @@
 - [고윤정, 샤넬 가디건에 플립백·선글라스까지…고급스럽게 편안한 공항패션](https://biz.chosun.com/entertainment/tv/2026/12/02/GA3DIMJSMFSDANTCGRQWCY3EMU?outputType=amp) · Chosunbiz · 내용은 원문 보도 기준
 - [고윤정, 명품백 보다 더 눈길 똥머리에 니트 카디건! 시선올킬 수수한 꾸안꾸 로마 출국룩](https://v.daum.net/v/5oepCjlwgR) · Daum · 내용은 원문 보도 기준
 - [심쿵 유발 풀코스 포즈 고윤정의 다정한 출국길](https://www.starnewskorea.com/media/shorts/24690) · 스타뉴스 · 내용은 원문 보도 기준
+- ['샤넬' 고윤정, 로마의 여신](https://mydaily.co.kr/page/view/2026120416200243528) · 마이데일리 · 내용은 원문 보도 기준
+- [고윤정, 로마에서 완성한 우아한 샤넬 룩…감각적인 분위기 포착 ](https://biz.chosun.com/entertainment/enter_general/2026/12/04/MU3GMYJRMEZGCNLEG4ZDCOBUMQ?outputType=amp) · Chosunbiz · 내용은 원문 보도 기준
+- ['샤넬' 고윤정, 로마의 여신](https://www.mydaily.co.kr/page/view/2026120416200243528) · 마이데일리 · 내용은 원문 보도 기준
+- [샤넬 앰버서더 고윤정, 2027 공방 컬렉션 참석&hellip;로마 감성 담은 샤넬룩 선보여 - 일간스포츠](https://isplus.com/article/view/isp202612040167) · 일간스포츠 · 내용은 원문 보도 기준
+- [고윤정, 양손 교차해 만든 재치 만점 ‘더블 C’ 포즈…시스루 드레스 자태까지 완벽](https://www.sportsseoul.com/news/read/1654285) · 스포츠서울 · 내용은 원문 보도 기준
