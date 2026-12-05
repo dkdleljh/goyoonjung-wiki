@@ -1,9 +1,9 @@
 {
   "kind": "daily",
   "executor": "github-actions",
-  "started_at": "2026-12-04T10:38:32+00:00",
-  "timestamp": "2026-12-04T10:51:51.950919+00:00",
-  "duration_seconds": 799.95,
+  "started_at": "2026-12-05T02:52:58+00:00",
+  "timestamp": "2026-12-05T03:02:16.690381+00:00",
+  "duration_seconds": 558.69,
   "status": "partial",
   "steps": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "name": "RC_AWARD_PROOF_AUTO",
-      "returncode": 124
+      "returncode": 0
     },
     {
       "name": "RC_BRANDS",

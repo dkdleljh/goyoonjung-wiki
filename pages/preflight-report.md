@@ -1,6 +1,6 @@
 # Automation Preflight Report (auto)
 
-> Updated: 2026-12-04 19:38 (Asia/Seoul)
+> Updated: 2026-12-05 11:52 (Asia/Seoul)
 
 ## Summary
 - status: WARN

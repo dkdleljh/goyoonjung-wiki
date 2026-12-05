@@ -1,6 +1,6 @@
 # System status (auto)
 
-> Updated: 2026-12-04
+> Updated: 2026-12-05
 
 ## wiki_completeness: **0/100**
 
@@ -27,11 +27,11 @@ score = verified OK / all discovered URLs; BAD forces zero
 ## automation_health: **0/100**
 
 status: partial
-last_run: 2026-12-04T19:51:00+09:00
-age_hours: 0.01
-source: news/2026-12-04.md
+last_run: 2026-12-05T12:02:00+09:00
+age_hours: 0.0
+source: news/2026-12-05.md
 recorded_result: partial
-reason: auto: done (indexes:OK,lint:OK,backup:goyoonjung-wiki_2026-12-04_1951.tar.gz), collect:SKIP, gnews:OK, gnews-sites:OK, gnews-queries:OK, mag-rss:OK, sched:OK, portal-news:OK, san-news:OK, agency:RETIRED, ency:SKIP, promote-suggest:OK, lead-suggest:OK, awards-proof-suggest:OK, awards-proof-auto:SKIP, official-audit:OK, promote-safe:OK, endo-dates:OK, interview-sum:OK, work-candidates:OK, status-update:OK, visual:OK, dashboard:OK, RC_AWARD_PROOF_AUTO:FAIL(124), RC_COLLECT:FAIL(1), RC_ENCY:FAIL(1), mode:local-collection (not published)
+reason: auto: done (indexes:OK,lint:OK,backup:goyoonjung-wiki_2026-12-05_1202.tar.gz), collect:SKIP, gnews:OK, gnews-sites:OK, gnews-queries:OK, mag-rss:OK, sched:OK, portal-news:OK, san-news:OK, agency:RETIRED, ency:SKIP, promote-suggest:OK, lead-suggest:OK, awards-proof-suggest:OK, awards-proof-auto:OK, official-audit:OK, promote-safe:OK, endo-dates:OK, interview-sum:OK, work-candidates:OK, status-update:OK, visual:OK, dashboard:OK, RC_COLLECT:FAIL(1), RC_ENCY:FAIL(1), mode:local-collection (not published)
 max_age_hours: 8
 
 ## domain_grade_status
@@ -43,10 +43,10 @@ max_age_hours: 8
 
 ## kpi_snapshot
 
-- new_urls: 18
+- new_urls: 2
 - landed_urls: 0
-- duplicate_rate: 46.25% (37/80)
+- duplicate_rate: 45.45% (15/33)
 - collected_urls_by_source_grade (fact verification is separate):
   - S: 0
-  - A: 17
-  - B: 1
+  - A: 2
+  - B: 0

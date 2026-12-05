@@ -1,11 +1,11 @@
 # Dashboard
-> Last Refreshed: 2026-12-04 19:48:10 (Asia/Seoul)
+> Last Refreshed: 2026-12-05 12:00:35 (Asia/Seoul)
 
 ## Quick Status
 | Metric | Status | Note |
 | :--- | :--- | :--- |
 | **Daily Update** | **Running** | See `news/` for today |
-| **Database** | 614 URLs | `wiki.db` size: 22827008 bytes |
+| **Database** | 604 URLs | `wiki.db` size: 22822912 bytes |
 | **Machine Status** | See `system_status.md` | This page is a hub, not the source of truth |
 
 ## System Snapshot
