@@ -1,30 +1,41 @@
 # 링크 건강검진
 
-> 갱신: 2026-12-04 17:20 (Asia/Seoul) · 대상 URL: 1255 (최대 100)
+> 갱신: 2026-12-06 02:19 (Asia/Seoul) · 대상 URL: 1258 (최대 100)
 
-- OK: **385** / WARN: **13** / BAD: **2** / UNCHECKED: **855**
+- OK: **370** / WARN: **23** / BAD: **3** / UNCHECKED: **862**
 - 검사 범위 밖 URL과 자동 접근을 생략한 URL은 정상으로 간주하지 않습니다.
 
 ## BAD (수정/교체 권장 — 404는 자동 태깅됨)
 
+- (404) https://mk.co.kr/amp/12162117 · GET fallback
 - (404) https://mk.co.kr/amp/12179279 · GET fallback (cached within 7 days)
 - (404) https://mk.co.kr/amp/12179236 · GET fallback (cached within 7 days)
 
 ## WARN (차단/리다이렉트/확인 필요)
 
-- (200) https://www.youtube.com/watch · Article redirected to homepage
-- (-) https://www.youtube.c · error: URLError
-- (-) https://www.yo · error: URLError
-- (403) https://www.news1.kr/industry/distribution/6357147 · GET fallback (cached within 7 days)
-- (403) https://www.news1.kr/industry/distribution/6300203 · GET fallback (cached within 7 days)
-- (-) https://www.youtube.com/watch?v=HtFE5yr27mQ · Video metadata unavailable: HTTPError (cached within 7 days)
+- (-) https://v.daum.net/v/20260928040129745 · error: URLError
+- (-) https://v.daum.net/v/20260221154644442 · error: URLError
+- (-) https://v.daum.net/v/20260225151725007 · error: URLError
+- (-) https://v.daum.net/v/20260319060143629 · error: URLError
+- (-) https://v.daum.net/v/20260222160244500 · error: URLError
+- (-) https://v.daum.net/v/2YXpnXe4Al · error: URLError
+- (-) https://v.daum.net/v/20260707155800017 · error: URLError
+- (-) https://v.daum.net/v/20260720101907247 · error: URLError
+- (-) https://v.daum.net/v/80dPPWQ95g · error: URLError
+- (-) https://www.youtube.com/watch?v=4xQyMVgtIXQ · Video metadata unavailable: HTTPError
+- (-) https://v.daum.net/v/20260920222309450 · error: URLError
+- (-) https://v.daum.net/v/Bij7ICfzmE · error: URLError
+- (-) https://v.daum.net/v/20260801063838267 · error: URLError
 - (-) https://www.youtube.com/watch?v=gcRf8JuaHw8 · Video metadata unavailable: HTTPError (cached within 7 days)
-- (403) https://www.news1.kr/industry/distribution/6299795 · GET fallback (cached within 7 days)
-- (500) https://segye.com/ampView/20261019503806 · GET fallback (cached within 7 days)
+- (403) https://www.news1.kr/industry/distribution/6300203 · GET fallback (cached within 7 days)
 - (-) https://www.youtube.com/watch?v=VFL9kEL90Qw · Video metadata unavailable: HTTPError (cached within 7 days)
 - (-) https://www.youtube.com/watch?v=1Fev1h1R3TU · Video metadata unavailable: HTTPError (cached within 7 days)
+- (500) https://segye.com/ampView/20261019503806 · GET fallback (cached within 7 days)
 - (-) https://www.youtube.com/watch?v=RuxvdOq_nuI · Video metadata unavailable: HTTPError (cached within 7 days)
+- (-) https://www.youtube.com/watch?v=HtFE5yr27mQ · Video metadata unavailable: HTTPError (cached within 7 days)
+- (403) https://www.news1.kr/industry/distribution/6299795 · GET fallback (cached within 7 days)
 - (403) https://www.news1.kr/entertain/celebrity-topic/6302527 · GET fallback (cached within 7 days)
+- (403) https://www.news1.kr/industry/distribution/6357147 · GET fallback (cached within 7 days)
 
 ## UNCHECKED (미검사)
 
@@ -32,199 +43,199 @@
 - (-) https://www.instagram.com/p/CWvduIJt1P2/ · social platform requires source-specific verification
 - (-) https://www.instagram.com/goyounjung/ · social platform requires source-specific verification
 - (-) https://www.instagram.com/maakorea/ · social platform requires source-specific verification
-- (-) https://www.google.com/maps/search/?api=1&query=%EC%A0%95%EB%8F%99%EA%B8%B8%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%A0%95%EB%8F%99%EA%B8%B8%2033%20%EC%8B%9C%EC%B2%AD%EC%97%AD10%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
-- (-) https://about.netflix.com/en/news/sweet-home-season-2-main-trailer · awaiting rotating check
-- (-) https://about.netflix.com/ko/news/can-this-love-be-translated-wt-confirmed-for-production · awaiting rotating check
-- (-) https://news.sbs.co.kr/news/endPage.do?news_id=N1008402330 · awaiting rotating check
-- (-) https://www.koreafilm.or.kr/library/search/video/114983 · awaiting rotating check
-- (-) https://kstar.kbs.co.kr/list_view.html?idx=361830 · awaiting rotating check
-- (-) https://www.youtube.com/playlist?list=PLr0T5CaHaPwVWLdtQIwORp6OT6hlvfVAN · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=tbP6O6ubKC8 · awaiting rotating check
-- (-) https://www.fnnews.com/news/202611201440321928 · awaiting rotating check
-- (-) https://news.nate.com/view/20250825n17937 · awaiting rotating check
-- (-) https://www.harpersbazaar.co.kr/article/1912108 · awaiting rotating check
-- (-) https://youtu.be/TrDLHYVJ4w8 · awaiting rotating check
-- (-) https://www.mk.co.kr/en/entertain/12198087 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=CNSkB8WOHVU · awaiting rotating check
-- (-) https://www.sportsworldi.com/newsView/20230901503040 · awaiting rotating check
-- (-) https://www.esquirekorea.co.kr/article/68124 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=38.0598167%2C128.6672466 · awaiting rotating check
-- (-) https://www.mk.co.kr/jp/hot-issues/12163132 · awaiting rotating check
-- (-) https://www.youtube.com/feeds/videos.xml?channel_id=UC9w-h_ciMmX64TcLRcb1xPg · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=2aKjCQtvItg · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=iAt7p3x9WVg · awaiting rotating check
-- (-) https://sports.donga.com/ent/article/all/20261008/134809436/1 · awaiting rotating check
-- (-) https://www.wkorea.com/2026/03/03/%ea%b3%a0%ec%9c%a4%ec%a0%95-%eb%8d%94%eb%b8%94%ec%9c%a0-%eb%94%94%ec%a7%80%ed%84%b8-%ec%bb%a4%eb%b2%84/ · awaiting rotating check
-- (-) https://sports.donga.com/ent/article/all/20260723/134348815/1 · awaiting rotating check
-- (-) https://www.harpersbazaar.co.kr/article/1911558 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=2YpDoXOh_44 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=36.7918074%2C127.0077147 · awaiting rotating check
-- (-) https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295 · awaiting rotating check
-- (-) https://news.jtbc.co.kr/article/NB12288396 · awaiting rotating check
-- (-) https://www.etnews.com/20230823000317 · awaiting rotating check
-- (-) https://www.youtube.com/feeds/videos.xml?channel_id=UCNIiH_4ArJNd_cDZApZ7AFg · awaiting rotating check
-- (-) https://biz.chosun.com/en/en-entertainment/2026/09/29/26QQGMLYXBGVXOSL7UKGU3EZ2M · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=EVYGOTtUB9o · awaiting rotating check
-- (-) https://mydaily.co.kr/page/view/2026101811451289251 · awaiting rotating check
-- (-) https://news.jtbc.co.kr/article/NB12276427 · awaiting rotating check
-- (-) https://www.tving.com/contents/P001768976 · awaiting rotating check
-- (-) https://fashionseoul.com/224549 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EC%97%B4%EB%A6%B0%EC%86%A1%ED%98%84%EB%85%B9%EC%A7%80%EA%B4%91%EC%9E%A5%EC%95%9E%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%86%A1%ED%98%84%EB%8F%99%2061-1%20%EC%95%88%EA%B5%AD%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%ED%8C%8C%ED%81%AC%ED%95%98%EC%96%8F%ED%8A%B8%20%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%ED%85%8C%ED%97%A4%EB%9E%80%EB%A1%9C%20606%20%EC%82%BC%EC%85%A9%EC%97%AD2%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=qQSpVs5Tb2k · awaiting rotating check
-- (-) https://news.sbs.co.kr/news/endPage.do?news_id=N1008362847 · awaiting rotating check
-- (-) https://kstar.kbs.co.kr/list_view.html?idx=274438 · awaiting rotating check
-- (-) https://www.marieclairekorea.com/beauty/2026/05/the-ultimate-skincare-ritual/ · awaiting rotating check
-- (-) https://www.mydaily.co.kr/ · awaiting rotating check
-- (-) https://news.jtbc.co.kr/article/NB12323835 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=Nwqj11gWWYU · awaiting rotating check
-- (-) https://www.topstarnews.net/news/articleView.html?idxno=16256763 · awaiting rotating check
-- (-) https://enews.imbc.com/News/ViewAmp/508207 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=tcjOpQ2J0Kc · awaiting rotating check
-- (-) https://www.sportschosun.com/ext/2026-10-28/202610280100179890012020 · awaiting rotating check
-- (-) https://news.nate.com/view/20230823n22221 · awaiting rotating check
-- (-) https://rataplan.co.kr/ · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=xk1G-IxgcQM · awaiting rotating check
-- (-) https://www.joongang.co.kr/article/25470836 · awaiting rotating check
-- (-) https://mbiz.heraldcorp.com/article/10898312 · awaiting rotating check
-- (-) https://biz.chosun.com/entertainment/tv/2026/09/17/MIYDCYZRGI2TKOBUG4YTIN3GME · awaiting rotating check
-- (-) https://isplus.com/article/view/isp202611070392 · awaiting rotating check
-- (-) https://www.wkorea.com/2024/05/17/%eb%9d%bc%eb%94%94%ec%98%a4-%ec%83%a4%eb%84%ac%ec%97%90-%ea%b3%a0%ec%9c%a4%ec%a0%95%ec%9d%b4-%eb%93%b1%ec%9e%a5%ed%96%88%eb%8b%a4/ · awaiting rotating check
-- (-) https://busan.fnnews.com/news/202610190723310905 · awaiting rotating check
-- (-) https://www.mk.co.kr/en/hot-issues/12179236 · awaiting rotating check
-- (-) https://tv.jtbc.co.kr/lawschool · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EC%B2%AD%EC%99%80%EB%8C%80%EB%A1%9C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%ED%8C%94%ED%8C%90%EB%8F%99%20122 · awaiting rotating check
-- (-) https://news.jtbc.co.kr/article/NB12291543 · awaiting rotating check
-- (-) https://www.starnewskorea.com/star/2026/04/28/2026042820102693602 · awaiting rotating check
-- (-) https://dkdleljh.github.io/goyounjung/images/photos/work-law-school-640.webp · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=bog8uOI0VlU · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=LN0-DaAz4_k · awaiting rotating check
-- (-) https://youtu.be/76aAMPpCTb4 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=NWGjwNuZJt8 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%20%EC%95%84%EC%BF%A0%EC%95%84%EB%A6%AC%EC%9B%80%20%EC%84%9C%EC%9A%B8%20%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EC%98%AC%EB%A6%BC%ED%94%BD%EB%A1%9C%20300 · awaiting rotating check
-- (-) https://www.fnnews.com/news/202610191033509808 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=r42b0PfppHs · awaiting rotating check
-- (-) https://www.gqkorea.co.kr/ · awaiting rotating check
-- (-) https://www.topstarnews.net/news/articleView.html?idxno=16252056 · awaiting rotating check
-- (-) https://news.kbs.co.kr/ · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=UExFBls3pBs · awaiting rotating check
-- (-) https://www.cosmopolitan.co.kr/article/1908675 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EC%95%84%EC%9D%B4%EB%9F%AC%EB%B8%8C%ED%8E%8D%20%EA%B0%95%EB%82%A8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%ED%85%8C%ED%97%A4%EB%9E%80%EB%A1%9C4%EA%B8%B8%2045 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90%20%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EB%A7%88%EC%82%B0%ED%95%A9%ED%8F%AC%EA%B5%AC%20%EA%B2%BD%EB%82%A8%EB%8C%80%ED%95%99%EB%A1%9C%207 · awaiting rotating check
-- (-) https://www.starnewskorea.com/star/2026/10/19/2026101910190242365 · awaiting rotating check
-- (-) https://www.marieclairekorea.com/fashion/2024/07/chanel-29/ · awaiting rotating check
-- (-) https://tenasia.hankyung.com/ · awaiting rotating check
-- (-) https://www.youtube.com/feeds/videos.xml?channel_id=UC-uIpGINZDL-VIHQQzJW8jw · awaiting rotating check
-- (-) https://carrotins.com/ · awaiting rotating check
-- (-) https://www.disneyplus.com/ko-kr/browse/entity-44e36964-f5f2-4c67-a2b0-aa3d609fc856 · awaiting rotating check
-- (-) https://www.marieclairekorea.com/fashion/2026/09/k-soft-power · awaiting rotating check
-- (-) https://www.gpkorea.com/news/articleView.html?idxno=97354 · awaiting rotating check
-- (-) https://www.google.com/search?q=site%3Agqkorea.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95 · awaiting rotating check
-- (-) https://dkdleljh.github.io/goyounjung/images/photos/work-deaths-game-640.webp · awaiting rotating check
+- (-) https://www.tving.com/contents/P001748996 · awaiting rotating check
 - (-) https://www.mk.co.kr/news/hot-issues/12180324 · awaiting rotating check
-- (-) http://enter.etoday.co.kr/news/view/292714 · awaiting rotating check
-- (-) https://www.elle.co.kr/article/1902874 · awaiting rotating check
-- (-) https://www.sportschosun.com/en/celebrity/2026-10-20/202610200100124710008115 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=lHlTTje9uZI · awaiting rotating check
-- (-) https://www.news1.kr/entertain/celebrity-topic/6323852 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=Gokurakuji%20Station%2C%20Kamakura%2C%20Japan · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=oSBl3voJVn8 · awaiting rotating check
-- (-) https://kstar.kbs.co.kr/list_view.html?idx=363033 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=ftFxdBd6Fjs · awaiting rotating check
-- (-) https://www.sportsworldi.com/newsView/20261025503951 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%ED%83%80%EB%9D%BC%ED%8F%B4%EB%8C%84%EC%8A%A4%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%88%98%ED%91%9C%EB%A1%9C%2096%20%EC%A2%85%EB%A1%9C3%EA%B0%80%EC%97%AD15%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EB%84%A5%EC%8B%A0%20%EC%84%9C%EC%9A%B8%20%EA%B0%95%EC%84%9C%EA%B5%AC%20%EB%A7%88%EA%B3%A1%EC%A4%91%EC%95%99%EB%A1%9C%20172%20%EB%A7%88%EA%B3%A1%EB%82%98%EB%A3%A8%EC%97%AD2%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=NxaV6tOxm-U · awaiting rotating check
-- (-) https://www.starnewskorea.com/stview.php?no=2021061016204618571 · awaiting rotating check
-- (-) https://card.nonghyup.com/ · awaiting rotating check
-- (-) https://www.sportschosun.com/en/k-beauty/2026-09-11/202609110100078900005110 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=IpXM0VrhAYo · awaiting rotating check
-- (-) https://www.wkorea.com/2026/01/28/163cm-%ea%b3%a0%ec%9c%a4%ec%a0%95%ec%9d%98-%ed%82%a4-%ec%bb%a4-%eb%b3%b4%ec%9d%b4%eb%8a%94-%eb%8d%b0%ec%9d%bc%eb%a6%ac-%eb%a3%a9/ · awaiting rotating check
-- (-) https://www.sportschosun.com/en/culture/2026-09-24/202609240100164150010740 · awaiting rotating check
-- (-) https://www.elle.co.kr/article/1902676 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=mtju953Euec · awaiting rotating check
+- (-) https://www.google.com/search?q=site%3Amydaily.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=tYTPRqjgCzs · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=gBiZSaPGeEE · awaiting rotating check
+- (-) https://biz.chosun.com/en/en-entertainment/2026/09/30/KVCL3FMVBJFNJCSNRKSKSSCGRM · awaiting rotating check
+- (-) https://tvn.cjenm.com/ko/program/%EC%96%B8%EC%A0%A0%EA%B0%80%EB%8A%94-%EC%8A%AC%EA%B8%B0%EB%A1%9C%EC%9A%B8-%EC%A0%84%EA%B3%B5%EC%9D%98%EC%83%9D%ED%99%9C/ · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=jfLoPFMqKuw · awaiting rotating check
+- (-) https://commons.wikimedia.org/wiki/File:Go_Youn-jung_on_January_26%2C_2025.png · awaiting rotating check
 - (-) https://noblesse.com/feed/ · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=43.3201907%2C11.3284831 · awaiting rotating check
-- (-) https://www.youtube.com/channel/UCQ2O-iftmnlfrBuNsUUTofQ · awaiting rotating check
-- (-) https://tvn.cjenm.com/ko/heispsychometric/photo1/ · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=ukxvimnPlhY · awaiting rotating check
-- (-) https://www.koreatimes.co.kr/entertainment/shows-dramas/20260505/iu-go-youn-jung-shin-hae-sun-defy-ratings-slump-in-rare-weekend-drama-surge · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=T5wffWl2DQI · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=Heritage%20Park%20Historical%20Village%2C%20Calgary · awaiting rotating check
-- (-) https://www.newsis.com/entertainment/ · awaiting rotating check
-- (-) https://www.sportsseoul.com/news/read/1643814 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EA%B7%B8%EB%9E%9C%EB%93%9C%20%EB%A8%B8%ED%81%90%EC%96%B4%20%EC%9E%84%ED%94%BC%EB%A6%AC%EC%96%BC%20%ED%8C%B0%EB%A6%AC%EC%8A%A4%20%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%96%B8%EC%A3%BC%EB%A1%9C%20640%20%ED%95%99%EB%8F%99%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
-- (-) https://kstar.kbs.co.kr/list_view.html?idx=220920 · awaiting rotating check
-- (-) https://news.jtbc.co.kr/article/NB12328999 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=R9LyACXS_DU · awaiting rotating check
-- (-) https://biz.heraldcorp.com/article/10907599 · awaiting rotating check
-- (-) https://www.marieclairekorea.com/fashion/fashion_pictorial/2026/10/quiet-paradox · awaiting rotating check
-- (-) https://www.marieclairekorea.com/celebrity/2025/11/2025-asa-beyondcinema-2/ · awaiting rotating check
-- (-) https://mbiz.heraldcorp.com/article/10907599 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=FFGiM0NDJIQ · awaiting rotating check
-- (-) https://www.chosun.com/english/kpop-culture-en/2026/07/13/2PNKYX7MYFBAJPOBFWLF5FOWKI · awaiting rotating check
-- (-) https://biz.chosun.com/en/en-entertainment/2026/09/20/FXB5PLKOTVEW5JFXLAIO4I2UCI · awaiting rotating check
-- (-) http://www.inews24.com/view/1991164 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%ED%8F%AC%EC%98%B9%EB%82%A8%20%EB%8B%B9%EC%82%B0%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%20%EB%8B%B9%EC%82%B0%EB%A1%9C48%EA%B8%B8%2015%20%EB%8B%B9%EC%82%B0%EC%97%AD4%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=37.4634593%2C126.4417093 · awaiting rotating check
-- (-) https://www.chosun.com/entertainments/broadcast/2026/11/06/MZSTKZDGGBSDMMBQGMZTCNZWGU · awaiting rotating check
-- (-) https://www.harpersbazaar.co.kr/tag/%EA%B3%A0%EC%9C%A4%EC%A0%95%20%ED%99%94%EB%B3%B4 · awaiting rotating check
-- (-) https://dkdleljh.github.io/goyounjung/images/photos/press-960.webp · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=MsYmvJm-QqU · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EC%82%B0%EB%A8%B8%EB%A3%A8%EB%86%8D%EC%9B%90%20%EA%B2%BD%EA%B8%B0%20%ED%8C%8C%EC%A3%BC%EC%8B%9C%20%EC%A0%81%EC%84%B1%EB%A9%B4%20%EC%9C%97%EB%B0%B0%EC%9A%B0%EB%8B%88%EA%B8%B8%20441-25 · awaiting rotating check
-- (-) https://www.news1.kr/photos/8036194 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=43.1120299%2C12.3887613 · awaiting rotating check
-- (-) https://youtu.be/aRrlD-9WIbk · awaiting rotating check
-- (-) https://www.harpersbazaar.co.kr/article/1905885 · awaiting rotating check
-- (-) https://www.chosun.com/english/kpop-culture-en/2026/07/07/FFRPJDIJRZGOLAWADMYMS7PE3Y · awaiting rotating check
-- (-) https://www.mydaily.co.kr/page/view/2026020313291419433 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=2ViPUie3LPQ · awaiting rotating check
-- (-) https://www.osen.co.kr/article/G1112905134 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=saTuQ4dI75g · awaiting rotating check
-- (-) https://www.xportsnews.com/article/2208757 · awaiting rotating check
-- (-) https://dkdleljh.github.io/goyounjung/images/photos/work-resident-playbook-640.webp · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=P4OOEL9MIEI · awaiting rotating check
-- (-) https://www.sisaweek.com/news/articleView.html?idxno=233219 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=bxA0Lmbh4yk · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%EC%97%AC%EC%9E%90%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%ED%99%94%EB%9E%91%EB%A1%9C%20621 · awaiting rotating check
-- (-) https://www.wkorea.com/2026/09/07/%eb%b0%b0%ec%9a%b0-%ea%b3%a0%ec%9c%a4%ec%a0%95%ea%b3%bc-%ed%95%a8%ea%bb%98%ed%95%9c-%ed%8b%b0%ed%8c%8c%eb%8b%88-%ed%95%98%eb%93%9c%ec%9b%a8%ec%96%b4-%ec%ba%a0%ed%8e%98%ec%9d%b8/ · awaiting rotating check
-- (-) https://kstar.kbs.co.kr/list_view.html?idx=389107 · awaiting rotating check
-- (-) https://extmovie.com/movietalk/86419918 · awaiting rotating check
-- (-) https://www.starnewskorea.com/en/star/2026/10/19/2026101910190242365 · awaiting rotating check
-- (-) https://www.starnewskorea.com/ · awaiting rotating check
-- (-) https://www.wkorea.com/2026/06/22/고윤정과-샤넬의-향기로운-여정/ · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EC%8B%A0%ED%9D%A5%EC%8B%9C%EC%9E%A5%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9A%A9%EC%82%B0%EB%8F%992%EA%B0%80%201-457 · awaiting rotating check
-- (-) https://www.starnewskorea.com/search?searchword=%EA%B3%A0%EC%9C%A4%EC%A0%95 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=PhmAIoXoLRc · awaiting rotating check
-- (-) https://jp.sportalkorea.com/news/articleView.html?idxno=48984 · awaiting rotating check
-- (-) https://www.elle.co.kr/ · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=5ZV20aeJWSo · awaiting rotating check
-- (-) https://mydaily.co.kr/page/view/2022072719409407409 · awaiting rotating check
-- (-) https://news.sbs.co.kr/news/endPage.do?news_id=N1008655003 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=MLhOuwjcrmo · awaiting rotating check
-- (-) https://news.nate.com/view/20231026n28152 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=CwXikVNHUsw · awaiting rotating check
-- (-) https://www.cosmopolitan.co.kr/article/1909388 · awaiting rotating check
-- (-) https://www.chosun.com/entertainments/enter_general/2026/08/27/MM4TGZRXGM2DEOBRGZRTMMLFHE · awaiting rotating check
-- (-) https://v.daum.net/v/80dPPWQ95g · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EB%A0%88%EC%9D%B4%EC%96%B4%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A47%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%ED%95%9C%EA%B0%95%EB%8C%80%EB%A1%9C98%EA%B0%80%EA%B8%B8%207 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=FjFzmvs_qBg · awaiting rotating check
-- (-) https://www.hwgeneralins.com/ · awaiting rotating check
-- (-) https://kstar.kbs.co.kr/person_view.html?idx=220921 · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=v6QZ1y5Wdn0 · awaiting rotating check
-- (-) https://www.harpersbazaar.co.kr/article/1912217 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EB%82%A8%EC%82%B0%ED%83%80%EC%9B%8C%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EB%82%A8%EC%82%B0%EA%B3%B5%EC%9B%90%EA%B8%B8%20105%20%EB%8F%99%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD6%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=u_JMAEVGZIo · awaiting rotating check
-- (-) https://www.google.com/search?q=site%3Aelle.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95 · awaiting rotating check
-- (-) https://www.harpersbazaar.co.kr/article/1911869 · awaiting rotating check
-- (-) https://www.google.com/maps/search/?api=1&query=%EC%BA%90%EC%8A%AC%EC%95%84%EC%94%A8%EC%8B%9C%20%EA%B2%BD%EA%B8%B0%20%EC%96%91%ED%8F%89%EA%B5%B0%20%EA%B0%95%ED%95%98%EB%A9%B4%20%EA%B0%95%EB%82%A8%EB%A1%9C%20319 · awaiting rotating check
 - (-) https://www.youtube.com/watch?v=TmVnSCMrwqI · awaiting rotating check
-- (-) https://www.harpersbazaar.co.kr/ · awaiting rotating check
-- (-) https://www.didierdubot.co.kr/ · awaiting rotating check
-- (-) https://www.topstarnews.net/news/articleView.html?idxno=16225747 · awaiting rotating check
-- (-) https://www.marieclairekorea.com/beauty/2025/08/chanel-beauty-go-youn-jung/ · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=N1P8shHHxWc · awaiting rotating check
-- (-) https://www.youtube.com/watch?v=YAvlwawl7G4 · awaiting rotating check
-- (-) https://www.harpersbazaar.co.kr/article/74033 · awaiting rotating check
+- (-) https://www.spotvnews.co.kr/news/articleView.html?idxno=627770 · awaiting rotating check
+- (-) https://www.google.com/search?q=site%3Acosmopolitan.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95 · awaiting rotating check
+- (-) https://kstar.kbs.co.kr/list_view.html?idx=362628 · awaiting rotating check
+- (-) https://www.yunjac.com/ · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EB%A6%BC%EC%83%81%EA%B0%80%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%9D%84%EC%A7%80%EB%A1%9C%20157%20%EC%9D%84%EC%A7%80%EB%A1%9C4%EA%B0%80%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=2aKjCQtvItg · awaiting rotating check
+- (-) https://www.insight.co.kr/news/354381 · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%EC%86%94%EC%B0%AC%EA%B3%B5%EC%9B%90%20%EC%9D%B8%EC%B2%9C%20%EC%97%B0%EC%88%98%EA%B5%AC%20%EC%BB%A8%EB%B2%A4%EC%8B%9C%EC%95%84%EB%8C%80%EB%A1%9C391%EB%B2%88%EA%B8%B8%2020 · awaiting rotating check
+- (-) https://www.tenasia.co.kr/article/2026042942044 · awaiting rotating check
+- (-) https://www.elle.co.kr/ · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=qdCkb---pCA · awaiting rotating check
+- (-) https://news.jtbc.co.kr/article/NB12323835 · awaiting rotating check
+- (-) https://v.daum.net/v/Bodvq71y04 · awaiting rotating check
+- (-) https://www.sportsworldi.com/newsView/20230901503040 · awaiting rotating check
+- (-) https://www.wkorea.com/2026/06/22/%ea%b3%a0%ec%9c%a4%ec%a0%95%ea%b3%bc-%ec%83%a4%eb%84%ac%ec%9d%98-%ed%96%a5%ea%b8%b0%eb%a1%9c%ec%9a%b4-%ec%97%ac%ec%a0%95/ · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=lHlTTje9uZI · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=EVYGOTtUB9o · awaiting rotating check
+- (-) https://news.jtbc.co.kr/article/NB12291543 · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=Gokurakuji%20Station%2C%20Kamakura%2C%20Japan · awaiting rotating check
+- (-) https://www.allurekorea.com/2023/08/21/__trashed-11-2/ · awaiting rotating check
+- (-) https://dkdleljh.github.io/goyounjung/images/photos/work-sweethome-2-640.webp · awaiting rotating check
+- (-) https://www.yna.co.kr/view/AKR20201009055300005 · awaiting rotating check
+- (-) https://www.youtube.com/shorts/-lXodlhAXzo · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%ED%92%8D%EB%AF%B8%20%EC%9D%B8%EC%B2%9C%20%EC%A4%91%EA%B5%AC%20%EC%B0%A8%EC%9D%B4%EB%82%98%ED%83%80%EC%9A%B4%EB%A1%9C%2054-2%20%EC%9D%B8%EC%B2%9C%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=2ViPUie3LPQ · awaiting rotating check
+- (-) https://www.allurekorea.com/2024/07/20/%ec%83%a4%eb%84%ac%eb%b3%b4%eb%8b%a4-000-%ea%b3%a0%ec%9c%a4%ec%a0%95-%ed%94%bd-%eb%93%9c%eb%a0%88%ec%8a%a4%eb%8a%94-%eb%ac%b4%ec%97%87feat-%ec%b2%ad%eb%a3%a1%ec%96%b4%ec%9b%8c%ec%a6%88/ · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%EC%9D%B8%ED%8F%AC%EB%A9%94%EC%9D%B4%EC%85%98%EC%B9%B4%ED%8E%98%20%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%97%AD%EC%82%BC%EB%A1%9C%20121%20%EA%B0%95%EB%82%A8%EC%97%AD4%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
+- (-) https://www.sportsseoul.com/news/read/1642385 · awaiting rotating check
+- (-) https://www.tenasia.co.kr/article/2026090158504 · awaiting rotating check
+- (-) https://bsa.blueaward.co.kr/bbs/board.php?bo_table=bsa_awards&history_no=3 · awaiting rotating check
+- (-) https://www.allurekorea.com/2026/03/01/%ea%b0%95%eb%af%bc%ea%b2%bd-%ea%b3%a0%ec%9c%a4%ec%a0%95-%ea%b0%99%ec%9d%80-%ec%97%ac%ec%84%b1%ec%8a%a4%eb%9f%ac%ec%9b%80%ec%9d%84-%ec%9b%90%ed%95%9c%eb%8b%a4%eb%a9%b4-%e3%85%87%e3%85%87%eb%b6%80/ · awaiting rotating check
+- (-) https://www.wkorea.com/2024/05/22/%ea%b3%a0%ec%9c%a4%ec%a0%95%ea%b3%bc-%ec%83%a4%eb%84%ac%ec%9d%98-%ec%82%ac%ec%a0%81%ec%9d%b8-%ec%8b%9c%ea%b0%84/ · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=aoieZ18zXzY · awaiting rotating check
+- (-) https://creativecommons.org/licenses/by/4.0/ · awaiting rotating check
+- (-) https://sports.khan.co.kr/article/202610171211003 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=UIyN_9iAhzA · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=pyrwTv8aS-E · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=NxaV6tOxm-U · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%EC%97%90%EC%9D%B4%ED%8E%99%EC%8A%A4%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D%20%EB%B2%A0%EC%9D%B4%EC%8A%A4%20%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%B4%88%EA%B5%AC%20%EB%B0%94%EC%9A%B0%EB%AB%BC%EB%A1%9C7%EA%B8%B8%203 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=OOolNSnvHzA · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=mS7bCuVTdlo · awaiting rotating check
+- (-) https://kstar.kbs.co.kr/list_view.html?idx=277651 · awaiting rotating check
+- (-) https://www.elle.co.kr/article/1902874 · awaiting rotating check
+- (-) https://clubclio.co.kr/shop/brandsList/121733000000000/brand/3 · awaiting rotating check
+- (-) http://www.osen.co.kr/article/G1112912789 · awaiting rotating check
+- (-) https://kstar.kbs.co.kr/list_view.html?idx=274438 · awaiting rotating check
+- (-) https://www.google.com/search?q=site%3Avogue.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95 · awaiting rotating check
+- (-) https://v.daum.net/v/pL9xFqYCCF?f=p · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=n_xjhISyfzQ · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=43.3191872%2C11.3305078 · awaiting rotating check
+- (-) https://www.singleskorea.com/api/article-search · awaiting rotating check
+- (-) https://www.youtube.com/feeds/videos.xml?channel_id=UCBAEVMr0li9YYF8IwZHfusw · awaiting rotating check
+- (-) https://kstar.kbs.co.kr/list_view.html?idx=343890 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=6EVIaSO3Rrg · awaiting rotating check
+- (-) https://www.vogue.co.kr/2024/05/03/%EC%83%A4%EB%84%AC-%ED%81%AC%EB%A3%A8%EC%A6%88-2024-25-%EC%87%BC%EC%97%90-%EC%B0%B8%EC%84%9D%ED%95%9C-%EA%B3%A0%EC%9C%A4%EC%A0%95/ · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%EB%A1%AF%EB%8D%B0%EC%BD%98%EC%84%9C%ED%8A%B8%ED%99%80%20%EC%84%9C%EC%9A%B8%20%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EC%98%AC%EB%A6%BC%ED%94%BD%EB%A1%9C%20300%20%EC%9E%A0%EC%8B%A4%EC%97%AD10%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=Goryo%20Shrine%2C%20Kamakura%2C%20Japan · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=R9LyACXS_DU · awaiting rotating check
+- (-) https://www.starnewskorea.com/star/2026/11/04/2026110423223155579 · awaiting rotating check
+- (-) https://www.gqkorea.co.kr/2023/09/20/%ec%8a%ac%ea%b8%b0%eb%a1%9c%ec%9a%b4-%ec%9d%98%ec%82%ac%ec%83%9d%ed%99%9c-%ec%8a%a4%ed%95%80%ec%98%a4%ed%94%84-%ea%b3%a0%ec%9c%a4%ec%a0%95-%ec%a3%bc%ec%9d%b8%ea%b3%b5/ · awaiting rotating check
+- (-) https://kstar.kbs.co.kr/list_view.html?idx=387125 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=P-4LO1vgNgY · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=cKjSKAE0lbw · awaiting rotating check
+- (-) https://search.naver.com/search.naver?where=news&query=%EA%B3%A0%EC%9C%A4%EC%A0%95 · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EB%84%A5%EC%8B%A0%20%EC%84%9C%EC%9A%B8%20%EA%B0%95%EC%84%9C%EA%B5%AC%20%EB%A7%88%EA%B3%A1%EC%A4%91%EC%95%99%EB%A1%9C%20172%20%EB%A7%88%EA%B3%A1%EB%82%98%EB%A3%A8%EC%97%AD2%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
+- (-) https://www.harpersbazaar.co.kr/article/1903817 · awaiting rotating check
+- (-) https://www.chosun.com/entertainments/broadcast/2026/01/17/GBQTOZJTMRRDCYJTHFRDMNDFGQ · awaiting rotating check
+- (-) https://www.marieclairekorea.com/fashion/2025/10/leather-jacket-4/ · awaiting rotating check
+- (-) https://dkdleljh.github.io/goyounjung/images/photos/portrait-960.webp · awaiting rotating check
+- (-) https://www.elle.co.kr/article/1903405 · awaiting rotating check
+- (-) https://biz.chosun.com/en/en-entertainment/2026/10/19/FMNNYBJXZZANHAXP4SD5C2KSH4?outputType=amp · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=0m4DDcq5fxs · awaiting rotating check
+- (-) https://news.jtbc.co.kr/article/NB12294742 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=saTuQ4dI75g · awaiting rotating check
+- (-) https://www.chosun.com/english/kpop-culture-en/2026/09/27/AIKQCRVVSFEWJASS6TASCC3AHA · awaiting rotating check
+- (-) https://m.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20211792 · awaiting rotating check
+- (-) https://www.starnewskorea.com/star/2026/06/15/2026061514100948071 · awaiting rotating check
+- (-) https://www.wkorea.com/2022/12/31/%ec%9a%94%ec%a6%98-%eb%82%9c%eb%a6%ac-%eb%82%9c-%ea%b3%a0%ec%9c%a4%ec%a0%95/ · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=tbP6O6ubKC8 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=Lnss4szyhWQ · awaiting rotating check
+- (-) https://news.sbs.co.kr/news/endPage.do?news_id=N1008402330 · awaiting rotating check
 - (-) https://news.sbs.co.kr/news/endPage.do?news_id=N1008373667 · awaiting rotating check
-- (-) https://www.google.com/search?q=site%3Anewsis.com+%EA%B3%A0%EC%9C%A4%EC%A0%95 · awaiting rotating check
-- (-) https://www.cosmopolitan.co.kr/article/1912921 · awaiting rotating check
+- (-) https://sports.chosun.com/entertainment/ · awaiting rotating check
+- (-) https://www.tving.com/contents/P000820341 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=zoWkoFHI9PA · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=x-_GfgGq6oY · awaiting rotating check
+- (-) https://dkdleljh.github.io/goyounjung/images/photos/work-nambeol-640.webp · awaiting rotating check
+- (-) https://www.starnewskorea.com/en/star/2026/10/19/2026101910190242365 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=ETZbmmJZy0o · awaiting rotating check
+- (-) https://www.esquirekorea.co.kr/article/1901760 · awaiting rotating check
+- (-) https://m.radio.ytn.co.kr/interview_view.php?id=73903&s_mcd=0206 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=6iz4J7fb8RM · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=CwXikVNHUsw · awaiting rotating check
+- (-) https://about.netflix.com/en/news/the-school-nurse-files-starring-jung-yu-mi-and-nam-joo-hyuk-confirmed-for-september-25-release · awaiting rotating check
+- (-) https://www.chosun.com/english/kpop-culture-en/2026/09/20/QHK625VA2ZENRIS4SGYXPWATYM · awaiting rotating check
+- (-) https://www.starnewskorea.com/star/2026/10/19/2026101910190242365 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=IP3rrFXMar0 · awaiting rotating check
+- (-) https://www.youtube.com/feeds/videos.xml?channel_id=UCFL1sCAksD6_7JIZwwHcwjQ · awaiting rotating check
+- (-) https://www.wkorea.com/2026/06/16/%ea%b3%a0%ec%9c%a4%ec%a0%95-%eb%8d%94%eb%b8%94%ec%9c%a0-%eb%94%94%ec%a7%80%ed%84%b8-%ec%bb%a4%eb%b2%84-2/ · awaiting rotating check
+- (-) https://www.disneyplus.com/ko-kr/browse/entity-44e36964-f5f2-4c67-a2b0-aa3d609fc856 · awaiting rotating check
+- (-) https://www.topstarnews.net/news/articleView.html?idxno=16281264 · awaiting rotating check
+- (-) https://cafe.daum.net/goyounjung.fans · awaiting rotating check
+- (-) https://isplus.com/article/view/isp202610130117 · awaiting rotating check
+- (-) https://www.starnewskorea.com/stview.php?no=2021061016204618571 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=Ie15Ko8hdX0 · awaiting rotating check
+- (-) https://v.daum.net/v/20260821083411363?f=p · awaiting rotating check
+- (-) https://www.fnnews.com/news/202610191033509808 · awaiting rotating check
+- (-) https://www.wkorea.com/2026/03/03/%ea%b3%a0%ec%9c%a4%ec%a0%95-%eb%8d%94%eb%b8%94%ec%9c%a0-%eb%94%94%ec%a7%80%ed%84%b8-%ec%bb%a4%eb%b2%84/ · awaiting rotating check
+- (-) https://dkdleljh.github.io/goyounjung/images/photos/work-alchemy-of-souls-light-and-shadow-459.webp · awaiting rotating check
+- (-) https://v.daum.net/v/Q9gpBgFYwg · awaiting rotating check
+- (-) https://www.koreafilm.or.kr/library/search/video/114983 · awaiting rotating check
+- (-) https://www.marieclairekorea.com/beauty/2026/10/the-crush-night/ · awaiting rotating check
+- (-) https://www.cosmopolitan.co.kr/article/1909388 · awaiting rotating check
+- (-) https://www.youtube.com/feeds/videos.xml?channel_id=UC9w-h_ciMmX64TcLRcb1xPg · awaiting rotating check
+- (-) https://www.joongang.co.kr/article/25470836 · awaiting rotating check
+- (-) https://www.wkorea.com/ · awaiting rotating check
+- (-) https://www.peoplegate.co.kr/2025/09/marithefranois-girbaud-25_10.html · awaiting rotating check
+- (-) https://www.harpersbazaar.co.kr/article/1907200 · awaiting rotating check
+- (-) https://dkdleljh.github.io/goyounjung/images/photos/work-hunt-640.webp · awaiting rotating check
+- (-) https://dkdleljh.github.io/goyounjung/images/photos/work-moving-season-2-604.webp · awaiting rotating check
+- (-) https://mydaily.co.kr/page/view/2026110509222825863 · awaiting rotating check
+- (-) https://www.marieclairekorea.com/fashion/2026/09/k-soft-power/ · awaiting rotating check
+- (-) https://www.wkorea.com/2026/06/22/고윤정과-샤넬의-향기로운-여정/ · awaiting rotating check
+- (-) https://news.jtbc.co.kr/article/NB12294929 · awaiting rotating check
+- (-) https://www.spotvnews.co.kr/news/articleView.html?idxno=1014010 · awaiting rotating check
+- (-) https://tvn.cjenm.com/ko/hhw1_test/ · awaiting rotating check
+- (-) https://isplus.com/article/view/isp202611070379 · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=37.5297648%2C126.930814 · awaiting rotating check
+- (-) https://isplus.com/article/view/isp202610180070 · awaiting rotating check
+- (-) https://www.harpersbazaar.co.kr/search · awaiting rotating check
+- (-) https://www.xportsnews.com/article/2216643 · awaiting rotating check
+- (-) https://commons.wikimedia.org/wiki/File:Go_Youn-jung_for_Chanel_Beauty_at_the_2025_Marie_Claire_Asia_Star_Awards_%28September_2025%29_01.png · awaiting rotating check
+- (-) https://www.yuljehospital.com/ko/ · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=IyQONxh7Ix8 · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%EB%85%B9%EC%82%AC%ED%8F%89%EC%97%AD%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EB%85%B9%EC%82%AC%ED%8F%89%EB%8C%80%EB%A1%9C%20%EC%A7%80%ED%95%98%20195 · awaiting rotating check
+- (-) https://www.vogue.co.kr/2026/10/07/%EA%B3%A0%EC%9C%A4%EC%A0%95%EC%9D%B4-%EB%A7%88%EC%A3%BC%ED%95%9C-%EC%83%88%ED%95%98%EC%96%80-%EA%B2%A8%EC%9A%B8 · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%EB%A1%9C%EC%BB%AC%EC%8A%A4%ED%8B%B0%EC%B9%98%20%EC%95%BD%EC%88%98%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EB%8F%99%ED%98%B8%EB%A1%9C17%EA%B8%B8%2013%20%EB%8F%99%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD5%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=38.0598167%2C128.6672466 · awaiting rotating check
+- (-) https://www.newsis.com/view/NISX20260123_0003488532 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=51XurKBSgMo · awaiting rotating check
+- (-) https://news.google.com/search?q=%EA%B3%A0%EC%9C%A4%EC%A0%95&hl=ko&gl=KR&ceid=KR%3Ako · awaiting rotating check
+- (-) https://www.newsis.com/entertainment/ · awaiting rotating check
+- (-) https://www.cosmopolitan.co.kr/article/1907508 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=cXjP6D0FG3g · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=41.8888068%2C12.4642949 · awaiting rotating check
+- (-) https://www.cosmopolitan.co.kr/article/1899907 · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%EC%9C%A0%EB%8B%88%EB%B2%84%EC%84%A4%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0%20%EC%84%9C%EC%9A%B8%20%EA%B4%91%EC%A7%84%EA%B5%AC%20%EC%B2%9C%ED%98%B8%EB%8C%80%EB%A1%9C%20664%20%EC%95%84%EC%B0%A8%EC%82%B0%EC%97%AD3%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
+- (-) https://slv.kstarfashion.com/news/articleView.html?idxno=214777 · awaiting rotating check
+- (-) https://news.jtbc.co.kr/article/NB12299711 · awaiting rotating check
+- (-) https://commons.wikimedia.org/wiki/File:CTLBT_Presscon_01.jpg · awaiting rotating check
+- (-) https://www.mk.co.kr/news/hot-issues/10994612 · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%EC%8B%9C%EC%A6%88%EB%84%90%ED%85%8C%EC%9D%B4%EB%B8%94%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%8B%A0%ED%9D%A5%EB%A1%9C%2095-21 · awaiting rotating check
+- (-) https://maa.co.kr/artists/go-younjung · awaiting rotating check
+- (-) https://www.mk.co.kr/news/hot-issues/12162111 · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=COURT%205333%20%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%95%95%EA%B5%AC%EC%A0%95%EB%A1%9C8%EA%B8%B8%2026%20%EC%8B%A0%EC%82%AC%EC%97%AD8%EB%B2%88%EC%B6%9C%EA%B5%AC · awaiting rotating check
+- (-) https://www.vogue.co.kr/2022/02/21/%EA%B3%A0%EC%9C%A4%EC%A0%95%EC%9D%98-%EB%B4%84-%EB%B4%84-%EB%B4%84/ · awaiting rotating check
+- (-) https://www.chosun.com/entertainments/enter_general/2026/07/31/MMYDONTBMZSWMNZYGYYDQYZUGA · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=o6BJUZVgbH0 · awaiting rotating check
+- (-) https://dkdleljh.github.io/goyounjung/images/photos/press-960.webp · awaiting rotating check
+- (-) https://jp.sportalkorea.com/news/articleView.html?idxno=41679 · awaiting rotating check
+- (-) https://youtu.be/hV1sOJLuMN8 · awaiting rotating check
+- (-) https://ent.sbs.co.kr/news/article.do?article_id=E10010318881 · awaiting rotating check
+- (-) https://www.chosun.com/entertainments/broadcast/2026/11/06/MZSTKZDGGBSDMMBQGMZTCNZWGU · awaiting rotating check
+- (-) https://www.vogue.co.kr/2021/02/17/%ED%95%9C%EC%97%86%EC%9D%B4-%ED%88%AC%EB%AA%85%EC%97%90-%EA%B0%80%EA%B9%8C%EC%9A%B4-%EA%B3%A0%EC%9C%A4%EC%A0%95/ · awaiting rotating check
+- (-) https://www.mk.co.kr/en/hot-issues/12162111 · awaiting rotating check
+- (-) http://www.blueaward.co.kr/ · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=9WTmRv0HVyE · awaiting rotating check
+- (-) https://www.wkorea.com/2026/03/04/%ea%b3%a0%ec%9c%a4%ec%a0%95%ec%9d%b4-%ec%a0%84%ed%95%98%eb%8a%94-%eb%b4%84%eb%82%a0%ec%9d%98-%ec%86%8d%ec%82%ad%ec%9e%84/ · awaiting rotating check
+- (-) https://www.sisaweek.com/news/articleView.html?idxno=233219 · awaiting rotating check
+- (-) https://www.elle.co.kr/article/1874201 · awaiting rotating check
+- (-) https://www.marieclairekorea.com/tag/%EC%BD%94%EC%BD%94-%EB%A7%88%EB%93%9C%EB%AA%A8%EC%95%84%EC%A0%A4-%ED%81%AC%EB%9F%AC%EC%89%AC-%EC%95%95%EC%86%94%EB%A4%BC · awaiting rotating check
+- (-) https://www.sportschosun.com/entertainment/2026-10-29/202610290100189100012998 · awaiting rotating check
+- (-) https://www.marieclairekorea.com/beauty/2026/10/the-crush-night · awaiting rotating check
+- (-) https://www.cosmopolitan.co.kr/ · awaiting rotating check
+- (-) https://www.cosmopolitan.co.kr/search · awaiting rotating check
+- (-) https://www.google.com/maps/search/?api=1&query=%EC%BA%90%EC%8A%AC%EC%95%84%EC%94%A8%EC%8B%9C%20%EA%B2%BD%EA%B8%B0%20%EC%96%91%ED%8F%89%EA%B5%B0%20%EA%B0%95%ED%95%98%EB%A9%B4%20%EA%B0%95%EB%82%A8%EB%A1%9C%20319 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=qOIp6glzClA · awaiting rotating check
+- (-) https://www.sportsworldi.com/newsView/20261025503951 · awaiting rotating check
+- (-) https://www.mk.co.kr/news/hot-issues/12161158 · awaiting rotating check
+- (-) https://kstar.kbs.co.kr/list_view.html?idx=405372 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=B5IQqZDSRjk · awaiting rotating check
+- (-) https://www.google.com/search?q=site%3Awkorea.com+%EA%B3%A0%EC%9C%A4%EC%A0%95 · awaiting rotating check
+- (-) https://www.cosinkorea.com/news/article.html?no=37792 · awaiting rotating check
+- (-) https://www.youtube.com/watch?v=VbIgYqi1sMY · awaiting rotating check
