@@ -300,3 +300,9 @@
 - ['샤넬' 고윤정, 로마의 여신](https://www.mydaily.co.kr/page/view/2026120416200243528) · 마이데일리 · 내용은 원문 보도 기준
 - [샤넬 앰버서더 고윤정, 2027 공방 컬렉션 참석&hellip;로마 감성 담은 샤넬룩 선보여 - 일간스포츠](https://isplus.com/article/view/isp202612040167) · 일간스포츠 · 내용은 원문 보도 기준
 - [고윤정, 양손 교차해 만든 재치 만점 ‘더블 C’ 포즈…시스루 드레스 자태까지 완벽](https://www.sportsseoul.com/news/read/1654285) · 스포츠서울 · 내용은 원문 보도 기준
+- [고윤정·김선호 '찐' 열애설 날라…배종옥 재빠른 '칼차단'에 팬들 폭소](https://www.chosun.com/entertainments/enter_general/2026/12/06/MUZGKODCGY2TCMBSME2TCODGHA) · 조선일보 · 내용은 원문 보도 기준
+- [고윤정 드레스 자락 손수 들어준 리센느…수백만원대 숙소 선물 받더니 훈훈한 재회](https://www.sportschosun.com/entertainment/2026-12-06/202612060100037920002722) · 스포츠조선 · 내용은 원문 보도 기준
+- [김선호&middot;고윤정, 베스트 커플상에 남녀주연상도 품었다 ［2026 AAA］ - 일간스포츠](https://isplus.com/article/view/isp202612060019) · 일간스포츠 · 내용은 원문 보도 기준
+- [라이즈·에이티즈·있지·김선호·고윤정, 'AAA 2026' 첫날 대상](https://www.newsis.com/view/NISX20261206_0003897275) · 뉴시스 · 내용은 원문 보도 기준
+- [고윤정·김선호 '찐' 열애설 날라…배종옥 재빠른 '칼차단'에 팬들 폭소](https://www.sportschosun.com/entertainment/2026-12-06/202612060100036440002618) · 스포츠조선 · 내용은 원문 보도 기준
+- [［현장포토］ "예쁨, 쉽니다"…고윤정, 여신의 시크](https://www.dispatch.co.kr/2351881) · 디스패치 · 내용은 원문 보도 기준
