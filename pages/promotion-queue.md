@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-05 12:00 (Asia/Seoul)
+> Updated: 2026-12-06 11:28 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,25 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-06 · grade=A · 일간스포츠 · [김선호·고윤정, 베스트 커플상에 남녀주연상도 품었다 [2026 AAA] - 일간스포츠](https://isplus.com/article/view/isp202612060019)
+- 2026-12-06 · grade=A · 뉴시스 · [라이즈·에이티즈·있지·김선호·고윤정, 'AAA 2026' 첫날 대상 - 뉴시스](https://www.newsis.com/view/NISX20261206_0003897275)
+- 2026-12-06 · grade=A · 스타뉴스 · [김선호·고윤정, '이사통'의 설렘 'AAA 2026'까지.."사랑해 주세요"[스타이슈] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/06/2026120600381979707)
+- 2026-12-06 · grade=A · 스타뉴스 · [김선호-고윤정 '최고의 비주얼 커플'[★포토] - 스타뉴스](https://www.starnewskorea.com/music/2026/12/05/2026120523435617666)
+- 2026-12-06 · grade=A · 스타뉴스 · [[#AAA2026] 고윤정(GoYounjung), ‘신난 초등학교 5학년’ - 스타뉴스](https://www.starnewskorea.com/media/shorts/24866)
+- 2026-12-05 · grade=A · 한국일보 · ['AAA' 고윤정·김선호, 나란히 연기 대상 - 한국일보](https://www.hankookilbo.com/news/article/A2026120522390003920)
+- 2026-12-05 · grade=A · 스타뉴스 · [고윤정(GoYounJung), '예쁨 가득 A' [AAA2026] - 스타뉴스](https://www.starnewskorea.com/music/2026/12/05/2026120523512117645)
+- 2026-12-05 · grade=A · 스포츠월드 · [리센느부터 고윤정까지…"AAA 2026" 5일 개막, 라인업은? - 스포츠월드](https://www.sportsworldi.com/newsView/20261205505856)
+- 2026-12-05 · grade=A · 스타뉴스 · [고윤정, AAA 올해의 여우주연상..3관왕 쾌거 "내년에도 달릴 것"[AAA 2026] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/05/2026120514342929719)
+- 2026-12-05 · grade=A · 스타뉴스 · [에이티즈·라이즈, 2년 연속 대상→고윤정 3관왕..'AAA 2026' 빛낸 ★들 [종합] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/06/2026120523474963891)
+- 2026-12-05 · grade=A · 스타뉴스 · [라이즈·있지·에이티즈 대상..김선호·고윤정, 동반 남녀주연상 영예 [AAA 2026] [종합] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/05/2026120522455015857)
+- 2026-12-05 · grade=A · 스타뉴스 · [김선호-고윤정 '우리가 최고의 커플!'[★포토] - 스타뉴스](https://www.starnewskorea.com/music/2026/12/05/2026120523423931496)
+- 2026-12-05 · grade=A · 스타뉴스 · ['이사통' 김선호·고윤정, 베스트 커플상 "올해 시작과 끝 함께"[AAA 2026] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/05/2026120514315037476)
+- 2026-12-05 · grade=A · 스타뉴스 · [김선호, AAA 올해의 남우주연상..고윤정과 영광 나눴다 "고마워"[AAA 2026] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/05/2026120514360333675)
+- 2026-12-05 · grade=A · 스타뉴스 · [라이즈 원빈·고윤정, 아시아 셀러브리티 수상 "더 열심히 활동할 것"[AAA 2026] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/05/2026120514051874807)
+- 2026-12-05 · grade=A · 스타뉴스 · [고윤정, 'AAA 올해의 여우주연상'[★포토] - 스타뉴스](https://www.starnewskorea.com/music/2026/12/05/2026120523430765840)
+- 2026-12-05 · grade=A · 스타뉴스 · ['가오슝을 녹이는 윙크' AAA2026 고윤정 with 김선호 - 스타뉴스](https://www.starnewskorea.com/media/shorts/24766)
+- 2026-12-05 · grade=A · JA_ALL · [1位 リセーヌ、2位 シン・ミナ、3位 イム・ヨンウン - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/03/2026120307532867389)
+- 2026-12-05 · grade=A · 스포츠월드 · [고윤정, 시스루 입고 손하트 ‘뿅’…고혹미와 러블리의 완벽 공존 [스타★샷] - 스포츠월드](https://www.sportsworldi.com/newsView/20261205504438)
 - 2026-12-04 · grade=A · 마이데일리 · [`국보급 미모` 고윤정, 시스루 드레스 입고 로마 홀렸다 - 마이데일리](https://mydaily.co.kr/page/view/2026120411500534791)
 - 2026-12-04 · grade=A · 톱스타뉴스 · [고윤정, 샤넬 패션쇼에서 근황 - 톱스타뉴스](https://www.topstarnews.net/news/articleView.html?idxno=16292894)
 - 2026-12-03 · grade=A · 스타뉴스 · [고윤정 '감탄사를 부르는 미모!' [STARPIC] GoYounJung Departure at Incheon Airport 20261130 - 스타뉴스](https://www.starnewskorea.com/media/video/24667)
@@ -110,5 +129,5 @@
 - 2026-10-19 · grade=A · 세계일보 · [고윤정, 10년 전 대학 축제 주점 포스터 등장…이미 여신 비주얼 "당연히 만석" - 세계일보](https://segye.com/ampView/20261019503806)
 - 2026-10-18 · grade=A · OSEN · [고윤정, 서울여대 모세의 기적 납득..주점 포스터 한장에 '성형설' 종결 [Oh!쎈 이슈] - OSEN](http://www.osen.co.kr/article/G1112894851)
 - 2026-10-18 · grade=A · VARIETY_WORK · [내셔널지오그래픽, 허남준 모델 발탁…고윤정과 캠페인 영상 공개 - 아이뉴스24](http://www.inews24.com/view/2008864)
-- 2026-10-18 · grade=A · FASHION · [고윤정, 파리에 화보 찍으러 갔나…막 찍어도 ‘레전드 미모’ - 매일경제](https://mk.co.kr/amp/12162117) <!-- Broken/404: 2026-12-06 -->
+- 2026-10-18 · grade=A · FASHION · [고윤정, 파리에 화보 찍으러 갔나…막 찍어도 ‘레전드 미모’ - 매일경제](https://mk.co.kr/amp/12162117)
 - 2026-10-12 · grade=A · AWARDS · [고윤정, 현시점 K-예쁨 대표 배우 [엔터포커싱] - 아이뉴스24](http://www.inews24.com/view/1991164)

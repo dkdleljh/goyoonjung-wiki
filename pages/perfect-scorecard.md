@@ -1,11 +1,11 @@
 # Operational Scorecard (auto)
 
-> Updated: 2026-12-05 (Asia/Seoul)
+> Updated: 2026-12-06 (Asia/Seoul)
 
 ## Snapshot
 - pages_total: 124
-- urls_total(markdown): 1194
-- seen_urls(db): 604
+- urls_total(markdown): 1199
+- seen_urls(db): 623
 - allowlist_domains: 105
 - google_news_sites: 40
 - google_news_queries(lines): 20
@@ -33,8 +33,8 @@
 
 - C_current: 77  (actual accumulated scale (grows over time))
 - C_capacity: 100  (system capacity / coverage potential)
-- urls_total: 1194  (unique Markdown URLs, not independent facts)
-- seen_urls_db: 604  (dedupe DB size)
+- urls_total: 1199  (unique Markdown URLs, not independent facts)
+- seen_urls_db: 623  (dedupe DB size)
 - source_width: 100  (allowlist/sites/queries/yt)
 - work_pages: 17  (pages/works/*.md)
 - i18n: 100  (i18n query support)
@@ -49,13 +49,13 @@
 
 ## Top URL-heavy pages (top 10)
 - 295: pages/reviewed-news.md
-- 215: pages/link-health.md
+- 239: pages/link-health.md
 - 209: pages/pictorials/editorial.md
 - 130: pages/verification-queue.md
 - 129: pages/youtube-archive.md
+- 126: pages/promotion-queue.md
 - 123: pages/pictorials/by-year.md
 - 110: pages/candidate-pool.md
-- 107: pages/promotion-queue.md
 - 95: pages/notes/translation-love-filming-locations-google-maps.md
 - 58: pages/interviews.md
 
