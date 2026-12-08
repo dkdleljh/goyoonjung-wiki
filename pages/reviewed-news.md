@@ -306,3 +306,9 @@
 - [라이즈·에이티즈·있지·김선호·고윤정, 'AAA 2026' 첫날 대상](https://www.newsis.com/view/NISX20261206_0003897275) · 뉴시스 · 내용은 원문 보도 기준
 - [고윤정·김선호 '찐' 열애설 날라…배종옥 재빠른 '칼차단'에 팬들 폭소](https://www.sportschosun.com/entertainment/2026-12-06/202612060100036440002618) · 스포츠조선 · 내용은 원문 보도 기준
 - [［현장포토］ "예쁨, 쉽니다"…고윤정, 여신의 시크](https://www.dispatch.co.kr/2351881) · 디스패치 · 내용은 원문 보도 기준
+- [고윤정, 위는 럭셔리 아래는 빈티지! 로마 골목에서 빛난 럭셔리 캐주얼 스트릿룩](https://v.daum.net/v/HQYhlAEoSX) · Daum · 내용은 원문 보도 기준
+- [고윤정, 'AAA 2026' 대상 포함 3관왕](https://www.topstarnews.net/news/articleView.html?idxno=16296731) · 톱스타뉴스 · 내용은 원문 보도 기준
+- ['대세' 고윤정, 'AAA 2026' 3관왕 쾌거..'무빙2'·'남벌' 열일 예고](https://www.starnewskorea.com/star/2026/12/08/2026120808225953609) · 스타뉴스 · 내용은 원문 보도 기준
+- [［#AAA2026］ 김선호X고윤정, '주호진과 차무희 같아서 또 대리 설렘'](https://www.starnewskorea.com/media/shorts/24978) · 스타뉴스 · 내용은 원문 보도 기준
+- ['AAA' 고윤정, 여우주연상 3관왕](https://www.topstarnews.net/news/articleView.html?idxno=16296147) · 톱스타뉴스 · 내용은 원문 보도 기준
+- [AAA 고윤정 여우주연상 3관왕, 15개국 1위에 900만 시청수 기록했던 김선호와의 로맨스가 맺은 결실](https://blog.naver.com/PostView.naver?blogId=yooju0913&logNo=224507929780&redirect=Dlog) · Naver Blog · 내용은 원문 보도 기준
