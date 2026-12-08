@@ -1,43 +1,43 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-07 11:39 (Asia/Seoul)
+> Updated: 2026-12-08 16:14 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2485
-- S: 277
-- A: 1191
-- B: 580
-- BLOCK: 437
+- total_urls: 2517
+- S: 292
+- A: 1224
+- B: 577
+- BLOCK: 424
 
 ## Top Hosts
 | host | urls | grade_counts |
 |---|---|---|
-| youtube.com | 495 | B:495 |
-| marieclairekorea.com | 132 | A:132 |
-| kstar.kbs.co.kr | 125 | S:125 |
-| google.com | 118 | BLOCK:118 |
-| harpersbazaar.co.kr | 101 | A:101 |
-| elle.co.kr | 88 | A:88 |
-| starnewskorea.com | 85 | A:85 |
+| youtube.com | 491 | B:491 |
+| kstar.kbs.co.kr | 139 | S:139 |
+| marieclairekorea.com | 130 | A:130 |
+| google.com | 113 | BLOCK:113 |
+| harpersbazaar.co.kr | 99 | A:99 |
+| elle.co.kr | 98 | A:98 |
+| starnewskorea.com | 93 | A:93 |
+| cosmopolitan.co.kr | 74 | A:74 |
+| vogue.co.kr | 73 | A:73 |
 | maa.co.kr | 72 | BLOCK:72 |
-| vogue.co.kr | 69 | A:69 |
-| cosmopolitan.co.kr | 66 | A:66 |
-| youtu.be | 65 | B:65 |
-| wkorea.com | 55 | A:55 |
-| biz.chosun.com | 49 | A:49 |
+| youtu.be | 66 | B:66 |
+| wkorea.com | 51 | A:51 |
+| biz.chosun.com | 47 | A:47 |
 | mk.co.kr | 46 | A:46 |
-| v.daum.net | 44 | A:44 |
-| news.jtbc.co.kr | 34 | S:34 |
-| news.sbs.co.kr | 30 | S:30 |
+| v.daum.net | 45 | A:45 |
+| news.jtbc.co.kr | 33 | S:33 |
+| news.sbs.co.kr | 29 | S:29 |
 | chosun.com | 29 | A:29 |
+| mydaily.co.kr | 26 | A:26 |
 | esquirekorea.co.kr | 26 | A:26 |
+| osen.co.kr | 26 | A:26 |
 | dkdleljh.github.io | 25 | BLOCK:25 |
 | tving.com | 24 | S:24 |
-| mydaily.co.kr | 24 | A:24 |
-| tvn.cjenm.com | 23 | S:23 |
-| xportsnews.com | 23 | A:23 |
-| osen.co.kr | 23 | A:23 |
+| tvn.cjenm.com | 24 | S:24 |
 | allurekorea.com | 22 | A:22 |
+| xportsnews.com | 22 | A:22 |
 | instagram.com | 20 | B:20 |
 | enews.imbc.com | 20 | A:20 |
 | sportschosun.com | 20 | A:20 |

@@ -1,9 +1,9 @@
 {
   "kind": "daily",
   "executor": "github-actions",
-  "started_at": "2026-12-07T02:29:16+00:00",
-  "timestamp": "2026-12-07T02:40:39.793915+00:00",
-  "duration_seconds": 683.79,
+  "started_at": "2026-12-08T07:05:53+00:00",
+  "timestamp": "2026-12-08T07:18:13.192494+00:00",
+  "duration_seconds": 740.19,
   "status": "partial",
   "steps": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "name": "RC_AWARD_PROOF_AUTO",
-      "returncode": 0
+      "returncode": 124
     },
     {
       "name": "RC_BRANDS",
@@ -120,7 +120,7 @@
     },
     {
       "name": "RC_PORTAL_NEWS",
-      "returncode": 0
+      "returncode": 1
     },
     {
       "name": "RC_PROMOTE_APP",
