@@ -14,7 +14,10 @@ Approach (conservative, best-effort):
 Limits:
 - Max rows to fill per run: 2 (to avoid too many web calls)
 - Max candidates per row: 5
-- Per-run time budget: 60s (soft via internal checks)
+- Per-run time budget: AWARDS_PROOF_BUDGET_SECONDS (default 45s), enforced
+  before every request so the step always finishes inside the caller's
+  `timeout 90` and never leaves the daily run with rc=124.
+- Max pages fetched per run: AWARDS_PROOF_MAX_PAGES (default 24)
 
 Safety:
 - Never uses non-official domains for proof.
@@ -45,6 +48,46 @@ UA = {
     "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8",
 }
 TIMEOUT = 15
+
+# Hosted runners are slow against these sites (1-2s per page), and the caller
+# wraps this step in `timeout 90`. Both a wall-clock budget and a page cap are
+# enforced before every request so the step ends cleanly with a partial result.
+BUDGET_SECONDS = float(os.environ.get("AWARDS_PROOF_BUDGET_SECONDS", "45"))
+MAX_PAGES = int(os.environ.get("AWARDS_PROOF_MAX_PAGES", "24"))
+MAX_FILL = 2
+MIN_REQUEST_SECONDS = 2.0
+
+_deadline: float | None = None
+_pages_fetched = 0
+
+
+class BudgetExhausted(Exception):
+    """Internal signal: the per-run time/page budget is spent."""
+
+
+def remaining_seconds() -> float:
+    if _deadline is None:
+        return BUDGET_SECONDS
+    return _deadline - time.time()
+
+
+def budget_left() -> bool:
+    return remaining_seconds() >= MIN_REQUEST_SECONDS and _pages_fetched < MAX_PAGES
+
+
+def http_get(url: str) -> requests.Response:
+    """GET with the remaining budget as the timeout ceiling."""
+    global _pages_fetched
+    if not budget_left():
+        raise BudgetExhausted
+    _pages_fetched += 1
+    timeout = max(MIN_REQUEST_SECONDS, min(TIMEOUT, remaining_seconds()))
+    return requests.get(url, headers=UA, timeout=timeout)
+
+
+def pause(seconds: float) -> None:
+    if remaining_seconds() > seconds + MIN_REQUEST_SECONDS:
+        time.sleep(seconds)
 
 # Official domains allowlist
 OFFICIAL_DOMAINS = {
@@ -80,7 +123,7 @@ def write_text(path: str, s: str) -> None:
 
 def ddg_search(query: str) -> list[str]:
     url = "https://duckduckgo.com/html/?q=" + quote(query)
-    r = requests.get(url, headers=UA, timeout=TIMEOUT)
+    r = http_get(url)
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
     urls: list[str] = []
@@ -108,7 +151,7 @@ def domain_of(u: str) -> str:
 
 
 def fetch_html(u: str) -> str:
-    r = requests.get(u, headers=UA, timeout=TIMEOUT)
+    r = http_get(u)
     r.raise_for_status()
     return r.text
 
@@ -201,6 +244,7 @@ def fill_proof_in_line(line: str, url: str) -> str:
 
 
 def main() -> int:
+    global _deadline, _pages_fetched
     if not os.path.exists(AWARDS_PATH):
         return 0
     md = read_text(AWARDS_PATH)
@@ -209,70 +253,28 @@ def main() -> int:
     hints = load_hints()
     cache = load_cache()
 
-    start_ts = time.time()
+    _deadline = time.time() + BUDGET_SECONDS
+    _pages_fetched = 0
     filled = 0
-    for row in rows:
-        if filled >= 2:
-            break
-        if time.time() - start_ts > 60:
-            break
-        year, award, category, work, result, status, proof, note = row.cols[:8]
-        official_domain = OFFICIAL_DOMAINS.get(award)
-        if not official_domain:
-            continue
-
-        must_tokens = [award, category]
-        ok_url = None
-
-        # Phase 0) Cached official links (fast path)
-        cached = [u for u in cache.get(award, []) if domain_of(u) == official_domain]
-        year_cached = [u for u in cached if year in u][:10]
-        other_cached = [u for u in cached if u not in year_cached][:10]
-        for u in year_cached + other_cached:
-            try:
-                text = fetch_text(u)
-            except Exception:
-                continue
-            if verify(text, year, must_tokens):
-                ok_url = u
+    try:
+        for row in rows:
+            if filled >= MAX_FILL:
                 break
-            time.sleep(0.12)
+            if not budget_left():
+                break
+            year, award, category, work, result, status, proof, note = row.cols[:8]
+            official_domain = OFFICIAL_DOMAINS.get(award)
+            if not official_domain:
+                continue
 
-        # Phase 1) Hint pages crawl (more deterministic than search)
-        if not ok_url:
-            for seed in hints.get(award, [])[:3]:
-                if domain_of(seed) != official_domain:
-                    continue
-                try:
-                    html = fetch_html(seed)
-                except Exception:
-                    continue
-                # collect same-domain links and try those that contain year first
-                links = extract_links_same_domain(html, seed, official_domain, limit=80)
-                year_links = [u for u in links if year in u][:20]
-                other_links = [u for u in links if u not in year_links][:20]
-                for u in year_links + other_links:
-                    try:
-                        text = fetch_text(u)
-                    except Exception:
-                        continue
-                    if verify(text, year, must_tokens):
-                        ok_url = u
-                        break
-                    time.sleep(0.15)
-                if ok_url:
-                    break
+            must_tokens = [award, category]
+            ok_url = None
 
-        # Phase 2) DuckDuckGo search fallback
-        if not ok_url:
-            q = f"{award} {year} 고윤정"
-            try:
-                results = ddg_search(q)
-            except Exception:
-                results = []
-
-            candidates = [u for u in results if domain_of(u) == official_domain][:5]
-            for u in candidates:
+            # Phase 0) Cached official links (fast path)
+            cached = [u for u in cache.get(award, []) if domain_of(u) == official_domain]
+            year_cached = [u for u in cached if year in u][:10]
+            other_cached = [u for u in cached if u not in year_cached][:10]
+            for u in year_cached + other_cached:
                 try:
                     text = fetch_text(u)
                 except Exception:
@@ -280,23 +282,73 @@ def main() -> int:
                 if verify(text, year, must_tokens):
                     ok_url = u
                     break
-                time.sleep(0.2)
+                pause(0.12)
 
-        if not ok_url:
-            continue
+            # Phase 1) Hint pages crawl (more deterministic than search)
+            if not ok_url:
+                for seed in hints.get(award, [])[:3]:
+                    if domain_of(seed) != official_domain:
+                        continue
+                    try:
+                        html = fetch_html(seed)
+                    except Exception:
+                        continue
+                    # collect same-domain links and try those that contain year first
+                    links = extract_links_same_domain(html, seed, official_domain, limit=80)
+                    year_links = [u for u in links if year in u][:20]
+                    other_links = [u for u in links if u not in year_links][:20]
+                    for u in year_links + other_links:
+                        try:
+                            text = fetch_text(u)
+                        except Exception:
+                            continue
+                        if verify(text, year, must_tokens):
+                            ok_url = u
+                            break
+                        pause(0.15)
+                    if ok_url:
+                        break
 
-        line_index = row.line_no - 1
-        old = lines[line_index]
-        if not old.startswith("|"):
-            continue
-        lines[line_index] = fill_proof_in_line(old, ok_url)
-        filled += 1
-        time.sleep(0.4)
+            # Phase 2) DuckDuckGo search fallback
+            if not ok_url:
+                q = f"{award} {year} 고윤정"
+                try:
+                    results = ddg_search(q)
+                except Exception:
+                    results = []
+
+                candidates = [u for u in results if domain_of(u) == official_domain][:5]
+                for u in candidates:
+                    try:
+                        text = fetch_text(u)
+                    except Exception:
+                        continue
+                    if verify(text, year, must_tokens):
+                        ok_url = u
+                        break
+                    pause(0.2)
+
+            if not ok_url:
+                continue
+
+            line_index = row.line_no - 1
+            old = lines[line_index]
+            if not old.startswith("|"):
+                continue
+            lines[line_index] = fill_proof_in_line(old, ok_url)
+            filled += 1
+            pause(0.4)
+    except BudgetExhausted:
+        pass
 
     if filled:
         write_text(AWARDS_PATH, "".join(lines))
 
-    print(f"promote_awards_official_proofs: filled={filled}")
+    detail = "budget reached" if not budget_left() else "all candidates checked"
+    print(
+        f"promote_awards_official_proofs: filled={filled} pages={_pages_fetched} "
+        f"budget={BUDGET_SECONDS:.0f}s ({detail})"
+    )
     return 0
 
 
