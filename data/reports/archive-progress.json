@@ -15,26 +15,28 @@
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
   },
   "Arena": {
-    "page": 3,
-    "checked_at": "2026-11-30T12:26:32.285657+00:00",
-    "next_scan": "2026-11-30T12:26:32.285657+00:00",
+    "page": 4,
+    "checked_at": "2026-12-09T00:48:57.140422+00:00",
+    "next_scan": "2026-12-09T00:48:57.140422+00:00",
     "status": "in_progress",
     "fingerprints": [
       "13867f91425d8cd14ea0f1df4a237d672607457df08e77df03f54d6aaf17a487",
-      "a0095783d94ab17aec84be6f13a16f483d2ba9b9fa3dadb73d80bc44768a827f"
+      "a0095783d94ab17aec84be6f13a16f483d2ba9b9fa3dadb73d80bc44768a827f",
+      "bc2efb23ec9b1de6ba977307ff9e836667dacc44467e1631635d768e49f58410"
     ],
     "items_added": 0,
     "years_observed": [],
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
   },
   "Cosmopolitan Korea": {
-    "page": 3,
-    "checked_at": "2026-11-30T12:26:32.285657+00:00",
-    "next_scan": "2026-11-30T12:26:32.285657+00:00",
+    "page": 4,
+    "checked_at": "2026-12-09T00:48:57.140422+00:00",
+    "next_scan": "2026-12-09T00:48:57.140422+00:00",
     "status": "in_progress",
     "fingerprints": [
       "3e1ef113f4af074fe30ce1bb474b02e409406dd361da2a3cbded0482bbcc4118",
-      "01710523cb807bd189b7f40442365a356063f2ecc69d7c1ddc9d7b5bfaf53b7f"
+      "01710523cb807bd189b7f40442365a356063f2ecc69d7c1ddc9d7b5bfaf53b7f",
+      "02eb5081ae4d6c74c29493c97c57ada8f3f3fd7b76c08b7b24147a440cd5e97a"
     ],
     "items_added": 20,
     "years_observed": [],
@@ -157,14 +159,11 @@
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
   },
   "W Korea": {
-    "page": 3,
-    "checked_at": "2026-11-30T12:26:32.285657+00:00",
-    "next_scan": "2026-11-30T12:26:32.285657+00:00",
-    "status": "in_progress",
-    "fingerprints": [
-      "8989de169c36c1442d858d58b5b445da583b799251d7fa5cb241438553c1512c",
-      "f1067b334813e18eafe9f0e96e7c7f726f4aff2cdafe5a798fad1b78661b85bb"
-    ],
+    "page": 1,
+    "checked_at": "2026-12-09T00:48:57.140422+00:00",
+    "next_scan": "2026-12-16T00:48:57.140422+00:00",
+    "status": "end_of_results",
+    "fingerprints": [],
     "items_added": 13,
     "years_observed": [
       2021,

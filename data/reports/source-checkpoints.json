@@ -1,14 +1,14 @@
 {
   "i18n:EN_ALL": {
-    "last_attempt": "2026-12-06T21:57:23.327547+00:00",
-    "status": "success",
-    "failures": 0,
+    "last_attempt": "2026-12-09T00:49:04.546930+00:00",
+    "status": "failed",
+    "failures": 2,
     "last_success": "2026-12-06T21:57:23.327547+00:00"
   },
   "i18n:EN_CAST": {
-    "last_attempt": "2026-12-06T21:57:24.525108+00:00",
-    "status": "success",
-    "failures": 0,
+    "last_attempt": "2026-12-09T00:49:05.676208+00:00",
+    "status": "failed",
+    "failures": 2,
     "last_success": "2026-12-06T21:57:24.525108+00:00"
   },
   "i18n:JA_ALL": {
@@ -30,16 +30,16 @@
     "last_success": "2026-12-09T00:44:22.282173+00:00"
   },
   "official:about.netflix.com": {
-    "last_attempt": "2026-12-08T16:51:01.138106+00:00",
+    "last_attempt": "2026-12-09T00:48:49.755468+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-08T16:51:01.138106+00:00"
+    "last_success": "2026-12-09T00:48:49.755468+00:00"
   },
   "official:baeksangawards.co.kr": {
-    "last_attempt": "2026-12-08T16:51:05.861951+00:00",
+    "last_attempt": "2026-12-09T00:48:56.756204+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-08T16:51:05.861951+00:00"
+    "last_success": "2026-12-09T00:48:56.756204+00:00"
   },
   "official:boucheron.com": {
     "last_attempt": "2026-12-08T05:08:29.203604+00:00",
@@ -58,46 +58,46 @@
     "failures": 4037
   },
   "official:cjenm.com": {
-    "last_attempt": "2026-12-08T16:51:05.857799+00:00",
+    "last_attempt": "2026-12-09T00:48:56.750495+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-08T16:51:05.857799+00:00"
+    "last_success": "2026-12-09T00:48:56.750495+00:00"
   },
   "official:clubclio.co.kr": {
-    "last_attempt": "2026-12-08T16:51:08.115149+00:00",
+    "last_attempt": "2026-12-09T00:48:56.760751+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-08T16:51:08.115149+00:00"
+    "last_success": "2026-12-09T00:48:56.760751+00:00"
   },
   "official:penshoppe.com": {
-    "last_attempt": "2026-12-08T16:51:08.116477+00:00",
+    "last_attempt": "2026-12-09T00:48:56.762730+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-08T16:51:08.116477+00:00"
+    "last_success": "2026-12-09T00:48:56.762730+00:00"
   },
   "official:thewaltdisneycompany.com": {
-    "last_attempt": "2026-12-08T16:51:05.859232+00:00",
+    "last_attempt": "2026-12-09T00:48:56.752464+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-08T16:51:05.859232+00:00"
+    "last_success": "2026-12-09T00:48:56.752464+00:00"
   },
   "official:tv.jtbc.co.kr": {
-    "last_attempt": "2026-12-08T16:51:05.855010+00:00",
+    "last_attempt": "2026-12-09T00:48:56.747972+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-08T16:51:05.855010+00:00"
+    "last_success": "2026-12-09T00:48:56.747972+00:00"
   },
   "official:tving.com": {
-    "last_attempt": "2026-12-08T16:51:05.860606+00:00",
+    "last_attempt": "2026-12-09T00:48:56.754257+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-08T16:51:05.860606+00:00"
+    "last_success": "2026-12-09T00:48:56.754257+00:00"
   },
   "official:tvn.cjenm.com": {
-    "last_attempt": "2026-12-08T16:51:02.869409+00:00",
+    "last_attempt": "2026-12-09T00:48:51.086837+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-08T16:51:02.869409+00:00"
+    "last_success": "2026-12-09T00:48:51.086837+00:00"
   },
   "query:AWARDS": {
     "last_attempt": "2026-12-07T02:38:49.264552+00:00",
