@@ -1,11 +1,11 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-09 09:44 (Asia/Seoul)
+> Updated: 2026-12-09 14:47 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2521
+- total_urls: 2529
 - S: 292
-- A: 1228
+- A: 1236
 - B: 577
 - BLOCK: 424
 
@@ -18,7 +18,7 @@
 | google.com | 113 | BLOCK:113 |
 | harpersbazaar.co.kr | 99 | A:99 |
 | elle.co.kr | 98 | A:98 |
-| starnewskorea.com | 93 | A:93 |
+| starnewskorea.com | 98 | A:98 |
 | cosmopolitan.co.kr | 74 | A:74 |
 | vogue.co.kr | 73 | A:73 |
 | maa.co.kr | 72 | BLOCK:72 |
@@ -30,13 +30,13 @@
 | news.jtbc.co.kr | 33 | S:33 |
 | news.sbs.co.kr | 29 | S:29 |
 | chosun.com | 29 | A:29 |
+| osen.co.kr | 27 | A:27 |
 | mydaily.co.kr | 26 | A:26 |
 | esquirekorea.co.kr | 26 | A:26 |
-| osen.co.kr | 26 | A:26 |
 | dkdleljh.github.io | 25 | BLOCK:25 |
 | tving.com | 24 | S:24 |
 | tvn.cjenm.com | 24 | S:24 |
-| allurekorea.com | 23 | A:23 |
+| allurekorea.com | 24 | A:24 |
 | xportsnews.com | 22 | A:22 |
 | instagram.com | 20 | B:20 |
 | enews.imbc.com | 20 | A:20 |

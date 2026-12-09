@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-09 09:44 (Asia/Seoul)
+> Updated: 2026-12-09 14:47 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,13 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-09 · grade=A · JA_ALL · [キム・ソノXコ・ユンジョン、「高雄でオーロラを見る」チュ・ホジン？チャ・ムヒ [AAA2026] - 스타뉴스](https://www.starnewskorea.com/ja/music/2026/12/09/2026120911053775843)
+- 2026-12-09 · grade=A · JA_ALL · [“トレンド”のコ・ユンジョン、“AAA 2026”で3冠達成..『ムービング2』・『ナムボル』が大活躍予告 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/08/2026120808225953609)
+- 2026-12-09 · grade=A · OSEN · ["김선호에 감사" 고윤정, 'AAA 2026' 여우주연상 대상 포함 3관왕 - OSEN](http://www.osen.co.kr/article/G1112920286)
+- 2026-12-09 · grade=A · 스포츠서울 · [고윤정, 얼굴이 얼마나 작길래?…휴대폰도 심상찮다 - 스포츠서울](https://www.sportsseoul.com/news/read/1655464)
+- 2026-12-09 · grade=A · 스타뉴스 · [김선호X고윤정, '가오슝에서 오로라 보는 주호진?차무희' [AAA2026] - 스타뉴스](https://www.starnewskorea.com/music/2026/12/09/2026120911053775843)
+- 2026-12-09 · grade=A · EN_ALL · [Rising star Go Youn-jung achieves triple crown at 'AAA 2026'… Teases hard work in 'Moving 2' and 'Manbeol' - 스타뉴스](https://www.starnewskorea.com/en/star/2026/12/08/2026120808225953609)
+- 2026-12-09 · grade=A · EN_ALL · ["Grand Prize Winner" Go Youn-jung: "Kim Sun-ho and I also had a happy ending in real life… I hope we reunite in a historical drama" [AAA 2026 Behind the Scenes] - 스타뉴스](https://www.starnewskorea.com/en/star/2026/12/07/2026120606573433618)
 - 2026-12-09 · grade=A · Daum · [고윤정, 위는 럭셔리 아래는 빈티지! 로마 골목에서 빛난 럭셔리 캐주얼 스트릿룩 - Daum](https://v.daum.net/v/HQYhlAEoSX?f=p)
 - 2026-12-07 · grade=A · 마이데일리 · [고윤정, 명품 C사 두르고 이탈리아 활보…이 정도면 미모로 국위선양 - 마이데일리](https://mydaily.co.kr/page/view/2026120721355530834)
 - 2026-12-07 · grade=A · OSEN · ["김선호에 감사" 고윤정, 'AAA 2026' 여우주연상 대상 포함 3관왕 - OSEN](https://www.osen.co.kr/article/G1112920286)
