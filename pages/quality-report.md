@@ -77,8 +77,8 @@
 
 ## 추가 필요 (상위 3개 위치)
 - pages/endorsements/fashion.md:23 · - 링크(공식 영상/캠페인): (추가 필요)
-- pages/pictorials/editorial.md:556 · - 링크(원문): (추가 필요)
-- pages/pictorials/editorial.md:558 · - id: (추가 필요)
+- pages/pictorials/editorial.md:564 · - 링크(원문): (추가 필요)
+- pages/pictorials/editorial.md:566 · - id: (추가 필요)
 
 ## 미확정 (상위 2개 위치)
 - pages/sns.md:14 · - 상태: **미확정(교차확인 필요)**

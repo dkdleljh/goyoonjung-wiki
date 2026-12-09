@@ -226,6 +226,14 @@
 - 링크(원문): https://www.marieclairekorea.com/beauty/2026/10/the-crush-night/
 - 상태: 원문 메타데이터 수집
 - id: https://www.marieclairekorea.com/beauty/2026/10/the-crush-night/
+
+- 날짜: 2026-12-08
+- 매체: Allure Korea
+- 구분: 화보/기사(공식 출처)
+- 제목: 고윤정이 선물하고 헤일리 비버가 입은 '연말 파자마'는 어디 것?
+- 링크(원문): https://www.allurekorea.com/2026/12/08/%ea%b3%a0%ec%9c%a4%ec%a0%95%ec%9d%b4-%ec%84%a0%eb%ac%bc%ed%95%98%ea%b3%a0-%ed%97%a4%ec%9d%bc%eb%a6%ac-%eb%b9%84%eb%b2%84%ea%b0%80-%ec%9e%85%ec%9d%80-%ec%97%b0%eb%a7%90-%ed%8c%8c%ec%9e%90%eb%a7%88/
+- 상태: 원문 메타데이터 수집
+- id: https://www.allurekorea.com/2026/12/08/%ea%b3%a0%ec%9c%a4%ec%a0%95%ec%9d%b4-%ec%84%a0%eb%ac%bc%ed%95%98%ea%b3%a0-%ed%97%a4%ec%9d%bc%eb%a6%ac-%eb%b9%84%eb%b2%84%ea%b0%80-%ec%9e%85%ec%9d%80-%ec%97%b0%eb%a7%90-%ed%8c%8c%ec%9e%90%eb%a7%88/
 ## 2025
 - 날짜: 2025-10-30
 - 매체: 마리떼 프랑소와 저버 (MARITHÉ FRANÇOIS GIRBAUD)

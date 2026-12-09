@@ -6,6 +6,7 @@
 ---
 
 ## 2026
+- 2026-12-08 · [고윤정이 선물하고 헤일리 비버가 입은 '연말 파자마'는 어디 것?](https://www.allurekorea.com/2026/12/08/%ea%b3%a0%ec%9c%a4%ec%a0%95%ec%9d%b4-%ec%84%a0%eb%ac%bc%ed%95%98%ea%b3%a0-%ed%97%a4%ec%9d%bc%eb%a6%ac-%eb%b9%84%eb%b2%84%ea%b0%80-%ec%9e%85%ec%9d%80-%ec%97%b0%eb%a7%90-%ed%8c%8c%ec%9e%90%eb%a7%88/)
 - 2026-10-22 · [샤넬 코코 마드모아젤과 함께한 고윤정의 파리 #2](https://www.marieclairekorea.com/beauty/2026/10/paris-in-absolu-color-2/)
 - 2026-10-22 · [샤넬 코코 마드모아젤과 함께한 고윤정의 파리 #1](https://www.marieclairekorea.com/beauty/2026/10/paris-in-absolu-color/)
 - 2026-10-22 · [파리 르 트리아농에서 열린 ‘코코 마드모아젤’ 파티에 참석한 고윤정 화보](https://www.marieclairekorea.com/beauty/2026/10/the-crush-night/)

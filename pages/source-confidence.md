@@ -1,11 +1,11 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-08 16:14 (Asia/Seoul)
+> Updated: 2026-12-09 09:44 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2517
+- total_urls: 2521
 - S: 292
-- A: 1224
+- A: 1228
 - B: 577
 - BLOCK: 424
 
@@ -24,9 +24,9 @@
 | maa.co.kr | 72 | BLOCK:72 |
 | youtu.be | 66 | B:66 |
 | wkorea.com | 51 | A:51 |
+| v.daum.net | 47 | A:47 |
 | biz.chosun.com | 47 | A:47 |
 | mk.co.kr | 46 | A:46 |
-| v.daum.net | 45 | A:45 |
 | news.jtbc.co.kr | 33 | S:33 |
 | news.sbs.co.kr | 29 | S:29 |
 | chosun.com | 29 | A:29 |
@@ -36,7 +36,7 @@
 | dkdleljh.github.io | 25 | BLOCK:25 |
 | tving.com | 24 | S:24 |
 | tvn.cjenm.com | 24 | S:24 |
-| allurekorea.com | 22 | A:22 |
+| allurekorea.com | 23 | A:23 |
 | xportsnews.com | 22 | A:22 |
 | instagram.com | 20 | B:20 |
 | enews.imbc.com | 20 | A:20 |

@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-08 16:14 (Asia/Seoul)
+> Updated: 2026-12-09 09:44 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,10 +11,7 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
-- 2026-12-08 · grade=A · 스타뉴스 · ['대세' 고윤정, 'AAA 2026' 3관왕 쾌거..'무빙2'·'남벌' 열일 예고 - 스타뉴스](https://www.starnewskorea.com/star/2026/12/08/2026120808225953609)
-- 2026-12-08 · grade=A · 스타뉴스 · [[#AAA2026] 김선호X고윤정, '주호진과 차무희 같아서 또 대리 설렘' - 스타뉴스](https://www.starnewskorea.com/media/shorts/24978)
-- 2026-12-08 · grade=A · 톱스타뉴스 · ['AAA' 고윤정, 여우주연상 3관왕 - 톱스타뉴스](https://www.topstarnews.net/news/articleView.html?idxno=16296147)
-- 2026-12-08 · grade=A · Naver Blog · [AAA 고윤정 여우주연상 3관왕, 15개국 1위에 900만 시청수 기록했던 김선호와의 로맨스가 맺은 결실 - Naver Blog](https://blog.naver.com/PostView.naver?blogId=yooju0913&logNo=224507929780&redirect=Dlog)
+- 2026-12-09 · grade=A · Daum · [고윤정, 위는 럭셔리 아래는 빈티지! 로마 골목에서 빛난 럭셔리 캐주얼 스트릿룩 - Daum](https://v.daum.net/v/HQYhlAEoSX?f=p)
 - 2026-12-07 · grade=A · 마이데일리 · [고윤정, 명품 C사 두르고 이탈리아 활보…이 정도면 미모로 국위선양 - 마이데일리](https://mydaily.co.kr/page/view/2026120721355530834)
 - 2026-12-07 · grade=A · OSEN · ["김선호에 감사" 고윤정, 'AAA 2026' 여우주연상 대상 포함 3관왕 - OSEN](https://www.osen.co.kr/article/G1112920286)
 - 2026-12-07 · grade=A · 톱스타뉴스 · [고윤정, 샤넬 재킷 입고 러블리 브이 포즈 - 톱스타뉴스](https://www.topstarnews.net/news/articleView.html?idxno=16295572)
