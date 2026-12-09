@@ -77,3 +77,12 @@ def test_daily_warning_is_distinct_from_core_failure():
     assert daily_status.classify(row)['status'] == 'failure'
     row['steps']=[]
     assert daily_status.classify(row)['status'] == 'failure'
+
+
+def test_optional_timeout_is_a_warning_but_a_broken_optional_step_still_fails():
+    row={'timestamp':datetime.now(UTC).isoformat(),'status':'partial',
+         'steps':[{'name':'RC_AWARD_PROOF_AUTO','returncode':124}]}
+    result=daily_status.classify(row)
+    assert result['status'] == 'partial' and result['errors'] == []
+    row['steps'][0]['returncode']=2
+    assert daily_status.classify(row)['status'] == 'failure'

@@ -24,8 +24,12 @@ def classify(row):
         errors.append('Daily execution did not complete')
     for step in row.get('steps', []):
         rc = step['returncode']
+        # Optional collectors are best-effort: a skipped source (1) or a step that
+        # ran out of its time budget (124) must not turn the daily core red. Any
+        # other code (2, 75, ...) still means the step itself broke.
         if rc:
-            (warnings if step['name'] in OPTIONAL and rc == 1 else errors).append(f"{step['name']} exited {rc}")
+            (warnings if step['name'] in OPTIONAL and rc in (1, 124) else errors).append(
+                f"{step['name']} exited {rc}")
     if row['status'] == 'partial' and not errors and not warnings:
         errors.append('Partial result without step diagnostics')
     return {'status': 'failure' if errors else 'partial' if warnings else 'success', 'errors': errors, 'warnings': warnings}
