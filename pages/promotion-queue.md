@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-09 14:47 (Asia/Seoul)
+> Updated: 2026-12-10 18:39 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,18 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-10 · grade=A · 뉴스엔 · [고윤정, 얼굴 얼마나 작은지 실감 나네‥휴대폰 옆에 얼굴 뒀다가 ‘깜짝’ - 뉴스엔](https://newsen.com/news_view.php?uid=202612101524365710)
+- 2026-12-10 · grade=A · 스포탈코리아 · ['AAA2026' 고윤정, '절세미인의 축복이 끊이질 않는' 리액션 모음zip [AAA2026] - 스포탈코리아](https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553774282)
+- 2026-12-10 · grade=A · 스타뉴스 · [[#AAA2026] 고윤정(GoYounjung), ‘절세미인의 축복이 끊이질 않는’ 리액션 모음zip - 스타뉴스](https://www.starnewskorea.com/media/video/25147)
+- 2026-12-10 · grade=A · 스타뉴스 · [[#AAA2026] 고윤정 대상 '올해의 여우주연상(OTT)’ 상 수상 | GoYounJung Wins the Grand Prize - 스타뉴스](https://www.starnewskorea.com/media/video/25151)
+- 2026-12-10 · grade=A · 스타뉴스 · [고윤정(GoYounJung) AAA2026 대상 '올해의 여우주연상(OTT)' 상 수상 [영상] - 스타뉴스](https://www.starnewskorea.com/music/2026/12/10/2026121013182474905)
+- 2026-12-10 · grade=A · 마이데일리 · [고윤정, 속 비치는 시스루 입고 로마 접수…현실감 없는 비주얼 - 마이데일리](https://mydaily.co.kr/page/view/2026120513414632819)
+- 2026-12-10 · grade=A · 스타뉴스 · ['AAA2026' 고윤정, '절세미인의 축복이 끊이질 않는' 리액션 모음zip [AAA2026] - 스타뉴스](https://www.starnewskorea.com/music/2026/12/10/2026121014401920664)
+- 2026-12-10 · grade=A · 마이데일리 · [배종옥, 고윤정-김선호 `달달` 스킨십에 열애설 단속?…"대놓고 사귀는 텐션" - 마이데일리](https://mydaily.co.kr/page/view/2026120814385383842)
+- 2026-12-10 · grade=A · 스타뉴스 · [[단독] 김선호 "고윤정과 동반 대상 '울컥'..동생인데 참 든든해요" [AAA 비하인드 인터뷰] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/10/2026120814075256200)
+- 2026-12-10 · grade=A · 스타뉴스 · [김선호, ♥고윤정만을 위한 도라에몽..다정한 순간들의 비밀 [AAA 비하인드] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/10/2026121010010857468)
+- 2026-12-10 · grade=A · 스타뉴스 · ["고윤정인 줄" 홍현희 맞아? 몸무게 앞자리 바뀌더니..물오른 미모 - 스타뉴스](https://www.starnewskorea.com/star/2026/12/10/2026121009280397545)
+- 2026-12-09 · grade=A · www.xportsnews.com · [고윤정, 얼굴이 핸드폰 화면만 하네…신박한 소두 인증 [★해시태그] - www.xportsnews.com](https://www.xportsnews.com/article/2227480)
 - 2026-12-09 · grade=A · JA_ALL · [キム・ソノXコ・ユンジョン、「高雄でオーロラを見る」チュ・ホジン？チャ・ムヒ [AAA2026] - 스타뉴스](https://www.starnewskorea.com/ja/music/2026/12/09/2026120911053775843)
 - 2026-12-09 · grade=A · JA_ALL · [“トレンド”のコ・ユンジョン、“AAA 2026”で3冠達成..『ムービング2』・『ナムボル』が大活躍予告 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/08/2026120808225953609)
 - 2026-12-09 · grade=A · OSEN · ["김선호에 감사" 고윤정, 'AAA 2026' 여우주연상 대상 포함 3관왕 - OSEN](http://www.osen.co.kr/article/G1112920286)
@@ -160,7 +172,7 @@
 - 2026-11-28 · grade=A · AWARDS · [류승룡·김무열·지창욱·황인엽·고윤정, '골디 어워즈' 시상자 출격 - fn스타](https://fnnews.com/news/202611201440321928)
 - 2026-11-20 · grade=A · OSEN · [류승룡·김무열·지창욱·황인엽·고윤정, ‘골든디스크’ 시상자 출격…하노이 달군다 - OSEN](http://www.osen.co.kr/article/G1112912789)
 - 2026-11-05 · grade=A · WORKS · [고윤정, 한 손에 쌈 들고 오물오물…먹방 중에도 무결점 미모 - 매일경제](https://mk.co.kr/amp/12198087)
-- 2026-10-20 · grade=A · 매일경제 · [고윤정 “‘무빙2’ 가슴 웅장해져...몸이 희수 기억” [화보] - 매일경제](https://mk.co.kr/amp/12180324) <!-- Broken/404: 2026-12-10 -->
+- 2026-10-20 · grade=A · 매일경제 · [고윤정 “‘무빙2’ 가슴 웅장해져...몸이 희수 기억” [화보] - 매일경제](https://mk.co.kr/amp/12180324)
 - 2026-10-19 · grade=A · 매일경제 · [고윤정, 대학 시절부터 ‘얼굴 천재’...10년 전 포스터에 “역시 모세의 기적” [MK★이슈] - 매일경제](https://mk.co.kr/amp/12179279)
 - 2026-10-19 · grade=A · 매일경제 · [“만석은 당연”…고윤정, 10년 전 대학축제 뒤집은 ‘미대 여신’ 시절 - 매일경제](https://mk.co.kr/amp/12179236)
 - 2026-10-19 · grade=A · 세계일보 · [고윤정, 10년 전 대학 축제 주점 포스터 등장…이미 여신 비주얼 "당연히 만석" - 세계일보](https://segye.com/ampView/20261019503806)

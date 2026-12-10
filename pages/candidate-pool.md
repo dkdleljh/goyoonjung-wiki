@@ -1,10 +1,18 @@
 # Candidate Pool (auto)
 
-> Updated: 2026-12-09 14:48 (Asia/Seoul)
+> Updated: 2026-12-10 18:39 (Asia/Seoul)
 
 B 등급 도메인 링크 보관소입니다. 자동 승격하지 않으며 수동 검증 대상으로만 유지합니다.
 
 ## Items
+- 2026-12-10 · grade=B · YOUTUBE_CLIPS · [배우 고윤정, 전소영 담당쌤한테 메이크업 받아봄🐰 (요즘 빠진템, 안 텁텁해보이는 음영 꿀팁, 얼굴 소멸 쉐딩법) - YouTube](https://www.youtube.com/watch?v=QRHwvUDqZB8)
+- 2026-12-10 · grade=B · YOUTUBE_CLIPS · [김선호와 고윤정의 이사통 애드립 모음 #예능 #김선호 #고윤정 #이사통 - YouTube](https://www.youtube.com/watch?v=xkWILimjxuM)
+- 2026-12-10 · grade=B · YOUTUBE_CLIPS · [약속 취소 얘기에 비밀 들켜버린 고윤정 #고윤정 #장도연 #살롱드립2 #쇼츠 - YouTube](https://www.youtube.com/watch?v=1P_rBbDikpY)
+- 2026-12-10 · grade=B · YOUTUBE_CLIPS · [찐 행복한 고윤정 - YouTube](https://www.youtube.com/watch?v=0T-buXVlrzo)
+- 2026-12-10 · grade=B · YOUTUBE_CLIPS · [고윤정이 OST를 불렀는데 엄마도 딸 파트를 못 찾음ㅋㅋ - YouTube](https://www.youtube.com/watch?v=yB3J08wO3ic)
+- 2026-12-10 · grade=B · YOUTUBE_CLIPS · [고윤정과 김지원의 공통점 - YouTube](https://www.youtube.com/watch?v=MKUx89CmB_o)
+- 2026-12-10 · grade=B · YOUTUBE_CLIPS · [얼굴은 너무 예쁜데 하는 행동은 털털함 그자체 ㅋㅋ #고윤정 - YouTube](https://www.youtube.com/watch?v=kzVbcWk8004)
+- 2026-12-10 · grade=B · YOUTUBE_CLIPS · ['AAA 2026' 3관왕의 주인공🏆 매 순간 레전드를 갱신하는 대상 배우 고윤정이 데뷔하게 된 계기💥 #유퀴즈 - YouTube](https://www.youtube.com/watch?v=7ysYVTpjFw8)
 - 2026-12-07 · grade=B · YOUTUBE_CLIPS · [커플상 받더니 둘 다 연기 대상…고윤정·김선호, AAA에서 무슨 일이 - YouTube](https://www.youtube.com/watch?v=Usm8sN6emZI)
 - 2026-12-07 · grade=B · YOUTUBE_CLIPS · [고윤정이 AAA에서 무대에 세 번 오른 이유? #고윤정 #김선호 #AAA #이사랑통역되나요 #아시아아티스트어워즈 - YouTube](https://www.youtube.com/watch?v=5B9Idd4Fciw)
 - 2026-12-07 · grade=B · YOUTUBE_CLIPS · [안 잡아간다길래 지구오락실 외친 고윤정 - YouTube](https://www.youtube.com/watch?v=qyJ07aAlPv8)
