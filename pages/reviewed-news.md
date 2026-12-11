@@ -312,3 +312,8 @@
 - [［#AAA2026］ 김선호X고윤정, '주호진과 차무희 같아서 또 대리 설렘'](https://www.starnewskorea.com/media/shorts/24978) · 스타뉴스 · 내용은 원문 보도 기준
 - ['AAA' 고윤정, 여우주연상 3관왕](https://www.topstarnews.net/news/articleView.html?idxno=16296147) · 톱스타뉴스 · 내용은 원문 보도 기준
 - [AAA 고윤정 여우주연상 3관왕, 15개국 1위에 900만 시청수 기록했던 김선호와의 로맨스가 맺은 결실](https://blog.naver.com/PostView.naver?blogId=yooju0913&logNo=224507929780&redirect=Dlog) · Naver Blog · 내용은 원문 보도 기준
+- [긴 머리 자르긴 아깝고, 그대로 두긴 지겹다면? 장원영, 고윤정, 한소희처럼 딱 이만큼만 잘라보세요](https://www.harpersbazaar.co.kr/article/1914704) · 하퍼스 바자 코리아 · 내용은 원문 보도 기준
+- ['AAA2026' 고윤정, '절세미인의 축복이 끊이질 않는' 리액션 모음zip ［AAA2026］](https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553774282) · 스포탈코리아 · 내용은 원문 보도 기준
+- [［#AAA2026］ 고윤정(GoYounjung), ‘절세미인의 축복이 끊이질 않는’ 리액션 모음zip](https://www.starnewskorea.com/media/video/25147) · 스타뉴스 · 내용은 원문 보도 기준
+- [［#AAA2026］ 고윤정 대상 '올해의 여우주연상(OTT)’ 상 수상 | GoYounJung Wins the Grand Prize](https://www.starnewskorea.com/media/video/25151) · 스타뉴스 · 내용은 원문 보도 기준
+- [고윤정(GoYounJung) AAA2026 대상 '올해의 여우주연상(OTT)' 상 수상 ［영상］](https://www.starnewskorea.com/music/2026/12/10/2026121013182474905) · 스타뉴스 · 내용은 원문 보도 기준
