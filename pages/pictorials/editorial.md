@@ -1736,3 +1736,11 @@
 - 링크(원문): https://www.cosmopolitan.co.kr/article/1912921
 - 상태: 원문 메타데이터 수집
 - id: https://www.cosmopolitan.co.kr/article/1912921
+
+- 날짜: (페이지 내 표기 확인 필요)
+- 매체: Harper’s BAZAAR Korea
+- 구분: 화보/기사(공식 출처)
+- 제목: 긴 머리 자르긴 아깝고, 그대로 두긴 지겹다면? 장원영,고윤정, 한소희처럼 딱 이만큼만 잘라보세요
+- 링크(원문): https://www.harpersbazaar.co.kr/article/1914704
+- 상태: 원문 메타데이터 수집
+- id: https://www.harpersbazaar.co.kr/article/1914704

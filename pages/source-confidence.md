@@ -1,11 +1,11 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-10 18:39 (Asia/Seoul)
+> Updated: 2026-12-11 20:01 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2545
+- total_urls: 2554
 - S: 281
-- A: 1241
+- A: 1250
 - B: 597
 - BLOCK: 426
 
@@ -16,15 +16,15 @@
 | kstar.kbs.co.kr | 139 | S:139 |
 | marieclairekorea.com | 135 | A:135 |
 | google.com | 117 | BLOCK:117 |
-| harpersbazaar.co.kr | 109 | A:109 |
-| starnewskorea.com | 101 | A:101 |
+| harpersbazaar.co.kr | 111 | A:111 |
+| starnewskorea.com | 107 | A:107 |
 | elle.co.kr | 95 | A:95 |
 | cosmopolitan.co.kr | 75 | A:75 |
 | maa.co.kr | 70 | BLOCK:70 |
 | youtu.be | 69 | B:69 |
 | vogue.co.kr | 69 | A:69 |
 | wkorea.com | 51 | A:51 |
-| v.daum.net | 48 | A:48 |
+| v.daum.net | 49 | A:49 |
 | biz.chosun.com | 47 | A:47 |
 | mk.co.kr | 42 | A:42 |
 | mydaily.co.kr | 29 | A:29 |

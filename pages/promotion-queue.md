@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-10 18:39 (Asia/Seoul)
+> Updated: 2026-12-11 20:01 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,11 +11,14 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
-- 2026-12-10 · grade=A · 뉴스엔 · [고윤정, 얼굴 얼마나 작은지 실감 나네‥휴대폰 옆에 얼굴 뒀다가 ‘깜짝’ - 뉴스엔](https://newsen.com/news_view.php?uid=202612101524365710)
-- 2026-12-10 · grade=A · 스포탈코리아 · ['AAA2026' 고윤정, '절세미인의 축복이 끊이질 않는' 리액션 모음zip [AAA2026] - 스포탈코리아](https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553774282)
-- 2026-12-10 · grade=A · 스타뉴스 · [[#AAA2026] 고윤정(GoYounjung), ‘절세미인의 축복이 끊이질 않는’ 리액션 모음zip - 스타뉴스](https://www.starnewskorea.com/media/video/25147)
-- 2026-12-10 · grade=A · 스타뉴스 · [[#AAA2026] 고윤정 대상 '올해의 여우주연상(OTT)’ 상 수상 | GoYounJung Wins the Grand Prize - 스타뉴스](https://www.starnewskorea.com/media/video/25151)
-- 2026-12-10 · grade=A · 스타뉴스 · [고윤정(GoYounJung) AAA2026 대상 '올해의 여우주연상(OTT)' 상 수상 [영상] - 스타뉴스](https://www.starnewskorea.com/music/2026/12/10/2026121013182474905)
+- 2026-12-11 · grade=A · EN_ALL · [Kim Sun-ho: "Overwhelmed by sharing the Grand Prize with Go Youn-jung… She is my younger sister, but she gives me so much confidence" [AAA Behind-the-Scenes Interview] - 스타뉴스](https://www.starnewskorea.com/en/star/2026/12/10/2026120814075256200)
+- 2026-12-11 · grade=A · EN_ALL · ['AAA2026' Go Youn-jung, a compilation of reactions to "The Blessings on the World's Most Beautiful Woman Never Cease" [AAA2026] - 스타뉴스](https://www.starnewskorea.com/en/music/2026/12/10/2026121014401920664)
+- 2026-12-11 · grade=A · EN_ALL · [Kim Seon-ho and Go Youn-jung, "Watching Aurora in Kaohsiung? Jho Jin-woo? Cha Mu-hee" [AAA2026] - 스타뉴스](https://www.starnewskorea.com/en/music/2026/12/09/2026120911053775843)
+- 2026-12-11 · grade=A · EN_ALL · [Kim Sun-ho, a Doraemon exclusively for Go Youn-jung… The secret behind their affectionate moments [AAA Behind the Scenes] - 스타뉴스](https://www.starnewskorea.com/en/star/2026/12/10/2026121010010857468)
+- 2026-12-11 · grade=A · EN_ALL · [Go Youn-jung (GoYounJung) Wins Grand Prize "Best Actress of the Year (OTT)" at AAA 2026 [Video] - 스타뉴스](https://www.starnewskorea.com/en/music/2026/12/10/2026121013182474905)
+- 2026-12-11 · grade=A · 톱스타뉴스 · [김혜윤 5주 연속 1위·장나라 9계단 상승…고윤정·김우빈 TOP10 진입 (49주차 빅데이터배우브랜드) - 톱스타뉴스](https://www.topstarnews.net/news/articleView.html?idxno=16298824)
+- 2026-12-11 · grade=A · Daum · [엄마 마음은 이런 것? 너무 달달해 열애설 날까 고윤정·김선호 칼차단한 배종옥 - Daum](https://v.daum.net/v/UZyByWHlSW)
+- 2026-12-11 · grade=A · 스타뉴스 · [[#AAA2026] 고윤정, '드레스 정리하는 것도 예쁨' - 스타뉴스](https://www.starnewskorea.com/media/shorts/25194)
 - 2026-12-10 · grade=A · 마이데일리 · [고윤정, 속 비치는 시스루 입고 로마 접수…현실감 없는 비주얼 - 마이데일리](https://mydaily.co.kr/page/view/2026120513414632819)
 - 2026-12-10 · grade=A · 스타뉴스 · ['AAA2026' 고윤정, '절세미인의 축복이 끊이질 않는' 리액션 모음zip [AAA2026] - 스타뉴스](https://www.starnewskorea.com/music/2026/12/10/2026121014401920664)
 - 2026-12-10 · grade=A · 마이데일리 · [배종옥, 고윤정-김선호 `달달` 스킨십에 열애설 단속?…"대놓고 사귀는 텐션" - 마이데일리](https://mydaily.co.kr/page/view/2026120814385383842)
