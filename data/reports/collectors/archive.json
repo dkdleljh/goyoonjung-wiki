@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T09:49:02+09:00",
+  "checked_at": "2026-12-12T00:24:06+09:00",
   "status": "success",
   "sources": [
     {
@@ -47,15 +47,15 @@
     {
       "name": "ELLE Korea",
       "url": "https://www.elle.co.kr/search",
-      "scope": "historical pagination page 2",
+      "scope": "historical pagination page 3",
       "status": "success",
       "fetched": 18,
       "matched": 10,
       "warnings": [],
-      "page": 2,
-      "page_fingerprint": "921c791e1a13890d49192b3b102b2be944d15510032f96d1f389881f1b8dea10",
-      "checked_at": "2026-12-03T22:08:36+09:00",
-      "last_success": "2026-12-03T22:08:36+09:00",
+      "page": 3,
+      "page_fingerprint": "88dfdaa5e15abc0db4c14587ecda05c1d7a9616a8404c7a5c6d15821cbee0079",
+      "checked_at": "2026-12-12T00:24:06+09:00",
+      "last_success": "2026-12-12T00:24:06+09:00",
       "consecutive_failures": 0
     },
     {
@@ -89,15 +89,15 @@
     {
       "name": "Harper’s BAZAAR Korea",
       "url": "https://www.harpersbazaar.co.kr/search",
-      "scope": "historical pagination page 2",
+      "scope": "historical pagination page 3",
       "status": "success",
       "fetched": 18,
-      "matched": 5,
+      "matched": 6,
       "warnings": [],
-      "page": 2,
-      "page_fingerprint": "8cb16dcef8a28872acb5e2ce766d218c4c12f6735e44b4af8d79524fec034e5c",
-      "checked_at": "2026-12-03T22:08:36+09:00",
-      "last_success": "2026-12-03T22:08:36+09:00",
+      "page": 3,
+      "page_fingerprint": "44b367ae0798f87059c4d9917fdabc1c7d6310ef37017ea8a9e876e56188e80c",
+      "checked_at": "2026-12-12T00:24:06+09:00",
+      "last_success": "2026-12-12T00:24:06+09:00",
       "consecutive_failures": 0
     },
     {
@@ -145,17 +145,17 @@
     {
       "name": "Vogue Korea",
       "url": "https://www.vogue.co.kr/feed/?s=%EA%B3%A0%EC%9C%A4%EC%A0%95",
-      "scope": "historical pagination page 2",
+      "scope": "historical pagination page 3",
       "status": "success",
       "fetched": 10,
-      "matched": 3,
+      "matched": 2,
       "warnings": [
         "RSS media namespace declaration repaired"
       ],
-      "page": 2,
-      "page_fingerprint": "e1f38f15e062dc3fd7fc309ba81a7f0966223babda85e785ac516b1c5848075c",
-      "checked_at": "2026-12-03T22:08:36+09:00",
-      "last_success": "2026-12-03T22:08:36+09:00",
+      "page": 3,
+      "page_fingerprint": "f119b7433419fba7b567b44add78d5faaf2a9f11fb2657aeebe71139e8a56bd8",
+      "checked_at": "2026-12-12T00:24:06+09:00",
+      "last_success": "2026-12-12T00:24:06+09:00",
       "consecutive_failures": 0
     },
     {
