@@ -18,7 +18,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703762
+    "checked_at": 1797063384.5508242
   },
   "http://program.tving.com/tvn/alchemyofsouls/": {
     "url": "http://program.tving.com/tvn/alchemyofsouls/",
@@ -39,7 +39,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2702687
+    "checked_at": 1797063381.201123
   },
   "http://www.inews24.com/view/1991164": {
     "url": "http://www.inews24.com/view/1991164",
@@ -200,7 +200,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703562
+    "checked_at": 1797063384.5507898
   },
   "https://biz.chosun.com/entertainment/movie/2026/07/07/GM4DOMBTHA4WKN3DMVRTMYJVGE": {
     "url": "https://biz.chosun.com/entertainment/movie/2026/07/07/GM4DOMBTHA4WKN3DMVRTMYJVGE",
@@ -522,7 +522,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703686
+    "checked_at": 1797063384.5508134
   },
   "https://enews.imbc.com/News/RetrieveNewsInfo/513316": {
     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/513316",
@@ -543,7 +543,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703726
+    "checked_at": 1797063384.5508194
   },
   "https://ent.sbs.co.kr/news/article.do?article_id=E10010316722&cooper=ent.sbs.co.kr": {
     "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010316722&cooper=ent.sbs.co.kr",
@@ -585,14 +585,14 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.270262
+    "checked_at": 1797063381.2011156
   },
   "https://fashionseoul.com/275968": {
     "url": "https://fashionseoul.com/275968",
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2702744
+    "checked_at": 1797063381.2011294
   },
   "https://hugs.fnnews.com/article/202610190723310905": {
     "url": "https://hugs.fnnews.com/article/202610190723310905",
@@ -704,7 +704,7 @@
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.2702527
+    "checked_at": 1797063381.2010999
   },
   "https://kind.krx.co.kr/external/2026/05/08/000634/20260428000456/71769.htm": {
     "url": "https://kind.krx.co.kr/external/2026/05/08/000634/20260428000456/71769.htm",
@@ -792,10 +792,10 @@
   },
   "https://kstar.kbs.co.kr/list_view.html?idx=389107": {
     "url": "https://kstar.kbs.co.kr/list_view.html?idx=389107",
-    "status": "ok",
-    "code": 200,
-    "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.270429
+    "status": "warn",
+    "code": 403,
+    "note": "GET fallback",
+    "checked_at": 1797063386.1802742
   },
   "https://kstar.kbs.co.kr/list_view.html?idx=389846": {
     "url": "https://kstar.kbs.co.kr/list_view.html?idx=389846",
@@ -806,17 +806,17 @@
   },
   "https://kstar.kbs.co.kr/list_view.html?idx=391146": {
     "url": "https://kstar.kbs.co.kr/list_view.html?idx=391146",
-    "status": "ok",
-    "code": 200,
-    "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703958
+    "status": "warn",
+    "code": 403,
+    "note": "GET fallback",
+    "checked_at": 1797063385.3151264
   },
   "https://kstar.kbs.co.kr/list_view.html?idx=391253": {
     "url": "https://kstar.kbs.co.kr/list_view.html?idx=391253",
-    "status": "ok",
-    "code": 200,
-    "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703872
+    "status": "warn",
+    "code": 403,
+    "note": "GET fallback",
+    "checked_at": 1797063385.3151143
   },
   "https://kstar.kbs.co.kr/list_view.html?idx=393465": {
     "url": "https://kstar.kbs.co.kr/list_view.html?idx=393465",
@@ -879,7 +879,7 @@
     "status": "warn",
     "code": null,
     "note": "error: URLError",
-    "checked_at": 1795382205.2703195
+    "checked_at": 1797063381.3764772
   },
   "https://m.news.nate.com/view/20221221n37438": {
     "url": "https://m.news.nate.com/view/20221221n37438",
@@ -1194,7 +1194,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2702124
+    "checked_at": 1797063379.642593
   },
   "https://news.nate.com/view/20250825n17937": {
     "url": "https://news.nate.com/view/20250825n17937",
@@ -1390,7 +1390,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2702038
+    "checked_at": 1797063379.6425824
   },
   "https://sports.donga.com/ent/article/all/20260225/133418102/1": {
     "url": "https://sports.donga.com/ent/article/all/20260225/133418102/1",
@@ -1544,7 +1544,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.27018
+    "checked_at": 1797063379.6425545
   },
   "https://thewaltdisneycompany.com/news/": {
     "url": "https://thewaltdisneycompany.com/news/",
@@ -1572,14 +1572,14 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703605
+    "checked_at": 1797063384.5508008
   },
   "https://tv.jtbc.co.kr/lawschool": {
     "url": "https://tv.jtbc.co.kr/lawschool",
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703066
+    "checked_at": 1797063381.2011762
   },
   "https://tv.jtbc.co.kr/replay/pr10011289/pm10062037/ep20125473/view": {
     "url": "https://tv.jtbc.co.kr/replay/pr10011289/pm10062037/ep20125473/view",
@@ -1593,7 +1593,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703514
+    "checked_at": 1797063384.3158014
   },
   "https://tv.naver.com/": {
     "url": "https://tv.naver.com/",
@@ -1621,7 +1621,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703152
+    "checked_at": 1797063381.2011895
   },
   "https://tvn.cjenm.com/ko/alchemyofsouls/photo1/": {
     "url": "https://tvn.cjenm.com/ko/alchemyofsouls/photo1/",
@@ -1635,7 +1635,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2702842
+    "checked_at": 1797063381.2011423
   },
   "https://tvn.cjenm.com/ko/heispsychometric/photo1/": {
     "url": "https://tvn.cjenm.com/ko/heispsychometric/photo1/",
@@ -1656,7 +1656,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.270311
+    "checked_at": 1797063381.2011833
   },
   "https://tvn.cjenm.com/ko/program/%EC%96%B8%EC%A0%A0%EA%B0%80%EB%8A%94-%EC%8A%AC%EA%B8%B0%EB%A1%9C%EC%9A%B8-%EC%A0%84%EA%B3%B5%EC%9D%98%EC%83%9D%ED%99%9C/": {
     "url": "https://tvn.cjenm.com/ko/program/%EC%96%B8%EC%A0%A0%EA%B0%80%EB%8A%94-%EC%8A%AC%EA%B8%B0%EB%A1%9C%EC%9A%B8-%EC%A0%84%EA%B3%B5%EC%9D%98%EC%83%9D%ED%99%9C/",
@@ -2097,7 +2097,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2704408
+    "checked_at": 1797063387.0668056
   },
   "https://www.chosun.com/entertainments/enter_general/2026/07/31/MMYDONTBMZSWMNZYGYYDQYZUGA": {
     "url": "https://www.chosun.com/entertainments/enter_general/2026/07/31/MMYDONTBMZSWMNZYGYYDQYZUGA",
@@ -2426,14 +2426,14 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703404
+    "checked_at": 1797063384.3157773
   },
   "https://www.disneyplus.com/ko-kr/browse/entity-44e36964-f5f2-4c67-a2b0-aa3d609fc856": {
     "url": "https://www.disneyplus.com/ko-kr/browse/entity-44e36964-f5f2-4c67-a2b0-aa3d609fc856",
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703276
+    "checked_at": 1797063384.3157463
   },
   "https://www.disneypluskr.com/": {
     "url": "https://www.disneypluskr.com/",
@@ -2517,7 +2517,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.27046
+    "checked_at": 1797063387.066841
   },
   "https://www.elle.co.kr/article/1876123": {
     "url": "https://www.elle.co.kr/article/1876123",
@@ -4120,14 +4120,14 @@
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.2703993
+    "checked_at": 1797063385.700608
   },
   "https://www.koreafilm.or.kr/library/search/video/114983": {
     "url": "https://www.koreafilm.or.kr/library/search/video/114983",
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.2703238
+    "checked_at": 1797063384.3157313
   },
   "https://www.koreatimes.co.kr/entertainment/films/20260708/lee-byung-hun-go-youn-jung-cast-in-upcoming-joseon-era-action-film": {
     "url": "https://www.koreatimes.co.kr/entertainment/films/20260708/lee-byung-hun-go-youn-jung-cast-in-upcoming-joseon-era-action-film",
@@ -4519,7 +4519,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.270193
+    "checked_at": 1797063379.6425703
   },
   "https://www.mk.co.kr/jp/hot-issues/12180324": {
     "url": "https://www.mk.co.kr/jp/hot-issues/12180324",
@@ -4561,7 +4561,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2704144
+    "checked_at": 1797063385.7006383
   },
   "https://www.mk.co.kr/news/hot-issues/12027904": {
     "url": "https://www.mk.co.kr/news/hot-issues/12027904",
@@ -4631,7 +4631,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703793
+    "checked_at": 1797063384.5508285
   },
   "https://www.mydaily.co.kr/": {
     "url": "https://www.mydaily.co.kr/",
@@ -4687,28 +4687,28 @@
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.2703912
+    "checked_at": 1797063385.3151207
   },
   "https://www.netflix.com/kr/title/80209129": {
     "url": "https://www.netflix.com/kr/title/80209129",
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.2702892
+    "checked_at": 1797063381.2011514
   },
   "https://www.netflix.com/kr/title/81061734": {
     "url": "https://www.netflix.com/kr/title/81061734",
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.2703013
+    "checked_at": 1797063381.201169
   },
   "https://www.netflix.com/kr/title/81697769": {
     "url": "https://www.netflix.com/kr/title/81697769",
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.2703478
+    "checked_at": 1797063384.315794
   },
   "https://www.netflix.com/search?q=%EA%B3%A0%EC%9C%A4%EC%A0%95": {
     "url": "https://www.netflix.com/search?q=%EA%B3%A0%EC%9C%A4%EC%A0%95",
@@ -4743,21 +4743,21 @@
     "status": "warn",
     "code": 403,
     "note": "GET fallback",
-    "checked_at": 1795382205.2704072
+    "checked_at": 1797063385.700627
   },
   "https://www.news1.kr/entertain/celebrity-topic/6330808": {
     "url": "https://www.news1.kr/entertain/celebrity-topic/6330808",
     "status": "warn",
     "code": 403,
     "note": "GET fallback",
-    "checked_at": 1795382205.270336
+    "checked_at": 1797063384.3157659
   },
   "https://www.news1.kr/entertain/interview/6048953": {
     "url": "https://www.news1.kr/entertain/interview/6048953",
     "status": "warn",
     "code": 403,
     "note": "GET fallback",
-    "checked_at": 1795382205.2704184
+    "checked_at": 1797063385.7006452
   },
   "https://www.news1.kr/industry/distribution/6299795": {
     "url": "https://www.news1.kr/industry/distribution/6299795",
@@ -4792,7 +4792,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.270411
+    "checked_at": 1797063385.700633
   },
   "https://www.newsis.com/view/NISX20260308_0003539257": {
     "url": "https://www.newsis.com/view/NISX20260308_0003539257",
@@ -4820,7 +4820,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2702167
+    "checked_at": 1797063379.6425984
   },
   "https://www.newsis.com/view/NISX20261025_0003840117": {
     "url": "https://www.newsis.com/view/NISX20261025_0003840117",
@@ -4890,7 +4890,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2702084
+    "checked_at": 1797063379.6425877
   },
   "https://www.rnx.kr/news/articleView.html?idxno=335348": {
     "url": "https://www.rnx.kr/news/articleView.html?idxno=335348",
@@ -4932,7 +4932,7 @@
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.2703834
+    "checked_at": 1797063385.3151016
   },
   "https://www.sktelecom.com/": {
     "url": "https://www.sktelecom.com/",
@@ -5121,7 +5121,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2701986
+    "checked_at": 1797063379.642577
   },
   "https://www.sportsseoul.com/news/read/1642745": {
     "url": "https://www.sportsseoul.com/news/read/1642745",
@@ -5149,7 +5149,7 @@
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.2704482
+    "checked_at": 1797063387.0668242
   },
   "https://www.spotvnews.co.kr/news/articleView.html?idxno=1009870": {
     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1009870",
@@ -5163,7 +5163,7 @@
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.2702248
+    "checked_at": 1797063380.0905201
   },
   "https://www.spotvnews.co.kr/news/articleView.html?idxno=627770": {
     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=627770",
@@ -5184,7 +5184,7 @@
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.270422
+    "checked_at": 1797063386.1802542
   },
   "https://www.starnewskorea.com/": {
     "url": "https://www.starnewskorea.com/",
@@ -5247,7 +5247,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2704327
+    "checked_at": 1797063386.1802814
   },
   "https://www.starnewskorea.com/ja/star/2026/10/24/2026102421172175498": {
     "url": "https://www.starnewskorea.com/ja/star/2026/10/24/2026102421172175498",
@@ -5310,7 +5310,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2704253
+    "checked_at": 1797063386.1802664
   },
   "https://www.starnewskorea.com/star/2026/04/28/2026042820102693602": {
     "url": "https://www.starnewskorea.com/star/2026/04/28/2026042820102693602",
@@ -5345,7 +5345,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2702208
+    "checked_at": 1797063379.642603
   },
   "https://www.starnewskorea.com/star/2026/10/20/2026102014344534276": {
     "url": "https://www.starnewskorea.com/star/2026/10/20/2026102014344534276",
@@ -5436,7 +5436,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2704027
+    "checked_at": 1797063385.7006192
   },
   "https://www.tenasia.co.kr/article/2026102529354": {
     "url": "https://www.tenasia.co.kr/article/2026102529354",
@@ -5576,21 +5576,21 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703316
+    "checked_at": 1797063384.3157568
   },
   "https://www.tving.com/contents/P001768976": {
     "url": "https://www.tving.com/contents/P001768976",
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2703445
+    "checked_at": 1797063384.3157845
   },
   "https://www.vodana.co.kr/": {
     "url": "https://www.vodana.co.kr/",
     "status": "warn",
     "code": null,
     "note": "error: URLError",
-    "checked_at": 1795382205.2702792
+    "checked_at": 1797063381.201136
   },
   "https://www.vogue.co.kr/": {
     "url": "https://www.vogue.co.kr/",
@@ -5919,7 +5919,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2701874
+    "checked_at": 1797063379.6425636
   },
   "https://www.xportsnews.com/article/2209305": {
     "url": "https://www.xportsnews.com/article/2209305",
@@ -5989,7 +5989,7 @@
     "status": "ok",
     "code": 200,
     "note": "GET fallback",
-    "checked_at": 1795382205.270364
+    "checked_at": 1797063384.5508077
   },
   "https://www.yna.co.kr/view/AKR20260708065300005": {
     "url": "https://www.yna.co.kr/view/AKR20260708065300005",
@@ -6150,7 +6150,7 @@
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.2704444
+    "checked_at": 1797063387.0668173
   },
   "https://www.youtube.com/watch?v=2uQ4ryFFFzM": {
     "url": "https://www.youtube.com/watch?v=2uQ4ryFFFzM",
@@ -6437,7 +6437,7 @@
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.2704558
+    "checked_at": 1797063387.0668352
   },
   "https://www.youtube.com/watch?v=Fm2MtS1ujfY": {
     "url": "https://www.youtube.com/watch?v=Fm2MtS1ujfY",
@@ -7417,7 +7417,7 @@
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.2704363
+    "checked_at": 1797063386.1802866
   },
   "https://www.youtube.com/watch?v=rE9Vxkb0Rk0": {
     "url": "https://www.youtube.com/watch?v=rE9Vxkb0Rk0",
@@ -7466,7 +7466,7 @@
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.270452
+    "checked_at": 1797063387.0668297
   },
   "https://www.youtube.com/watch?v=st94grzdM3I": {
     "url": "https://www.youtube.com/watch?v=st94grzdM3I",
@@ -7774,70 +7774,70 @@
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.269655
+    "checked_at": 1797063379.4044862
   },
   "https://www.youtube.com/watch?v=11UE4BWTI9Y": {
     "url": "https://www.youtube.com/watch?v=11UE4BWTI9Y",
-    "status": "ok",
-    "code": 200,
-    "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.269662
+    "status": "warn",
+    "code": null,
+    "note": "Video metadata unavailable: HTTPError",
+    "checked_at": 1797063379.4044924
   },
   "https://www.youtube.com/watch?v=DCUNSOcmqv0": {
     "url": "https://www.youtube.com/watch?v=DCUNSOcmqv0",
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.2696657
+    "checked_at": 1797063379.4044967
   },
   "https://www.youtube.com/watch?v=397AwDgOIvI": {
     "url": "https://www.youtube.com/watch?v=397AwDgOIvI",
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.2696698
+    "checked_at": 1797063379.4045026
   },
   "https://www.youtube.com/watch?v=NWGjwNuZJt8": {
     "url": "https://www.youtube.com/watch?v=NWGjwNuZJt8",
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.2696745
+    "checked_at": 1797063379.404512
   },
   "https://www.youtube.com/watch?v=zoWkoFHI9PA": {
     "url": "https://www.youtube.com/watch?v=zoWkoFHI9PA",
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.2696786
+    "checked_at": 1797063379.4045188
   },
   "https://www.youtube.com/watch?v=n_xjhISyfzQ": {
     "url": "https://www.youtube.com/watch?v=n_xjhISyfzQ",
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.2696822
+    "checked_at": 1797063379.4045253
   },
   "https://www.youtube.com/watch?v=Q0jCKQ8HrK8": {
     "url": "https://www.youtube.com/watch?v=Q0jCKQ8HrK8",
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.2696862
+    "checked_at": 1797063379.4045327
   },
   "https://www.youtube.com/watch?v=-m5jewIIQ8Y": {
     "url": "https://www.youtube.com/watch?v=-m5jewIIQ8Y",
     "status": "ok",
     "code": 200,
     "note": "Public video metadata and author returned",
-    "checked_at": 1795382205.26969
+    "checked_at": 1797063379.4045398
   },
   "https://mk.co.kr/amp/12198087": {
     "url": "https://mk.co.kr/amp/12198087",
     "status": "bad",
     "code": 404,
     "note": "GET fallback",
-    "checked_at": 1795382205.269696
+    "checked_at": 1797063379.6416528
   },
   "https://www.youtube.com/feeds/videos.xml?channel_id=UCtdz9LWNNQKUg4Xpma_40Ug": {
     "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtdz9LWNNQKUg4Xpma_40Ug",
@@ -8005,7 +8005,7 @@
     "status": "ok",
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
-    "checked_at": 1795382205.2702954
+    "checked_at": 1797063381.20116
   },
   "https://www.osen.co.kr/article/G1112912789": {
     "url": "https://www.osen.co.kr/article/G1112912789",
@@ -9287,5 +9287,222 @@
     "code": 200,
     "note": "HTTP reachable; factual identity not verified",
     "checked_at": 1796835500.9829102
+  },
+  "https://www.youtube.com/watch?v=QRHwvUDqZB8": {
+    "url": "https://www.youtube.com/watch?v=QRHwvUDqZB8",
+    "status": "ok",
+    "code": 200,
+    "note": "Public video metadata and author returned",
+    "checked_at": 1797063376.6029017
+  },
+  "https://www.youtube.com/watch?v=xkWILimjxuM": {
+    "url": "https://www.youtube.com/watch?v=xkWILimjxuM",
+    "status": "ok",
+    "code": 200,
+    "note": "Public video metadata and author returned",
+    "checked_at": 1797063376.6029193
+  },
+  "https://www.youtube.com/watch?v=1P_rBbDikpY": {
+    "url": "https://www.youtube.com/watch?v=1P_rBbDikpY",
+    "status": "ok",
+    "code": 200,
+    "note": "Public video metadata and author returned",
+    "checked_at": 1797063376.6029296
+  },
+  "https://www.youtube.com/watch?v=0T-buXVlrzo": {
+    "url": "https://www.youtube.com/watch?v=0T-buXVlrzo",
+    "status": "ok",
+    "code": 200,
+    "note": "Public video metadata and author returned",
+    "checked_at": 1797063376.6029508
+  },
+  "https://www.youtube.com/watch?v=yB3J08wO3ic": {
+    "url": "https://www.youtube.com/watch?v=yB3J08wO3ic",
+    "status": "ok",
+    "code": 200,
+    "note": "Public video metadata and author returned",
+    "checked_at": 1797063376.6029572
+  },
+  "https://www.youtube.com/watch?v=MKUx89CmB_o": {
+    "url": "https://www.youtube.com/watch?v=MKUx89CmB_o",
+    "status": "ok",
+    "code": 200,
+    "note": "Public video metadata and author returned",
+    "checked_at": 1797063376.6029677
+  },
+  "https://www.youtube.com/watch?v=kzVbcWk8004": {
+    "url": "https://www.youtube.com/watch?v=kzVbcWk8004",
+    "status": "ok",
+    "code": 200,
+    "note": "Public video metadata and author returned",
+    "checked_at": 1797063376.602975
+  },
+  "https://www.youtube.com/watch?v=7ysYVTpjFw8": {
+    "url": "https://www.youtube.com/watch?v=7ysYVTpjFw8",
+    "status": "ok",
+    "code": 200,
+    "note": "Public video metadata and author returned",
+    "checked_at": 1797063376.6029806
+  },
+  "https://www.harpersbazaar.co.kr/article/1914704": {
+    "url": "https://www.harpersbazaar.co.kr/article/1914704",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063377.6316142
+  },
+  "https://www.starnewskorea.com/en/star/2026/12/10/2026120814075256200": {
+    "url": "https://www.starnewskorea.com/en/star/2026/12/10/2026120814075256200",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063377.6316261
+  },
+  "https://www.starnewskorea.com/en/music/2026/12/10/2026121014401920664": {
+    "url": "https://www.starnewskorea.com/en/music/2026/12/10/2026121014401920664",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063377.631633
+  },
+  "https://www.starnewskorea.com/en/music/2026/12/09/2026120911053775843": {
+    "url": "https://www.starnewskorea.com/en/music/2026/12/09/2026120911053775843",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063377.63164
+  },
+  "https://www.starnewskorea.com/en/star/2026/12/10/2026121010010857468": {
+    "url": "https://www.starnewskorea.com/en/star/2026/12/10/2026121010010857468",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063377.6316473
+  },
+  "https://www.starnewskorea.com/en/music/2026/12/10/2026121013182474905": {
+    "url": "https://www.starnewskorea.com/en/music/2026/12/10/2026121013182474905",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063377.6316538
+  },
+  "https://www.topstarnews.net/news/articleView.html?idxno=16298824": {
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298824",
+    "status": "ok",
+    "code": 200,
+    "note": "GET fallback",
+    "checked_at": 1797063378.4643147
+  },
+  "https://v.daum.net/v/UZyByWHlSW": {
+    "url": "https://v.daum.net/v/UZyByWHlSW",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063378.4643247
+  },
+  "https://www.starnewskorea.com/media/shorts/25194": {
+    "url": "https://www.starnewskorea.com/media/shorts/25194",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063378.4643304
+  },
+  "https://mydaily.co.kr/page/view/2026120513414632819": {
+    "url": "https://mydaily.co.kr/page/view/2026120513414632819",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063378.4643364
+  },
+  "https://www.starnewskorea.com/music/2026/12/10/2026121014401920664": {
+    "url": "https://www.starnewskorea.com/music/2026/12/10/2026121014401920664",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063378.4643412
+  },
+  "https://mydaily.co.kr/page/view/2026120814385383842": {
+    "url": "https://mydaily.co.kr/page/view/2026120814385383842",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063378.4643464
+  },
+  "https://www.starnewskorea.com/star/2026/12/10/2026120814075256200": {
+    "url": "https://www.starnewskorea.com/star/2026/12/10/2026120814075256200",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063378.464356
+  },
+  "https://www.starnewskorea.com/star/2026/12/10/2026121010010857468": {
+    "url": "https://www.starnewskorea.com/star/2026/12/10/2026121010010857468",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063378.4643643
+  },
+  "https://www.starnewskorea.com/star/2026/12/10/2026121009280397545": {
+    "url": "https://www.starnewskorea.com/star/2026/12/10/2026121009280397545",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063378.4643717
+  },
+  "https://www.xportsnews.com/article/2227480": {
+    "url": "https://www.xportsnews.com/article/2227480",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063378.4643798
+  },
+  "https://www.youtube.com/watch": {
+    "url": "https://www.youtube.com/watch",
+    "status": "warn",
+    "code": 200,
+    "note": "Article redirected to homepage",
+    "checked_at": 1797063378.4643896
+  },
+  "https://www.youtube.c": {
+    "url": "https://www.youtube.c",
+    "status": "warn",
+    "code": null,
+    "note": "error: URLError",
+    "checked_at": 1797063378.4643967
+  },
+  "https://www.youtube.com/": {
+    "url": "https://www.youtube.com/",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063378.4644039
+  },
+  "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553774282": {
+    "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553774282",
+    "status": "ok",
+    "code": 200,
+    "note": "GET fallback",
+    "checked_at": 1797063379.40446
+  },
+  "https://www.starnewskorea.com/media/video/25147": {
+    "url": "https://www.starnewskorea.com/media/video/25147",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063379.4044712
+  },
+  "https://www.starnewskorea.com/media/video/25151": {
+    "url": "https://www.starnewskorea.com/media/video/25151",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063379.4044771
+  },
+  "https://www.starnewskorea.com/music/2026/12/10/2026121013182474905": {
+    "url": "https://www.starnewskorea.com/music/2026/12/10/2026121013182474905",
+    "status": "ok",
+    "code": 200,
+    "note": "HTTP reachable; factual identity not verified",
+    "checked_at": 1797063379.404482
   }
 }
