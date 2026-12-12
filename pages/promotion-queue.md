@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-11 20:01 (Asia/Seoul)
+> Updated: 2026-12-12 20:04 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,10 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-12 · grade=A · 스타뉴스 · [[단독] 리센느 제나 "고윤정 언니 대상 축하했어요"..드레스까지 챙긴 훈훈한 우정[AAA 2026 비하인드] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/12/2026121120282050649)
+- 2026-12-11 · grade=A · JA_ALL · [キム・ソノ「コ・ユンジョンと同伴対象が『胸が熱くなる』…弟ですが、本当に心強いです" [AAAビハインドインタビュー] - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/10/2026120814075256200)
+- 2026-12-11 · grade=A · JA_ALL · [GoYounJung（コ・ユンジョン）AAA2026大賞「今年の主演女優賞（OTT）」受賞 [動画] - 스타뉴스](https://www.starnewskorea.com/ja/music/2026/12/10/2026121013182474905)
+- 2026-12-11 · grade=A · JA_ALL · [キム・ソノ、♥コ・ユンジョンだけのためのドラえもん…優しい瞬間たちの秘密 [AAAビハインド] - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/10/2026121010010857468)
 - 2026-12-11 · grade=A · EN_ALL · [Kim Sun-ho: "Overwhelmed by sharing the Grand Prize with Go Youn-jung… She is my younger sister, but she gives me so much confidence" [AAA Behind-the-Scenes Interview] - 스타뉴스](https://www.starnewskorea.com/en/star/2026/12/10/2026120814075256200)
 - 2026-12-11 · grade=A · EN_ALL · ['AAA2026' Go Youn-jung, a compilation of reactions to "The Blessings on the World's Most Beautiful Woman Never Cease" [AAA2026] - 스타뉴스](https://www.starnewskorea.com/en/music/2026/12/10/2026121014401920664)
 - 2026-12-11 · grade=A · EN_ALL · [Kim Seon-ho and Go Youn-jung, "Watching Aurora in Kaohsiung? Jho Jin-woo? Cha Mu-hee" [AAA2026] - 스타뉴스](https://www.starnewskorea.com/en/music/2026/12/09/2026120911053775843)
@@ -174,7 +178,7 @@
 - 2026-11-30 · grade=A · www.xportsnews.com · [고윤정 '뽀얗고 맑은 미모'[엑's HD포토] - www.xportsnews.com](https://www.xportsnews.com/article/2224354)
 - 2026-11-28 · grade=A · AWARDS · [류승룡·김무열·지창욱·황인엽·고윤정, '골디 어워즈' 시상자 출격 - fn스타](https://fnnews.com/news/202611201440321928)
 - 2026-11-20 · grade=A · OSEN · [류승룡·김무열·지창욱·황인엽·고윤정, ‘골든디스크’ 시상자 출격…하노이 달군다 - OSEN](http://www.osen.co.kr/article/G1112912789)
-- 2026-11-05 · grade=A · WORKS · [고윤정, 한 손에 쌈 들고 오물오물…먹방 중에도 무결점 미모 - 매일경제](https://mk.co.kr/amp/12198087) <!-- Broken/404: 2026-12-12 -->
+- 2026-11-05 · grade=A · WORKS · [고윤정, 한 손에 쌈 들고 오물오물…먹방 중에도 무결점 미모 - 매일경제](https://mk.co.kr/amp/12198087)
 - 2026-10-20 · grade=A · 매일경제 · [고윤정 “‘무빙2’ 가슴 웅장해져...몸이 희수 기억” [화보] - 매일경제](https://mk.co.kr/amp/12180324)
 - 2026-10-19 · grade=A · 매일경제 · [고윤정, 대학 시절부터 ‘얼굴 천재’...10년 전 포스터에 “역시 모세의 기적” [MK★이슈] - 매일경제](https://mk.co.kr/amp/12179279)
 - 2026-10-19 · grade=A · 매일경제 · [“만석은 당연”…고윤정, 10년 전 대학축제 뒤집은 ‘미대 여신’ 시절 - 매일경제](https://mk.co.kr/amp/12179236)
