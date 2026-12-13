@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-12 20:04 (Asia/Seoul)
+> Updated: 2026-12-13 18:14 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,10 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-13 · grade=A · Chosunbiz · [고윤정, 한 줌 허리라인 드러낸 딱 붙는 드레스…미모 클래스가 "AAA" - Chosunbiz](https://biz.chosun.com/entertainment/tv/2026/12/13/HFQTAZBZHE2GEMZSGY4WENZQMU)
+- 2026-12-13 · grade=A · 스포탈코리아 · [고윤정, 'AAA 2026' 빛낸 美친 비주얼..거울 셀카마저 화보 - 스포탈코리아](https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553780007)
+- 2026-12-13 · grade=A · 스포츠월드 · [고윤정, 짙은 버건디 튜브톱 드레스 자태…‘AAA 3관왕’ 빛낸 우아한 아우라 - 스포츠월드](https://www.sportsworldi.com/newsView/20261213502686)
+- 2026-12-13 · grade=A · 톱스타뉴스 · [고윤정, AAA 참석 앞두고 드레스 자태 - 톱스타뉴스](https://www.topstarnews.net/news/articleView.html?idxno=16299691)
 - 2026-12-12 · grade=A · 스타뉴스 · [[단독] 리센느 제나 "고윤정 언니 대상 축하했어요"..드레스까지 챙긴 훈훈한 우정[AAA 2026 비하인드] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/12/2026121120282050649)
 - 2026-12-11 · grade=A · JA_ALL · [キム・ソノ「コ・ユンジョンと同伴対象が『胸が熱くなる』…弟ですが、本当に心強いです" [AAAビハインドインタビュー] - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/10/2026120814075256200)
 - 2026-12-11 · grade=A · JA_ALL · [GoYounJung（コ・ユンジョン）AAA2026大賞「今年の主演女優賞（OTT）」受賞 [動画] - 스타뉴스](https://www.starnewskorea.com/ja/music/2026/12/10/2026121013182474905)
