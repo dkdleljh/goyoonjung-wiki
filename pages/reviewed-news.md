@@ -317,3 +317,9 @@
 - [［#AAA2026］ 고윤정(GoYounjung), ‘절세미인의 축복이 끊이질 않는’ 리액션 모음zip](https://www.starnewskorea.com/media/video/25147) · 스타뉴스 · 내용은 원문 보도 기준
 - [［#AAA2026］ 고윤정 대상 '올해의 여우주연상(OTT)’ 상 수상 | GoYounJung Wins the Grand Prize](https://www.starnewskorea.com/media/video/25151) · 스타뉴스 · 내용은 원문 보도 기준
 - [고윤정(GoYounJung) AAA2026 대상 '올해의 여우주연상(OTT)' 상 수상 ［영상］](https://www.starnewskorea.com/music/2026/12/10/2026121013182474905) · 스타뉴스 · 내용은 원문 보도 기준
+- [고윤정, 한 줌 허리라인 드러낸 딱 붙는 드레스…미모 클래스가 "AAA"](https://biz.chosun.com/entertainment/tv/2026/12/13/HFQTAZBZHE2GEMZSGY4WENZQMU) · Chosunbiz · 내용은 원문 보도 기준
+- [고윤정, 'AAA 2026' 빛낸 美친 비주얼..거울 셀카마저 화보](https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553780007) · 스포탈코리아 · 내용은 원문 보도 기준
+- [고윤정, 짙은 버건디 튜브톱 드레스 자태…‘AAA 3관왕’ 빛낸 우아한 아우라](https://www.sportsworldi.com/newsView/20261213502686) · 스포츠월드 · 내용은 원문 보도 기준
+- [고윤정, AAA 참석 앞두고 드레스 자태](https://www.topstarnews.net/news/articleView.html?idxno=16299691) · 톱스타뉴스 · 내용은 원문 보도 기준
+- [［단독］ 리센느 제나 "고윤정 언니 대상 축하했어요"..드레스까지 챙긴 훈훈한 우정［AAA 2026 비하인드］](https://www.starnewskorea.com/star/2026/12/12/2026121120282050649) · 스타뉴스 · 내용은 원문 보도 기준
+- [キム・ソノ「コ・ユンジョンと同伴対象が『胸が熱くなる』…弟ですが、本当に心強いです" ［AAAビハインドインタビュー］](https://www.starnewskorea.com/ja/star/2026/12/10/2026120814075256200) · JA_ALL · 내용은 원문 보도 기준
