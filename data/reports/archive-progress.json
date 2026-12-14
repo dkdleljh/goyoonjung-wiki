@@ -67,13 +67,11 @@
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
   },
   "GQ Korea": {
-    "page": 2,
-    "checked_at": "2026-12-05T07:59:41.716900+00:00",
-    "next_scan": "2026-12-05T07:59:41.716900+00:00",
-    "status": "in_progress",
-    "fingerprints": [
-      "dae624f68bbdcc2ebd5316fadabc07810fb8e8a7ea24cd368374961eb58110c7"
-    ],
+    "page": 1,
+    "checked_at": "2026-12-14T05:09:15.038065+00:00",
+    "next_scan": "2026-12-21T05:09:15.038065+00:00",
+    "status": "end_of_results",
+    "fingerprints": [],
     "items_added": 0,
     "years_observed": [
       2022,
@@ -96,13 +94,14 @@
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
   },
   "Marie Claire Korea": {
-    "page": 3,
-    "checked_at": "2026-12-05T07:59:41.716900+00:00",
-    "next_scan": "2026-12-05T07:59:41.716900+00:00",
+    "page": 4,
+    "checked_at": "2026-12-14T05:09:15.038065+00:00",
+    "next_scan": "2026-12-14T05:09:15.038065+00:00",
     "status": "in_progress",
     "fingerprints": [
       "cbf5b8e1d033f505f3b8af6751cb5a3db6a45cbea8c64dc9d6db1dd83939b0dd",
-      "4225425f53cfc1611ffea495b899ce21dbed1b4a8d9b93b42f9972a3953e28f7"
+      "4225425f53cfc1611ffea495b899ce21dbed1b4a8d9b93b42f9972a3953e28f7",
+      "6866e568f2c7f2de8bb7266c02e1c4d0c9dbc6805c679c2a54321dedecb7ae5f"
     ],
     "items_added": 13,
     "years_observed": [
@@ -115,12 +114,13 @@
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
   },
   "Noblesse": {
-    "page": 2,
-    "checked_at": "2026-12-05T07:59:41.716900+00:00",
-    "next_scan": "2026-12-05T07:59:41.716900+00:00",
+    "page": 3,
+    "checked_at": "2026-12-14T05:09:15.038065+00:00",
+    "next_scan": "2026-12-14T05:09:15.038065+00:00",
     "status": "in_progress",
     "fingerprints": [
-      "ddbed23e075de8c5c9ceaf6ca6cc351b38db2c1e380a05351d753e239f4d4c6d"
+      "ddbed23e075de8c5c9ceaf6ca6cc351b38db2c1e380a05351d753e239f4d4c6d",
+      "173f0b09b20efb6fd114100705977978ae18510bb52fc04475a1ffb25e502a2d"
     ],
     "items_added": 0,
     "years_observed": [],
