@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-13T18:14:10+09:00",
-  "status": "success",
+  "checked_at": "2026-12-14T18:37:37+09:00",
+  "status": "failed",
   "sources": [
     {
       "name": "Allure Korea",
@@ -12,8 +12,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "031b84907683b9e67592bac40a8683717e640a5fe94611b4e789e22956ce3c91",
-      "checked_at": "2026-12-13T18:14:10+09:00",
-      "last_success": "2026-12-13T18:14:10+09:00",
+      "checked_at": "2026-12-14T18:37:37+09:00",
+      "last_success": "2026-12-14T18:37:37+09:00",
       "consecutive_failures": 0
     },
     {
@@ -25,9 +25,9 @@
       "matched": 0,
       "warnings": [],
       "page": 1,
-      "page_fingerprint": "9fae79c0ce9174b2a2ced9929fab09222fbf84b748f149085186ae399285934d",
-      "checked_at": "2026-12-13T18:14:10+09:00",
-      "last_success": "2026-12-13T18:14:10+09:00",
+      "page_fingerprint": "23538b264178812a90c5507b8053911c19a6cfd0ebf621af81499e7ad425e834",
+      "checked_at": "2026-12-14T18:37:37+09:00",
+      "last_success": "2026-12-14T18:37:37+09:00",
       "consecutive_failures": 0
     },
     {
@@ -40,37 +40,33 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "47058d1e3730f0be3cc2ea646b4621e3b7aafd645fcbd841e59a913e60daa68e",
-      "checked_at": "2026-12-13T18:14:10+09:00",
-      "last_success": "2026-12-13T18:14:10+09:00",
+      "checked_at": "2026-12-14T18:37:37+09:00",
+      "last_success": "2026-12-14T18:37:37+09:00",
       "consecutive_failures": 0
     },
     {
       "name": "ELLE Korea",
       "url": "https://www.elle.co.kr/search",
       "scope": "keyword_search",
-      "status": "success",
-      "fetched": 18,
-      "matched": 11,
-      "warnings": [],
-      "page": 1,
-      "page_fingerprint": "55bffeb6f7e3b167836a7d37187cac50ff54ef734addd4d33cae9c4300fdc494",
-      "checked_at": "2026-12-13T18:14:10+09:00",
+      "status": "failed",
+      "error": "DNS resolution failed",
+      "kind": "network",
+      "retryable": true,
+      "checked_at": "2026-12-14T18:37:37+09:00",
       "last_success": "2026-12-13T18:14:10+09:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "name": "Esquire Korea",
       "url": "https://www.esquirekorea.co.kr/search",
       "scope": "keyword_search",
-      "status": "success",
-      "fetched": 18,
-      "matched": 3,
-      "warnings": [],
-      "page": 1,
-      "page_fingerprint": "2f8b2de182bf5a1c8890d58c5591d3bdeed6d8beb301519b83283c97c36dd1b9",
-      "checked_at": "2026-12-13T18:14:10+09:00",
+      "status": "failed",
+      "error": "DNS resolution failed",
+      "kind": "network",
+      "retryable": true,
+      "checked_at": "2026-12-14T18:37:37+09:00",
       "last_success": "2026-12-13T18:14:10+09:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "name": "GQ Korea",
@@ -82,23 +78,21 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "dae624f68bbdcc2ebd5316fadabc07810fb8e8a7ea24cd368374961eb58110c7",
-      "checked_at": "2026-12-13T18:14:10+09:00",
-      "last_success": "2026-12-13T18:14:10+09:00",
+      "checked_at": "2026-12-14T18:37:37+09:00",
+      "last_success": "2026-12-14T18:37:37+09:00",
       "consecutive_failures": 0
     },
     {
       "name": "Harper’s BAZAAR Korea",
       "url": "https://www.harpersbazaar.co.kr/search",
       "scope": "keyword_search",
-      "status": "success",
-      "fetched": 18,
-      "matched": 10,
-      "warnings": [],
-      "page": 1,
-      "page_fingerprint": "7e0ffd0e061bb9baa904b7543e9eecdb4685041e62c7cbe988c7763f7be32ea9",
-      "checked_at": "2026-12-13T18:14:10+09:00",
+      "status": "failed",
+      "error": "DNS resolution failed",
+      "kind": "network",
+      "retryable": true,
+      "checked_at": "2026-12-14T18:37:37+09:00",
       "last_success": "2026-12-13T18:14:10+09:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "name": "Marie Claire Korea",
@@ -110,8 +104,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "809007c1b95ba79c9b8d176eeb876653b4f6556678f3910db4a474615079235d",
-      "checked_at": "2026-12-13T18:14:10+09:00",
-      "last_success": "2026-12-13T18:14:10+09:00",
+      "checked_at": "2026-12-14T18:37:37+09:00",
+      "last_success": "2026-12-14T18:37:37+09:00",
       "consecutive_failures": 0
     },
     {
@@ -123,9 +117,9 @@
       "matched": 0,
       "warnings": [],
       "page": 1,
-      "page_fingerprint": "ebdf2318c919d6a5a78f801589a13a8b8dbc63910aee8df038eba07249d997ca",
-      "checked_at": "2026-12-13T18:14:10+09:00",
-      "last_success": "2026-12-13T18:14:10+09:00",
+      "page_fingerprint": "56924e266e828f52ce8b649db8b78cc5da74c9824b1f7f02a1a19f3870bcc17b",
+      "checked_at": "2026-12-14T18:37:37+09:00",
+      "last_success": "2026-12-14T18:37:37+09:00",
       "consecutive_failures": 0
     },
     {
@@ -138,8 +132,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "470c451523c53fae08fede665f38dff6f3f9698dd0570bbb080732d2a47e4d62",
-      "checked_at": "2026-12-13T18:14:10+09:00",
-      "last_success": "2026-12-13T18:14:10+09:00",
+      "checked_at": "2026-12-14T18:37:37+09:00",
+      "last_success": "2026-12-14T18:37:37+09:00",
       "consecutive_failures": 0
     },
     {
@@ -154,8 +148,8 @@
       ],
       "page": 1,
       "page_fingerprint": "52d784334718d72deb873bc37304c36c793473ac7e8ceb0688a6277800a99d9b",
-      "checked_at": "2026-12-13T18:14:10+09:00",
-      "last_success": "2026-12-13T18:14:10+09:00",
+      "checked_at": "2026-12-14T18:37:37+09:00",
+      "last_success": "2026-12-14T18:37:37+09:00",
       "consecutive_failures": 0
     },
     {
@@ -168,8 +162,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "8989de169c36c1442d858d58b5b445da583b799251d7fa5cb241438553c1512c",
-      "checked_at": "2026-12-13T18:14:10+09:00",
-      "last_success": "2026-12-13T18:14:10+09:00",
+      "checked_at": "2026-12-14T18:37:37+09:00",
+      "last_success": "2026-12-14T18:37:37+09:00",
       "consecutive_failures": 0
     }
   ]

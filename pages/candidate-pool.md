@@ -1,10 +1,14 @@
 # Candidate Pool (auto)
 
-> Updated: 2026-12-13 18:15 (Asia/Seoul)
+> Updated: 2026-12-14 18:38 (Asia/Seoul)
 
 B 등급 도메인 링크 보관소입니다. 자동 승격하지 않으며 수동 검증 대상으로만 유지합니다.
 
 ## Items
+- 2026-12-14 · grade=B · YOUTUBE_CLIPS · [고윤정의 행복을 바라는 김선호 - YouTube](https://www.youtube.com/watch?v=fQDvZa6XDMc)
+- 2026-12-14 · grade=B · YOUTUBE_CLIPS · [김선호가 고윤정에게 복수하는 법 - YouTube](https://www.youtube.com/watch?v=mY_8872cmJM)
+- 2026-12-14 · grade=B · YOUTUBE_CLIPS · [김선호 고윤정, 시상식 직캠에 재조명된 과거 #열애설 #고윤정 #김선호 - YouTube](https://www.youtube.com/watch?v=HA1Rv-aTEiA)
+- 2026-12-14 · grade=B · YOUTUBE_CLIPS · [고윤정이랑 너무 친해진 김선호가 만든 하루 10번 제한ㅋㅋ #고윤정 #김선호 #이사랑통역되나요 #나영석 #채널십오야 #나불나불 #연예인 #예능 #웃긴영상 #shorts - YouTube](https://www.youtube.com/watch?v=wd8zb4gEZWA)
 - 2026-12-10 · grade=B · YOUTUBE_CLIPS · [배우 고윤정, 전소영 담당쌤한테 메이크업 받아봄🐰 (요즘 빠진템, 안 텁텁해보이는 음영 꿀팁, 얼굴 소멸 쉐딩법) - YouTube](https://www.youtube.com/watch?v=QRHwvUDqZB8)
 - 2026-12-10 · grade=B · YOUTUBE_CLIPS · [김선호와 고윤정의 이사통 애드립 모음 #예능 #김선호 #고윤정 #이사통 - YouTube](https://www.youtube.com/watch?v=xkWILimjxuM)
 - 2026-12-10 · grade=B · YOUTUBE_CLIPS · [약속 취소 얘기에 비밀 들켜버린 고윤정 #고윤정 #장도연 #살롱드립2 #쇼츠 - YouTube](https://www.youtube.com/watch?v=1P_rBbDikpY)

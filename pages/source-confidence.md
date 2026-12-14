@@ -1,21 +1,21 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-13 18:14 (Asia/Seoul)
+> Updated: 2026-12-14 18:37 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2560
+- total_urls: 2565
 - S: 285
-- A: 1269
-- B: 582
-- BLOCK: 424
+- A: 1278
+- B: 579
+- BLOCK: 423
 
 ## Top Hosts
 | host | urls | grade_counts |
 |---|---|---|
-| youtube.com | 498 | B:498 |
+| youtube.com | 495 | B:495 |
 | kstar.kbs.co.kr | 141 | S:141 |
 | marieclairekorea.com | 129 | A:129 |
-| starnewskorea.com | 115 | A:115 |
+| starnewskorea.com | 122 | A:122 |
 | google.com | 108 | BLOCK:108 |
 | harpersbazaar.co.kr | 102 | A:102 |
 | elle.co.kr | 93 | A:93 |
@@ -23,7 +23,7 @@
 | maa.co.kr | 70 | BLOCK:70 |
 | vogue.co.kr | 68 | A:68 |
 | youtu.be | 64 | B:64 |
-| biz.chosun.com | 59 | A:59 |
+| biz.chosun.com | 60 | A:60 |
 | wkorea.com | 49 | A:49 |
 | mk.co.kr | 43 | A:43 |
 | v.daum.net | 43 | A:43 |
