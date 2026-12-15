@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-14 18:37 (Asia/Seoul)
+> Updated: 2026-12-16 00:30 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,11 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-15 · grade=A · 뉴스엔 · [고윤정 대기실에선 이렇게 노네, 개미허리와 미모도 열일중 - 뉴스엔](https://newsen.com/news_view.php?uid=202612150929161910)
+- 2026-12-15 · grade=A · 스포츠서울 · [“피부 무슨 일이야?” 고윤정, 대기실 무보정 사진에 시선집중 - 스포츠서울](https://www.sportsseoul.com/news/read/1656764)
+- 2026-12-15 · grade=A · www.xportsnews.com · [김대호, 이상형 고윤정 아니었다 "이젠 김지원…'사짜' 직업 좋다" (아침마당) - www.xportsnews.com](https://www.xportsnews.com/article/2229056)
+- 2026-12-15 · grade=A · 뉴스엔 · [김대호, 이상형 고윤정→♥김지원으로 변경 “‘닥터X’ 보고 바뀌었다”(아침마당) - 뉴스엔](https://www.newsen.com/news_view.php?uid=202612151056510310&code=100100)
+- 2026-12-15 · grade=A · 스타뉴스 · [김대호, 고윤정이 이상형이라더니.."드라마 보고 김지원으로 바뀌어"[아침마당] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/15/2026121509132878496)
 - 2026-12-14 · grade=A · JA_ALL · [「コ・ユンジョンかと思った」ホン・ヒョニ、合ってる？ 体重の先頭の桁が入れ替わって…磨きのかかった美貌 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/10/2026121009280397545)
 - 2026-12-14 · grade=A · JA_ALL · [コ・ユンジョン、AAA 2026で3冠 ドレス姿の写真公開 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/13/2026121309525931067)
 - 2026-12-14 · grade=A · JA_ALL · [独占 リセンヌ、コ・ユンジョンと「AAA 2026」で再会 受賞も祝福【AAA 2026 ビハインド】 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/12/2026121120282050649)
