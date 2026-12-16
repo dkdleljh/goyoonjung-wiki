@@ -1,9 +1,9 @@
 {
   "kind": "daily",
   "executor": "github-actions",
-  "started_at": "2026-12-15T15:23:52+00:00",
-  "timestamp": "2026-12-15T15:31:01.943899+00:00",
-  "duration_seconds": 429.94,
+  "started_at": "2026-12-16T09:29:42+00:00",
+  "timestamp": "2026-12-16T09:33:43.498196+00:00",
+  "duration_seconds": 241.5,
   "status": "partial",
   "steps": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "name": "RC_COLLECT",
-      "returncode": 1
+      "returncode": 0
     },
     {
       "name": "RC_DASH",
@@ -96,7 +96,7 @@
     },
     {
       "name": "RC_MAG_RSS",
-      "returncode": 1
+      "returncode": 0
     },
     {
       "name": "RC_MV_CAND",

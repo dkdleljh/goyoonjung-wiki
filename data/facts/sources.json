@@ -10585,27 +10585,6 @@
   },
   {
     "page": "pages/promotion-queue.md",
-    "url": "https://newsen.com/news_view.php?uid=202612150929161910",
-    "host": "newsen.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/promotion-queue.md",
-    "url": "https://www.sportsseoul.com/news/read/1656764",
-    "host": "sportsseoul.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/promotion-queue.md",
-    "url": "https://www.xportsnews.com/article/2229056",
-    "host": "xportsnews.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/promotion-queue.md",
     "url": "https://www.newsen.com/news_view.php?uid=202612151056510310&code=100100",
     "host": "newsen.com",
     "grade": "A",
@@ -11898,6 +11877,62 @@
     "host": "inews24.com",
     "grade": "A",
     "lane": "queue"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.c",
+    "host": "youtube.c",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=slDGgsnI9_w",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=0EpoSxBqm6A",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=PhmAIoXoLRc",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=pcOnx6lup6I",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=xk1G-IxgcQM",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
   },
   {
     "page": "pages/reviewed-news.md",
@@ -14122,6 +14157,41 @@
     "page": "pages/reviewed-news.md",
     "url": "https://www.starnewskorea.com/ja/star/2026/12/10/2026120814075256200",
     "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/reviewed-news.md",
+    "url": "https://www.slist.kr/news/articleView.html?idxno=790246",
+    "host": "slist.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/reviewed-news.md",
+    "url": "https://mydaily.co.kr/page/view/2026121606412107303",
+    "host": "mydaily.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/reviewed-news.md",
+    "url": "https://blog.naver.com/PostView.naver?blogId=yooju0913&logNo=224518138687&redirect=Dlog",
+    "host": "blog.naver.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/reviewed-news.md",
+    "url": "https://www.sportsseoul.com/news/read/1656764",
+    "host": "sportsseoul.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/reviewed-news.md",
+    "url": "https://www.xportsnews.com/article/2229056",
+    "host": "xportsnews.com",
     "grade": "A",
     "lane": "queue"
   },
