@@ -323,3 +323,8 @@
 - [고윤정, AAA 참석 앞두고 드레스 자태](https://www.topstarnews.net/news/articleView.html?idxno=16299691) · 톱스타뉴스 · 내용은 원문 보도 기준
 - [［단독］ 리센느 제나 "고윤정 언니 대상 축하했어요"..드레스까지 챙긴 훈훈한 우정［AAA 2026 비하인드］](https://www.starnewskorea.com/star/2026/12/12/2026121120282050649) · 스타뉴스 · 내용은 원문 보도 기준
 - [キム・ソノ「コ・ユンジョンと同伴対象が『胸が熱くなる』…弟ですが、本当に心強いです" ［AAAビハインドインタビュー］](https://www.starnewskorea.com/ja/star/2026/12/10/2026120814075256200) · JA_ALL · 내용은 원문 보도 기준
+- [박보검·김지원, 갤럽 ‘2026 올해를 빛낸 탤런트’…박지훈·고윤정 첫 10위권 진입](https://www.slist.kr/news/articleView.html?idxno=790246) · 싱글리스트 · 내용은 원문 보도 기준
+- [고윤정, 버건디 드레스에 백옥 같은 피부&hellip; 가녀린 &lsquo;뼈말라&rsquo;](https://mydaily.co.kr/page/view/2026121606412107303) · 마이데일리 · 내용은 원문 보도 기준
+- [고윤정 버건디 드레스 미모, 얼굴 천재로 주목받던 신인에서 대상 배우가 되기까지](https://blog.naver.com/PostView.naver?blogId=yooju0913&logNo=224518138687&redirect=Dlog) · Naver Blog · 내용은 원문 보도 기준
+- [“피부 무슨 일이야?” 고윤정, 대기실 무보정 사진에 시선집중](https://www.sportsseoul.com/news/read/1656764) · 스포츠서울 · 내용은 원문 보도 기준
+- [김대호, 이상형 고윤정 아니었다 "이젠 김지원…'사짜' 직업 좋다" (아침마당) ](https://www.xportsnews.com/article/2229056) · www.xportsnews.com · 내용은 원문 보도 기준
