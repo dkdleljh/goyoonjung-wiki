@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-14T14:09:24+09:00",
+  "checked_at": "2026-12-17T03:59:38+09:00",
   "status": "success",
   "sources": [
     {
       "name": "Allure Korea",
       "url": "https://www.allurekorea.com/wp-admin/admin-ajax.php",
-      "scope": "historical pagination page 3",
+      "scope": "historical pagination page 1",
       "status": "success",
-      "fetched": 0,
-      "matched": 0,
+      "fetched": 20,
+      "matched": 9,
       "warnings": [],
-      "page": 3,
-      "page_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checked_at": "2026-12-07T06:57:21+09:00",
-      "last_success": "2026-12-07T06:57:21+09:00",
+      "page": 1,
+      "page_fingerprint": "031b84907683b9e67592bac40a8683717e640a5fe94611b4e789e22956ce3c91",
+      "checked_at": "2026-12-17T03:59:38+09:00",
+      "last_success": "2026-12-17T03:59:38+09:00",
       "consecutive_failures": 0
     },
     {
@@ -61,15 +61,15 @@
     {
       "name": "Esquire Korea",
       "url": "https://www.esquirekorea.co.kr/search",
-      "scope": "historical pagination page 3",
+      "scope": "historical pagination page 1",
       "status": "success",
-      "fetched": 0,
-      "matched": 0,
+      "fetched": 18,
+      "matched": 3,
       "warnings": [],
-      "page": 3,
-      "page_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checked_at": "2026-12-07T06:57:21+09:00",
-      "last_success": "2026-12-07T06:57:21+09:00",
+      "page": 1,
+      "page_fingerprint": "2f8b2de182bf5a1c8890d58c5591d3bdeed6d8beb301519b83283c97c36dd1b9",
+      "checked_at": "2026-12-17T03:59:38+09:00",
+      "last_success": "2026-12-17T03:59:38+09:00",
       "consecutive_failures": 0
     },
     {
@@ -131,15 +131,15 @@
     {
       "name": "Singles",
       "url": "https://www.singleskorea.com/api/article-search",
-      "scope": "historical pagination page 1",
+      "scope": "historical pagination page 2",
       "status": "success",
-      "fetched": 6,
-      "matched": 2,
+      "fetched": 0,
+      "matched": 0,
       "warnings": [],
-      "page": 1,
-      "page_fingerprint": "470c451523c53fae08fede665f38dff6f3f9698dd0570bbb080732d2a47e4d62",
-      "checked_at": "2026-12-07T06:57:21+09:00",
-      "last_success": "2026-12-07T06:57:21+09:00",
+      "page": 2,
+      "page_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checked_at": "2026-12-17T03:59:38+09:00",
+      "last_success": "2026-12-17T03:59:38+09:00",
       "consecutive_failures": 0
     },
     {

@@ -1,10 +1,12 @@
 {
   "Allure Korea": {
-    "page": 1,
-    "checked_at": "2026-12-06T21:57:15.142087+00:00",
-    "next_scan": "2026-12-13T21:57:15.142087+00:00",
-    "status": "end_of_results",
-    "fingerprints": [],
+    "page": 2,
+    "checked_at": "2026-12-16T18:59:31.698388+00:00",
+    "next_scan": "2026-12-16T18:59:31.698388+00:00",
+    "status": "in_progress",
+    "fingerprints": [
+      "031b84907683b9e67592bac40a8683717e640a5fe94611b4e789e22956ce3c91"
+    ],
     "items_added": 0,
     "years_observed": [
       2022,
@@ -57,11 +59,13 @@
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
   },
   "Esquire Korea": {
-    "page": 1,
-    "checked_at": "2026-12-06T21:57:15.142087+00:00",
-    "next_scan": "2026-12-13T21:57:15.142087+00:00",
-    "status": "end_of_results",
-    "fingerprints": [],
+    "page": 2,
+    "checked_at": "2026-12-16T18:59:31.698388+00:00",
+    "next_scan": "2026-12-16T18:59:31.698388+00:00",
+    "status": "in_progress",
+    "fingerprints": [
+      "2f8b2de182bf5a1c8890d58c5591d3bdeed6d8beb301519b83283c97c36dd1b9"
+    ],
     "items_added": 2,
     "years_observed": [],
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
@@ -127,13 +131,11 @@
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
   },
   "Singles": {
-    "page": 2,
-    "checked_at": "2026-12-06T21:57:15.142087+00:00",
-    "next_scan": "2026-12-06T21:57:15.142087+00:00",
-    "status": "in_progress",
-    "fingerprints": [
-      "470c451523c53fae08fede665f38dff6f3f9698dd0570bbb080732d2a47e4d62"
-    ],
+    "page": 1,
+    "checked_at": "2026-12-16T18:59:31.698388+00:00",
+    "next_scan": "2026-12-23T18:59:31.698388+00:00",
+    "status": "end_of_results",
+    "fingerprints": [],
     "items_added": 0,
     "years_observed": [
       2024,
