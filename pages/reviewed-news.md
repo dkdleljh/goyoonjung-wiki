@@ -328,3 +328,8 @@
 - [고윤정 버건디 드레스 미모, 얼굴 천재로 주목받던 신인에서 대상 배우가 되기까지](https://blog.naver.com/PostView.naver?blogId=yooju0913&logNo=224518138687&redirect=Dlog) · Naver Blog · 내용은 원문 보도 기준
 - [“피부 무슨 일이야?” 고윤정, 대기실 무보정 사진에 시선집중](https://www.sportsseoul.com/news/read/1656764) · 스포츠서울 · 내용은 원문 보도 기준
 - [김대호, 이상형 고윤정 아니었다 "이젠 김지원…'사짜' 직업 좋다" (아침마당) ](https://www.xportsnews.com/article/2229056) · www.xportsnews.com · 내용은 원문 보도 기준
+- [고윤정, 로마 거리서 엉뚱한 매력&hellip;예쁜데 귀엽기까지 ［MD★스타］](https://mydaily.co.kr/page/view/2026121800532587650) · 마이데일리 · 내용은 원문 보도 기준
+- [고윤정, 강렬한 레드 재킷도 찰떡..차 안에서도 화보 같은 미모](https://www.starnewskorea.com/star/2026/12/18/2026121800463693492) · 스타뉴스 · 내용은 원문 보도 기준
+- [&quot;사기캐 아니야?&quot;&hellip;차승원, 김도훈&middot;고윤정 뒷담화에도 '잇몸 만개' 빙그레 ［편스토랑］](https://mydaily.co.kr/page/view/2026121806071208791) · 마이데일리 · 내용은 원문 보도 기준
+- [차승원, 고윤정도 인정한 '사기캐'…김도훈마저 "다시 태어나면 선배님 딸로" (편스토랑)［전일야화］](https://www.xportsnews.com/article/2230008) · www.xportsnews.com · 내용은 원문 보도 기준
+- [고윤정x김도훈, 사적으로도 통화하는 사이라니.."차승원은 사기캐"('편스토랑')](https://www.osen.co.kr/article/G1112924833) · OSEN · 내용은 원문 보도 기준

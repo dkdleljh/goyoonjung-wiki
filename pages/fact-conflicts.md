@@ -1,6 +1,6 @@
 # Fact Conflict Audit (auto)
 
-> Updated: 2026-12-17 23:30 (Asia/Seoul)
+> Updated: 2026-12-18 08:42 (Asia/Seoul)
 
 ## Summary
 - conflicts: 0
