@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-16 18:32 (Asia/Seoul)
+> Updated: 2026-12-17 10:52 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,12 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-17 · grade=A · JA_ALL · [パク・ボゴム、3度目の「今年を輝かせたタレント」1位…キム・ジウォン、キム・ユジョン、ピョン・ウソクを抑える - 매일경제](https://www.mk.co.kr/jp/hot-issues/12235546)
+- 2026-12-17 · grade=A · JA_ALL · [［韓流］今年最も活躍したタレント パク・ボゴムが2年連続1位に - 聯合ニュース](https://m-jp.yna.co.kr/view/AJP20261216002700882)
+- 2026-12-16 · grade=A · EN_ALL · [Park Bo-gum Tops South Korea's Actor of the Year Survey for Third Time - 매일경제](https://www.mk.co.kr/en/hot-issues/12235546)
+- 2026-12-16 · grade=A · EN_ALL · [Park Bo-gum tops Gallup Korea TV actor survey for second straight year - Chosunbiz](https://biz.chosun.com/en/en-society/2026/12/16/IT5CXWFKPVEXPPLDVEMKTC3DWY)
+- 2026-12-16 · grade=A · 마이데일리 · [김선호, 고윤정 `통역`하더니…7년전 짝사랑 수지에 `현혹` [MD피플] - 마이데일리](https://mydaily.co.kr/page/view/2026121701150784837)
+- 2026-12-16 · grade=A · 스타뉴스 · [[#AAA2026] 김선호X고윤정, ‘처음부터 끝까지 시선을 떼지 못하는’ - 스타뉴스](https://www.starnewskorea.com/media/shorts/25346)
 - 2026-12-15 · grade=A · 뉴스엔 · [김대호, 이상형 고윤정→♥김지원으로 변경 “‘닥터X’ 보고 바뀌었다”(아침마당) - 뉴스엔](https://www.newsen.com/news_view.php?uid=202612151056510310&code=100100)
 - 2026-12-15 · grade=A · 스타뉴스 · [김대호, 고윤정이 이상형이라더니.."드라마 보고 김지원으로 바뀌어"[아침마당] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/15/2026121509132878496)
 - 2026-12-14 · grade=A · JA_ALL · [「コ・ユンジョンかと思った」ホン・ヒョニ、合ってる？ 体重の先頭の桁が入れ替わって…磨きのかかった美貌 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/10/2026121009280397545)
