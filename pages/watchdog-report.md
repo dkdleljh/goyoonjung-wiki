@@ -10,4 +10,4 @@
 | target | state | detail |
 |---|---|---|
 | goyoonjung-wiki-daily.timer | WARN | not listed |
-| check_automation_health | WARN | "2026-12-17T10:46:00+09:00",   "age_hours": 0.12,   "source": "news/2026-12-17.md",   "recorded_result": "running",   "reason": "auto: daily update running",   "max_age_hours": 8 } |
+| check_automation_health | WARN | "2026-12-18T09:28:00+09:00",   "age_hours": 0.14,   "source": "news/2026-12-18.md",   "recorded_result": "running",   "reason": "auto: daily update running",   "max_age_hours": 8 } |

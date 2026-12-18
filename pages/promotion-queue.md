@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-17 10:52 (Asia/Seoul)
+> Updated: 2026-12-18 09:35 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,12 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-18 · grade=A · JA_CAST · [コ・ユンジョン、欧州でまぶしい美貌…C社アンバサダーの優雅な姿 - 조선일보](https://www.chosun.com/jp/culture-life-jp/2026/12/17/IYGUR7VLZZCTPNEZDTUJV2KQPA)
+- 2026-12-18 · grade=A · 스포츠서울 · [카리나 다음은 고윤정?…‘산타 고윤정’ 변신, 빨간 카디건 입고 유럽 거리 누볐다 - 스포츠서울](https://www.sportsseoul.com/news/read/1657428)
+- 2026-12-17 · grade=A · OSEN · [고윤정, 국위선양 미모..C사 앰버서더 다운 ‘우아한 자태’ - OSEN](http://www.osen.co.kr/article/G1112924742)
+- 2026-12-17 · grade=A · 톱스타뉴스 · [고윤정, 샤넬 패션 완성한 레드 니트 - 톱스타뉴스](https://www.topstarnews.net/news/articleView.html?idxno=16303455)
+- 2026-12-17 · grade=A · VARIETY_WORK · [김대호, 이상형 고윤정→♥김지원으로 변경 “‘닥터X’ 보고 바뀌었다”(아침마당) - 뉴스엔](https://newsen.com/news_view.php?uid=202612151056510310)
+- 2026-12-17 · grade=A · Chosunbiz · [이준영·임지연·박지훈·고윤정, '펀덱스 어워드 2026' 화제성 주연상 영예 - Chosunbiz](https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQ4DKZRUG5TGGMTBGVRDCMTCG4)
 - 2026-12-17 · grade=A · JA_ALL · [パク・ボゴム、3度目の「今年を輝かせたタレント」1位…キム・ジウォン、キム・ユジョン、ピョン・ウソクを抑える - 매일경제](https://www.mk.co.kr/jp/hot-issues/12235546)
 - 2026-12-17 · grade=A · JA_ALL · [［韓流］今年最も活躍したタレント パク・ボゴムが2年連続1位に - 聯合ニュース](https://m-jp.yna.co.kr/view/AJP20261216002700882)
 - 2026-12-16 · grade=A · EN_ALL · [Park Bo-gum Tops South Korea's Actor of the Year Survey for Third Time - 매일경제](https://www.mk.co.kr/en/hot-issues/12235546)

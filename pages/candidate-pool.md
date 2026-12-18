@@ -1,10 +1,14 @@
 # Candidate Pool (auto)
 
-> Updated: 2026-12-17 10:52 (Asia/Seoul)
+> Updated: 2026-12-18 09:36 (Asia/Seoul)
 
 B 등급 도메인 링크 보관소입니다. 자동 승격하지 않으며 수동 검증 대상으로만 유지합니다.
 
 ## Items
+- 2026-12-17 · grade=B · YOUTUBE_CLIPS · [고윤정이 내 이름을 불렀다｜부산에 놀러 오라는 팬레터에 정말 찾아간 배우 - YouTube](https://www.youtube.com/watch?v=q2mvwBruG88)
+- 2026-12-17 · grade=B · YOUTUBE_CLIPS · [🔥선배 손풍기는 사양하더니 김선호 손풍기는 바로 받은 고윤정ㅋㅋ #고윤정 #김선호 #배종옥 - YouTube](https://www.youtube.com/watch?v=MEt3iGGpeBE)
+- 2026-12-17 · grade=B · YOUTUBE_CLIPS · [세상 솔직하고 털털하게 다 대답해주는 고윤정 - YouTube](https://www.youtube.com/watch?v=zAGZri_dKQ0)
+- 2026-12-17 · grade=B · YOUTUBE_CLIPS · ["저 로또 맞은 사람이에요" 새해 첫 아침 🔥2월까지만 일하고 나간다는 1년 차🔥.. 동기들 반응 뒤에 터진 일 ㄷㄷ 고윤정 정준원 [2시간 8분 결말포함] - YouTube](https://www.youtube.com/watch?v=JSbrgHAOYZA)
 - 2026-12-14 · grade=B · YOUTUBE_CLIPS · [고윤정의 행복을 바라는 김선호 - YouTube](https://www.youtube.com/watch?v=fQDvZa6XDMc)
 - 2026-12-14 · grade=B · YOUTUBE_CLIPS · [김선호가 고윤정에게 복수하는 법 - YouTube](https://www.youtube.com/watch?v=mY_8872cmJM)
 - 2026-12-14 · grade=B · YOUTUBE_CLIPS · [김선호 고윤정, 시상식 직캠에 재조명된 과거 #열애설 #고윤정 #김선호 - YouTube](https://www.youtube.com/watch?v=HA1Rv-aTEiA)
