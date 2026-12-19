@@ -9586,5 +9586,131 @@
       "last_modified": null,
       "first_seen": "2026-12-17T23:42:04.022158+00:00"
     }
+  },
+  "https://www.wkorea.com/2026/12/19/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B3%A0%EC%9C%A4%EC%A0%95%EC%B2%98%EB%9F%BC-%EC%8B%9C%EB%9F%BD-%EB%A6%BD-%ED%95%B4%EB%B3%BC%EA%B9%8C%EC%9A%94": {
+    "status": "retry_pending",
+    "checked_at": "2026-12-19T14:18:55.199896+00:00",
+    "next_check": "2026-12-19T20:18:55.199896+00:00",
+    "error": "HTTPSConnectionPool(host='www.wkorea.com', port=443): Max retries exceeded with url: /2026/12/19/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%8D%B0%EC%9D%B"
+  },
+  "https://www.starnewskorea.com/ja/star/2026/12/18/2026121800463693492": {
+    "status": "metadata_verified",
+    "checked_at": "2026-12-19T14:18:55.199896+00:00",
+    "first_seen_at": "2026-12-19 00:32:14",
+    "next_check": "2026-12-26T14:18:55.199896+00:00",
+    "metadata": {
+      "id": "31744b93e91b1362056b82e5",
+      "url": "https://www.starnewskorea.com/ja/star/2026/12/18/2026121800463693492",
+      "publisher": "starnewskorea.com",
+      "category": "news",
+      "first_party": false,
+      "title": "俳優コ・ユンジョン、赤いジャケット姿の写真を公開　車内ショットで際立つ美しさ",
+      "published_at": "2026-12-18T01:10:52+09:00",
+      "collected_at": "2026-12-19T14:19:00.556784+00:00",
+      "content_hash": "cd978c21caac2fa740e792a981fe2dbcc380dfbdf62b540afbfeba55dc096279",
+      "excerpt": "俳優のコ・ユンジョンが、際立つ美しさを披露した。 コ・ユンジョンは17日、自身のInstagramにコメントを添えず、複数の写真を投稿した。 公開された写真には、車の後部座席に座り、カメラを見つめるコ・ユンジョンの姿が写っている。鮮やかな赤いジャケットに黒いバッグを合わせ、洗練された上品な雰囲気を漂わせた。 自然に垂ら",
+      "actor_mentioned": true,
+      "claims": [],
+      "status": "fetched",
+      "etag": null,
+      "last_modified": "Sat, 19 Dec 2026 05:51:17 GMT",
+      "first_seen": "2026-12-19T14:19:00.556784+00:00"
+    }
+  },
+  "https://www.chosun.com/jp/culture-life-jp/2026/12/17/LVR74IRWYNADPOTK36OMZXVKNU": {
+    "status": "metadata_verified",
+    "checked_at": "2026-12-19T14:18:55.199896+00:00",
+    "first_seen_at": "2026-12-19 00:32:14",
+    "next_check": "2026-12-26T14:18:55.199896+00:00",
+    "metadata": {
+      "id": "c961749271208d4851424d10",
+      "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/17/LVR74IRWYNADPOTK36OMZXVKNU/",
+      "publisher": "chosun.com",
+      "category": "news",
+      "first_party": false,
+      "title": "コ・ユンジョン×キム・ドフン、私的にも電話する仲…「チャ・スンウォンはチート級キャラ」",
+      "published_at": "2026-12-17T13:41:40.097Z",
+      "collected_at": "2026-12-19T14:19:04.255440+00:00",
+      "content_hash": "d5fde14c6ac410a3f90366db5d6b0c1493606cca22179fd04eb6d0a5cef25225",
+      "excerpt": "コ・ユンジョン×キム・ドフン、私的にも電話する仲「チャ・スンウォンはチート級キャラ」",
+      "actor_mentioned": true,
+      "claims": [],
+      "status": "fetched",
+      "etag": "W/\"1a227-0ZtJU6Nhqfs1Oe762w7EcsRUxNA\"",
+      "last_modified": "Sat, 19 Dec 2026 14:19:03 GMT",
+      "first_seen": "2026-12-19T14:19:04.255440+00:00"
+    }
+  },
+  "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQYDQN3FGE3TGMJUG5RDMNZVGI": {
+    "status": "metadata_verified",
+    "checked_at": "2026-12-19T14:18:55.199896+00:00",
+    "first_seen_at": "2026-12-19 00:31:58",
+    "next_check": "2026-12-26T14:18:55.199896+00:00",
+    "metadata": {
+      "id": "e76edd09708b68cacf28fa01",
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQYDQN3FGE3TGMJUG5RDMNZVGI/",
+      "publisher": "biz.chosun.com",
+      "category": "news",
+      "first_party": false,
+      "title": "고윤정, 국위선양 미모..C사 앰버서더 다운 ‘우아한 자태’",
+      "published_at": "2026-12-17T11:54:35.897Z",
+      "collected_at": "2026-12-19T14:19:08.776027+00:00",
+      "content_hash": "aaf4b529b66bea76c6d6ad355f6d890972aba3dcbc411a2400f88df70c8f1e63",
+      "excerpt": "고윤정, 국위선양 미모..C사 앰버서더 다운 우아한 자태",
+      "actor_mentioned": true,
+      "claims": [],
+      "status": "fetched",
+      "etag": "W/\"6c862-KhQe60RjhtwRE/AupIgsHAuuwII\"",
+      "last_modified": "Sat, 19 Dec 2026 14:19:08 GMT",
+      "first_seen": "2026-12-19T14:19:08.776027+00:00"
+    }
+  },
+  "https://www.chosun.com/english/kpop-culture-en/2026/12/17/A2EJLKUQJ5CMRDUHWAE5KG6MAY": {
+    "status": "metadata_verified",
+    "checked_at": "2026-12-19T14:18:55.199896+00:00",
+    "first_seen_at": "2026-12-18 12:58:28",
+    "next_check": "2026-12-26T14:18:55.199896+00:00",
+    "metadata": {
+      "id": "763f04d5aa99ef11c3fcd17a",
+      "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/17/A2EJLKUQJ5CMRDUHWAE5KG6MAY/",
+      "publisher": "chosun.com",
+      "category": "news",
+      "first_party": false,
+      "title": "Go Youn-jung Shows Off Dazzling Beauty in European Street Photos",
+      "published_at": "2026-12-17T11:54:48.640Z",
+      "collected_at": "2026-12-19T14:19:10.822882+00:00",
+      "content_hash": "009561c15552d7bd38b48ec872f375b6eca23017596a4449c372ef40e0ed7f39",
+      "excerpt": "Go Youn-jung Shows Off Dazzling Beauty in European Street Photos",
+      "actor_mentioned": true,
+      "claims": [],
+      "status": "fetched",
+      "etag": "W/\"1f037-Fh1692I6f0oMPvLorf9OEt3fxg4\"",
+      "last_modified": "Sat, 19 Dec 2026 14:19:10 GMT",
+      "first_seen": "2026-12-19T14:19:10.822882+00:00"
+    }
+  },
+  "https://www.starnewskorea.com/en/star/2026/12/18/2026121800463693492": {
+    "status": "metadata_verified",
+    "checked_at": "2026-12-19T14:18:55.199896+00:00",
+    "first_seen_at": "2026-12-18 12:58:28",
+    "next_check": "2026-12-26T14:18:55.199896+00:00",
+    "metadata": {
+      "id": "d47f5084ec6809c812a9b712",
+      "url": "https://www.starnewskorea.com/en/star/2026/12/18/2026121800463693492",
+      "publisher": "starnewskorea.com",
+      "category": "news",
+      "first_party": false,
+      "title": "Actor Go Youn-jung Poses in Red Jacket in New Instagram Photos",
+      "published_at": "2026-12-18T01:18:25+09:00",
+      "collected_at": "2026-12-19T14:19:10.901111+00:00",
+      "content_hash": "353fc3400166ae62a3aabc14be8d48a1526640306be50151535d793016565479",
+      "excerpt": "Actor Go Youn-jung showed off her striking beauty. Go posted several photos on Instagram on Dec. 17 without a caption. In the photos, Go sits in the back seat o",
+      "actor_mentioned": true,
+      "claims": [],
+      "status": "fetched",
+      "etag": null,
+      "last_modified": "Fri, 18 Dec 2026 17:49:05 GMT",
+      "first_seen": "2026-12-19T14:19:10.901111+00:00"
+    }
   }
 }

@@ -333,3 +333,8 @@
 - [&quot;사기캐 아니야?&quot;&hellip;차승원, 김도훈&middot;고윤정 뒷담화에도 '잇몸 만개' 빙그레 ［편스토랑］](https://mydaily.co.kr/page/view/2026121806071208791) · 마이데일리 · 내용은 원문 보도 기준
 - [차승원, 고윤정도 인정한 '사기캐'…김도훈마저 "다시 태어나면 선배님 딸로" (편스토랑)［전일야화］](https://www.xportsnews.com/article/2230008) · www.xportsnews.com · 내용은 원문 보도 기준
 - [고윤정x김도훈, 사적으로도 통화하는 사이라니.."차승원은 사기캐"('편스토랑')](https://www.osen.co.kr/article/G1112924833) · OSEN · 내용은 원문 보도 기준
+- [俳優コ・ユンジョン、赤いジャケット姿の写真を公開　車内ショットで際立つ美しさ](https://www.starnewskorea.com/ja/star/2026/12/18/2026121800463693492) · JA_ALL · 내용은 원문 보도 기준
+- [コ・ユンジョン×キム・ドフン、私的にも電話する仲…「チャ・スンウォンはチート級キャラ」](https://www.chosun.com/jp/culture-life-jp/2026/12/17/LVR74IRWYNADPOTK36OMZXVKNU) · JA_ALL · 내용은 원문 보도 기준
+- [고윤정, 국위선양 미모..C사 앰버서더 다운 ‘우아한 자태’](https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQYDQN3FGE3TGMJUG5RDMNZVGI) · FASHION · 내용은 원문 보도 기준
+- [Go Youn-jung Shows Off Dazzling Beauty in European Street Photos](https://www.chosun.com/english/kpop-culture-en/2026/12/17/A2EJLKUQJ5CMRDUHWAE5KG6MAY) · EN_ALL · 내용은 원문 보도 기준
+- [Actor Go Youn-jung Poses in Red Jacket in New Instagram Photos](https://www.starnewskorea.com/en/star/2026/12/18/2026121800463693492) · EN_ALL · 내용은 원문 보도 기준
