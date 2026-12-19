@@ -6,16 +6,16 @@
     "last_success": "2026-12-18T12:58:28.559307+00:00"
   },
   "i18n:EN_CAST": {
-    "last_attempt": "2026-12-16T18:59:40.044132+00:00",
-    "status": "success",
-    "failures": 0,
+    "last_attempt": "2026-12-19T00:32:07.892703+00:00",
+    "status": "failed",
+    "failures": 2,
     "last_success": "2026-12-16T18:59:40.044132+00:00"
   },
   "i18n:JA_ALL": {
-    "last_attempt": "2026-12-17T01:51:54.079215+00:00",
+    "last_attempt": "2026-12-19T00:32:14.475377+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-17T01:51:54.079215+00:00"
+    "last_success": "2026-12-19T00:32:14.475377+00:00"
   },
   "i18n:JA_CAST": {
     "last_attempt": "2026-12-18T00:35:33.402076+00:00",
@@ -100,10 +100,10 @@
     "last_success": "2026-12-18T22:08:58.505379+00:00"
   },
   "query:AWARDS": {
-    "last_attempt": "2026-12-17T01:51:44.449488+00:00",
+    "last_attempt": "2026-12-19T00:31:57.209656+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-17T01:51:44.449488+00:00"
+    "last_success": "2026-12-19T00:31:57.209656+00:00"
   },
   "query:BROADCAST_PR": {
     "last_attempt": "2026-12-18T22:09:17.273948+00:00",
@@ -112,28 +112,28 @@
     "last_success": "2026-12-18T22:09:17.273948+00:00"
   },
   "query:CARROT": {
-    "last_attempt": "2026-12-17T01:51:43.807801+00:00",
+    "last_attempt": "2026-12-19T00:31:56.641932+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-17T01:51:43.807801+00:00"
+    "last_success": "2026-12-19T00:31:56.641932+00:00"
   },
   "query:DISCOVERY": {
-    "last_attempt": "2026-12-16T09:32:09.793800+00:00",
+    "last_attempt": "2026-12-19T00:31:49.883040+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-16T09:32:09.793800+00:00"
+    "last_success": "2026-12-19T00:31:49.883040+00:00"
   },
   "query:FASHION": {
-    "last_attempt": "2026-12-17T01:51:45.371957+00:00",
-    "status": "success",
-    "failures": 0,
+    "last_attempt": "2026-12-19T00:31:58.284728+00:00",
+    "status": "failed",
+    "failures": 2,
     "last_success": "2026-12-17T01:51:45.371957+00:00"
   },
   "query:GOODAL": {
-    "last_attempt": "2026-12-16T09:32:09.392821+00:00",
+    "last_attempt": "2026-12-19T00:31:49.447889+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-16T09:32:09.392821+00:00"
+    "last_success": "2026-12-19T00:31:49.447889+00:00"
   },
   "query:KBS연예": {
     "last_attempt": "2026-12-18T00:35:22.131993+00:00",
@@ -142,15 +142,15 @@
     "last_success": "2026-12-18T00:35:22.131993+00:00"
   },
   "query:LENSME": {
-    "last_attempt": "2026-12-16T09:32:10.569129+00:00",
+    "last_attempt": "2026-12-19T00:31:50.884278+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-16T09:32:10.569129+00:00"
+    "last_success": "2026-12-19T00:31:50.884278+00:00"
   },
   "query:MARITHE": {
-    "last_attempt": "2026-12-16T09:32:10.320401+00:00",
-    "status": "success",
-    "failures": 0,
+    "last_attempt": "2026-12-19T00:31:50.647652+00:00",
+    "status": "failed",
+    "failures": 2,
     "last_success": "2026-12-16T09:32:10.320401+00:00"
   },
   "query:OFFICIAL_OTT": {
@@ -166,10 +166,10 @@
     "last_success": "2026-12-18T00:35:21.703988+00:00"
   },
   "query:PURADAK": {
-    "last_attempt": "2026-12-17T01:51:43.527565+00:00",
+    "last_attempt": "2026-12-19T00:31:56.418197+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-17T01:51:43.527565+00:00"
+    "last_success": "2026-12-19T00:31:56.418197+00:00"
   },
   "query:RYO": {
     "last_attempt": "2026-12-18T22:09:17.960728+00:00",
@@ -346,10 +346,10 @@
     "last_success": "2026-12-13T13:35:35.139084+00:00"
   },
   "site:www.etnews.com": {
-    "last_attempt": "2026-12-12T11:03:59.630323+00:00",
+    "last_attempt": "2026-12-19T00:31:48.369220+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-12T11:03:59.630323+00:00"
+    "last_success": "2026-12-19T00:31:48.369220+00:00"
   },
   "site:www.gqkorea.co.kr": {
     "last_attempt": "2026-12-13T13:35:33.920590+00:00",
@@ -364,10 +364,10 @@
     "last_success": "2026-12-13T09:14:00.353261+00:00"
   },
   "site:www.heraldcorp.com": {
-    "last_attempt": "2026-12-12T11:03:59.798437+00:00",
+    "last_attempt": "2026-12-19T00:31:48.559477+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-12T11:03:59.798437+00:00"
+    "last_success": "2026-12-19T00:31:48.559477+00:00"
   },
   "site:www.marieclairekorea.com": {
     "last_attempt": "2026-12-13T13:35:34.158100+00:00",
@@ -394,10 +394,10 @@
     "last_success": "2026-12-18T00:35:20.435352+00:00"
   },
   "site:www.noblesse.com": {
-    "last_attempt": "2026-12-12T11:03:59.958786+00:00",
+    "last_attempt": "2026-12-19T00:31:48.747548+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-12T11:03:59.958786+00:00"
+    "last_success": "2026-12-19T00:31:48.747548+00:00"
   },
   "site:www.singleskorea.com": {
     "last_attempt": "2026-12-14T09:37:04.802309+00:00",
@@ -442,10 +442,10 @@
     "last_success": "2026-12-13T09:13:59.674125+00:00"
   },
   "site:www.woman.chosun.com": {
-    "last_attempt": "2026-12-12T11:04:00.118971+00:00",
+    "last_attempt": "2026-12-19T00:31:48.920219+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-12T11:04:00.118971+00:00"
+    "last_success": "2026-12-19T00:31:48.920219+00:00"
   },
   "site:www.xportsnews.com": {
     "last_attempt": "2026-12-17T01:51:41.801311+00:00",
