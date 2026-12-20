@@ -338,3 +338,8 @@
 - [고윤정, 국위선양 미모..C사 앰버서더 다운 ‘우아한 자태’](https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQYDQN3FGE3TGMJUG5RDMNZVGI) · FASHION · 내용은 원문 보도 기준
 - [Go Youn-jung Shows Off Dazzling Beauty in European Street Photos](https://www.chosun.com/english/kpop-culture-en/2026/12/17/A2EJLKUQJ5CMRDUHWAE5KG6MAY) · EN_ALL · 내용은 원문 보도 기준
 - [Actor Go Youn-jung Poses in Red Jacket in New Instagram Photos](https://www.starnewskorea.com/en/star/2026/12/18/2026121800463693492) · EN_ALL · 내용은 원문 보도 기준
+- [고윤정, MSN 좋아요·열독률 2위…AAA 드레스에 쏠린 관심](https://www.topstarnews.net/news/articleView.html?idxno=16305205) · 톱스타뉴스 · 내용은 원문 보도 기준
+- [［#AAA2026］ GoYounJung(고윤정) | Backstage Interview](https://www.starnewskorea.com/media/video/25424) · 스타뉴스 · 내용은 원문 보도 기준
+- [고윤정, 니트 하나만 입어도 럭셔리! 강렬한 레드 니트 카디건으로 완성한 럭셔리 여행룩](https://v.daum.net/v/xhhAuxRfTd) · Daum · 내용은 원문 보도 기준
+- [Go Youn-jung turns Rome streets into her own Chanel runway - The Korea Times](https://www.koreatimes.co.kr/lifestyle/trends/20261219/go-youn-jung-turns-rome-streets-into-her-own-chanel-runway) · EN_ALL · 내용은 원문 보도 기준
+- [Go Youn-jung and Kim Do-hoon Praise Cha Seung-won as Perfect Guy](https://www.chosun.com/english/kpop-culture-en/2026/12/17/YDFGSJXRXBHSFLYJ6DENJ7X2UA) · EN_ALL · 내용은 원문 보도 기준

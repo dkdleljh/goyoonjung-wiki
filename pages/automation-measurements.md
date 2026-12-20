@@ -4,14 +4,14 @@
 
 | 지표 | 실측 |
 |---|---|
-| publication_to_first_fetch_samples | 311 |
-| publication_to_first_fetch_p50_seconds | 51384.56197 |
+| publication_to_first_fetch_samples | 314 |
+| publication_to_first_fetch_p50_seconds | 59657.353339 |
 | publication_to_first_fetch_p95_seconds | 14375789.120766 |
 | sample_count | 2000 |
-| avg_execution_seconds | 20.56 |
+| avg_execution_seconds | 20.55 |
 | execution_p95_seconds | 84.52 |
 | fast_run_success_percent | 0.31 |
-| oldest_source_success_age_minutes | 41311.1 |
+| oldest_source_success_age_minutes | 41852.4 |
 | monitored_sources | 77 |
 | recall | 미측정 |
 | precision | 미측정 |
