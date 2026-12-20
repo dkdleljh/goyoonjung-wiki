@@ -1702,6 +1702,48 @@
   },
   {
     "page": "pages/candidate-pool.md",
+    "url": "https://www.youtube.com/watch?v=y9vrDobv9a0",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/candidate-pool.md",
+    "url": "https://www.youtube.com/watch?v=lUU0p8uiIbM",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/candidate-pool.md",
+    "url": "https://www.youtube.com/watch?v=LpRdQtnbAGU",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/candidate-pool.md",
+    "url": "https://www.youtube.com/watch?v=xpdvyGqCZg0",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/candidate-pool.md",
+    "url": "https://www.youtube.com/watch?v=IGUqlqguZcU",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/candidate-pool.md",
+    "url": "https://www.youtube.com/watch?v=OT4P2F7uQro",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/candidate-pool.md",
     "url": "https://www.youtube.com/watch?v=q2mvwBruG88",
     "host": "youtube.com",
     "grade": "B",
@@ -3844,10 +3886,171 @@
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://mk.co.kr/amp/12198087",
-    "host": "mk.co.kr",
+    "url": "https://www.youtube.c",
+    "host": "youtube.c",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.yo",
+    "host": "yo",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.hankyung.com/article/202610078190g",
+    "host": "hankyung.com",
     "grade": "A",
     "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.news1.kr/industry/distribution/6357147",
+    "host": "news1.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=VFL9kEL90Qw",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=gcRf8JuaHw8",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=1Fev1h1R3TU",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.news1.kr/industry/distribution/6299795",
+    "host": "news1.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.news1.kr/industry/distribution/6300203",
+    "host": "news1.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.news1.kr/entertain/celebrity-topic/6302527",
+    "host": "news1.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=RuxvdOq_nuI",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=oPSC7tmznO0",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://v.daum.net/v/5oepCjlwgR",
+    "host": "v.daum.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://extmovie.com/movietalk/86419918",
+    "host": "extmovie.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://stylem.mt.co.kr/stylemView.php?no=2021081820245811273",
+    "host": "stylem.mt.co.kr",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.harpersbazaar.co.kr/article/1912108",
+    "host": "harpersbazaar.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://stylem.mt.co.kr/stylemView.php?no=2021081820245811273&scd=101&type=1",
+    "host": "stylem.mt.co.kr",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.news1.kr/entertain/celebrity-topic/6386517",
+    "host": "news1.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://comp.nicebizline.com/co/CO0100M010GE.nice?nav=2&stockcd=291230",
+    "host": "comp.nicebizline.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://slv.kstarfashion.com/news/articleView.html?idxno=214777",
+    "host": "slv.kstarfashion.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=TfCfnCJprkg",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://namu.wiki/w/%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "namu.wiki",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=wd8zb4gEZWA",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=9xNJ2ZB5IuM",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
   },
   {
     "page": "pages/link-health.md",
@@ -3862,146 +4065,6 @@
     "host": "youtube.com",
     "grade": "B",
     "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://kstar.kbs.co.kr/list_view.html?idx=391253",
-    "host": "kstar.kbs.co.kr",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://namu.wiki/w/%EA%B3%A0%EC%9C%A4%EC%A0%95",
-    "host": "namu.wiki",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=11UE4BWTI9Y",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.harpersbazaar.co.kr/article/1912108",
-    "host": "harpersbazaar.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://stylem.mt.co.kr/stylemView.php?no=2021081820245811273",
-    "host": "stylem.mt.co.kr",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.vodana.co.kr/",
-    "host": "vodana.co.kr",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://stylem.mt.co.kr/stylemView.php?no=2021081820245811273&scd=101&type=1",
-    "host": "stylem.mt.co.kr",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://m.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20211792",
-    "host": "m.koreanfilm.or.kr",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.news1.kr/entertain/celebrity-topic/6386517",
-    "host": "news1.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://slv.kstarfashion.com/news/articleView.html?idxno=214777",
-    "host": "slv.kstarfashion.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.news1.kr/entertain/celebrity-topic/6330808",
-    "host": "news1.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://kstar.kbs.co.kr/list_view.html?idx=391146",
-    "host": "kstar.kbs.co.kr",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.news1.kr/entertain/celebrity-topic/6323852",
-    "host": "news1.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.news1.kr/entertain/interview/6048953",
-    "host": "news1.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=wd8zb4gEZWA",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://comp.nicebizline.com/co/CO0100M010GE.nice?nav=2&stockcd=291230",
-    "host": "comp.nicebizline.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=TfCfnCJprkg",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=9xNJ2ZB5IuM",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://kstar.kbs.co.kr/list_view.html?idx=389107",
-    "host": "kstar.kbs.co.kr",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://extmovie.com/movietalk/86419918",
-    "host": "extmovie.com",
-    "grade": "BLOCK",
-    "lane": "discard"
   },
   {
     "page": "pages/link-health.md",
@@ -4033,218 +4096,316 @@
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://search.daum.net/search?w=news&q=%EA%B3%A0%EC%9C%A4%EC%A0%95",
-    "host": "search.daum.net",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=SLPSH216AkM",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://dkdleljh.github.io/goyounjung/images/photos/work-moving-season-2-604.webp",
-    "host": "dkdleljh.github.io",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.esquirekorea.co.kr/article/1914299",
-    "host": "esquirekorea.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=1_cjCK41eTk",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://segye.com/ampView/20261019503806",
-    "host": "segye.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=%EC%A1%B0%EB%AA%85%EA%B0%80%EA%B2%8C",
-    "host": "search.naver.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/11/30/GQYWIOJQGUZTAMDDGU3GKODEME",
-    "host": "biz.chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.esquirekorea.co.kr/search",
-    "host": "esquirekorea.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.newsen.com/news_view.php?uid=202611301602025510&code=199999",
-    "host": "newsen.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=HsoYHgBUAwM",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://mydaily.co.kr/page/view/2026120721355530834",
-    "host": "mydaily.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/en/star/2026/12/06/2026120600381979707",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.wavve.com/",
-    "host": "wavve.com",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.mk.co.kr/news/entertain/12179279",
-    "host": "mk.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://v.daum.net/v/80dPPWQ95g",
-    "host": "v.daum.net",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295572",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16201615",
     "host": "topstarnews.net",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.slist.kr/news/articleView.html?idxno=786288",
-    "host": "slist.kr",
+    "url": "https://www.sportschosun.com/search/?query=%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "sportschosun.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://sports.khan.co.kr/entertainment",
-    "host": "sports.khan.co.kr",
-    "grade": "A",
-    "lane": "queue"
+    "url": "https://fashionseoul.com/224549",
+    "host": "fashionseoul.com",
+    "grade": "BLOCK",
+    "lane": "discard"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://news.jtbc.co.kr/article/NB12299711",
-    "host": "news.jtbc.co.kr",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=le8oKp89aUU",
+    "url": "https://www.youtube.com/watch?v=PutTzdHSmr0",
     "host": "youtube.com",
     "grade": "B",
     "lane": "pool"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.allurekorea.com/2026/12/08/%ea%b3%a0%ec%9c%a4%ec%a0%95%ec%9d%b4-%ec%84%a0%eb%ac%bc%ed%95%98%ea%b3%a0-%ed%97%a4%ec%9d%bc%eb%a6%ac-%eb%b9%84%eb%b2%84%ea%b0%80-%ec%9e%85%ec%9d%80-%ec%97%b0%eb%a7%90-%ed%8c%8c%ec%9e%90%eb%a7%88/",
-    "host": "allurekorea.com",
+    "url": "https://www.elle.co.kr/article/1902676",
+    "host": "elle.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.newsen.com/news_view.php?uid=202611301209315510&code=199999",
-    "host": "newsen.com",
+    "url": "https://news.nate.com/view/20231026n28152",
+    "host": "news.nate.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.sportsworldi.com/newsView/20261205505856",
+    "host": "sportsworldi.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/en/en-photo-ent/2026/11/30/AX3UCH3TFBBIDLPPVX34JNBTV4",
-    "host": "biz.chosun.com",
-    "grade": "A",
-    "lane": "queue"
+    "url": "https://www.youtube.com/watch?v=UExFBls3pBs",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.sportsseoul.com/news/read/1642163",
-    "host": "sportsseoul.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/en/music/2026/12/05/2026120523512117645",
+    "url": "https://www.starnewskorea.com/star/2026/12/10/2026121009280397545",
     "host": "starnewskorea.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=aDsKA4Nj4iA",
+    "url": "https://marithe-official.com/",
+    "host": "marithe-official.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.cosmopolitan.co.kr/article/1911848",
+    "host": "cosmopolitan.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.google.com/search?q=site%3Anews1.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "google.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/en/music/2026/12/06/2026120604505158894",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.marieclairekorea.com/beauty/2026/10/paris-in-absolu-color-2/",
+    "host": "marieclairekorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=0T-buXVlrzo",
     "host": "youtube.com",
     "grade": "B",
     "lane": "pool"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://tvn.cjenm.com/ko/%E3%85%8A/photo3/",
+    "url": "https://isplus.com/article/view/isp202607070191",
+    "host": "isplus.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.xportsnews.com/article/2211116",
+    "host": "xportsnews.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://tvn.cjenm.com/ko/hhw1_test/",
     "host": "tvn.cjenm.com",
     "grade": "S",
     "lane": "landed"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://dkdleljh.github.io/goyounjung/images/photos/work-alchemy-of-souls-light-and-shadow-459.webp",
-    "host": "dkdleljh.github.io",
+    "url": "https://www.starnewskorea.com/star/2026/12/07/2026120606573433618",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.elle.co.kr/?s=%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "elle.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://kstar.kbs.co.kr/list_view.html?idx=395293",
+    "host": "kstar.kbs.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/ja/star/2026/12/05/2026120514342929719",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/en/star/2026/12/05/2026120514342929719",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.netflix.com/kr/title/81697769",
+    "host": "netflix.com",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/06/X5PN4KXYKRFNZC3BRCVYDFSSXE",
+    "host": "chosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.google.com/search?q=site%3Awkorea.com+%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "google.com",
     "grade": "BLOCK",
     "lane": "discard"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=3406RM8pWnc",
+    "url": "https://www.youtube.com/watch?v=N1P8shHHxWc",
     "host": "youtube.com",
     "grade": "B",
     "lane": "pool"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://mydaily.co.kr/page/view/2026113016472967996",
+    "url": "https://www.wkorea.com/2022/08/26/%eb%b6%80%ec%89%90%eb%a1%a0%ec%9d%98-%ec%97%ac%ec%8b%a0-%ea%b3%a0%ec%9c%a4%ec%a0%95/",
+    "host": "wkorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://v.daum.net/v/pL9xFqYCCF?f=p",
+    "host": "v.daum.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.sktelecom.com/",
+    "host": "sktelecom.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://blog.naver.com/PostView.naver?blogId=yooju0913&logNo=224507929780&redirect=Dlog",
+    "host": "blog.naver.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://kstar.kbs.co.kr/list_view.html?idx=405372",
+    "host": "kstar.kbs.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://biz.chosun.com/entertainment/enter_general/2026/09/03/HA4GMYLEHE2DGOBRGY4DAZDCMU",
+    "host": "biz.chosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://news.kbs.co.kr/",
+    "host": "news.kbs.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514051874807",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296147",
+    "host": "topstarnews.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.mydaily.co.kr/page/view/2026102009084916479",
     "host": "mydaily.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/ja/star/2026/11/13/2026111308053459904",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://about.netflix.com/en/news/netflix-brings-a-variety-of-entertainment-with-7-new-korean-films-and-series",
+    "host": "about.netflix.com",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://news.jtbc.co.kr/article/NB12274544",
+    "host": "news.jtbc.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://about.netflix.com/ko/news/sweet-home-season-2-date-announcement",
+    "host": "about.netflix.com",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.harpersbazaar.co.kr/search",
+    "host": "harpersbazaar.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://news.jtbc.co.kr/article/NB12281326",
+    "host": "news.jtbc.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.google.com/search?q=site%3Asports.chosun.com+%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "google.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.chosun.com/entertainments/movie/2026/07/08/GM2GKN3FMZQWEMRQMNRWMYJQHA",
+    "host": "chosun.com",
     "grade": "A",
     "lane": "queue"
   },
@@ -4257,120 +4418,176 @@
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/en/music/2026/12/06/2026120604505158894",
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008670658",
+    "host": "news.sbs.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=jtqfYE4zZuw",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=liGLSNnBV9o",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.marieclairekorea.com/fashion/2025/11/chanel-71/",
+    "host": "marieclairekorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.penshoppe.com/",
+    "host": "penshoppe.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://news.jtbc.co.kr/article/NB12281561",
+    "host": "news.jtbc.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://news.jtbc.co.kr/article/NB12304140",
+    "host": "news.jtbc.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/ja/star/2026/10/20/2026102014344534276",
     "host": "starnewskorea.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.marieclairekorea.com/fashion/2025/11/chanel-70/",
-    "host": "marieclairekorea.com",
+    "url": "https://www.dispatch.co.kr/2338820",
+    "host": "dispatch.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=Uihe2THZsco",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://kstar.kbs.co.kr/list_view.html?idx=395293",
+    "url": "https://kstar.kbs.co.kr/list_view.html?idx=389846",
     "host": "kstar.kbs.co.kr",
     "grade": "S",
     "lane": "landed"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.elle.co.kr/article/1880222",
-    "host": "elle.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://dkdleljh.github.io/goyounjung/images/photos/work-deaths-game-640.webp",
+    "url": "https://dkdleljh.github.io/goyounjung/images/photos/press-960.webp",
     "host": "dkdleljh.github.io",
     "grade": "BLOCK",
     "lane": "discard"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/en/en-entertainment/2026/09/27/LHO4UEE6IVFG7DHRLRYYXSMNAM",
-    "host": "biz.chosun.com",
+    "url": "https://tv.jtbc.co.kr/clip/pr10011927/pm10071855/vo10924351/view",
+    "host": "tv.jtbc.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.mk.co.kr/en/entertain/12198087",
-    "host": "mk.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.marieclairekorea.com/tag/%EA%B3%A0%EC%9C%A4%EC%A0%95/",
-    "host": "marieclairekorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.xportsnews.com/article/2224356",
-    "host": "xportsnews.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/en/en-photo-ent/2026/11/30/D6CUAAK77JCWFJKRO7POXGTM2E?outputType=amp",
-    "host": "biz.chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.cosmopolitan.co.kr/article/67745",
-    "host": "cosmopolitan.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://v.daum.net/v/20260920222309450",
-    "host": "v.daum.net",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://daejong.or.kr/",
-    "host": "daejong.or.kr",
+    "url": "https://www.didierdubot.co.kr/",
+    "host": "didierdubot.co.kr",
     "grade": "BLOCK",
     "lane": "discard"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.marieclairekorea.com/beauty/2026/10/paris-in-absolu-color-2/",
+    "url": "https://kstar.kbs.co.kr/list_view.html?idx=389107",
+    "host": "kstar.kbs.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.hankyung.com/article/202610020253g",
+    "host": "hankyung.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "http://www.blueaward.co.kr/",
+    "host": "blueaward.co.kr",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.marieclairekorea.com/beauty/2026/04/vanilla-sky-1/",
     "host": "marieclairekorea.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=PlAhIO7_GJE",
+    "url": "https://mydaily.co.kr/page/view/2026110509222825863",
+    "host": "mydaily.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://news.jtbc.co.kr/article/NB12299711",
+    "host": "news.jtbc.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16073334",
+    "host": "topstarnews.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.vogue.co.kr/2025/10/05/현대적인-우아함-고윤정의-샤넬/",
+    "host": "vogue.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=xnoS32kajcU",
     "host": "youtube.com",
     "grade": "B",
     "lane": "pool"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.marieclairekorea.com/beauty/2025/08/chanel-beauty-go-youn-jung/",
-    "host": "marieclairekorea.com",
+    "url": "https://dkdleljh.github.io/goyounjung/images/photos/chanel-720.webp",
+    "host": "dkdleljh.github.io",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://enews.imbc.com/News/RetrieveNewsInfo/510753",
+    "host": "enews.imbc.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/media/video/25147",
+    "host": "starnewskorea.com",
     "grade": "A",
     "lane": "queue"
   },
@@ -4383,288 +4600,232 @@
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/en/en-photo-ent/2026/11/30/BXBH7HU4WRAVLAMCGSHEV5KLE4?outputType=amp",
-    "host": "biz.chosun.com",
-    "grade": "A",
-    "lane": "queue"
+    "url": "https://www.vodana.co.kr/",
+    "host": "vodana.co.kr",
+    "grade": "BLOCK",
+    "lane": "discard"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=iAt7p3x9WVg",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://news.jtbc.co.kr/article/NB12276427",
-    "host": "news.jtbc.co.kr",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/media/shorts/24690",
+    "url": "https://www.starnewskorea.com/star/2026/10/20/2026102014344534276",
     "host": "starnewskorea.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=c1xmSFeGqbE",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
+    "url": "https://tvn.cjenm.com/ko/heispsychometric/photo1/",
+    "host": "tvn.cjenm.com",
+    "grade": "S",
+    "lane": "landed"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.cosmopolitan.co.kr/search",
-    "host": "cosmopolitan.co.kr",
+    "url": "https://www.marieclairekorea.com/celebrity/2025/11/2025-asa-beyondcinema-2/",
+    "host": "marieclairekorea.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=RrpWCu9_9t8",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.osen.co.kr/article/G1112916872",
-    "host": "osen.co.kr",
+    "url": "https://sports.khan.co.kr/article/202608280238003",
+    "host": "sports.khan.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/11/30/MI3GIM3BGYZGINLCMJSTCY3BMY?outputType=amp",
-    "host": "biz.chosun.com",
+    "url": "https://www.gqkorea.co.kr/wp-admin/admin-ajax.php",
+    "host": "gqkorea.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.google.com/search?q=site%3Aelle.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95",
-    "host": "google.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.newsen.com/news_view.php?uid=202611301547071310&code=100100",
-    "host": "newsen.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=aFVbI5PfWik",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=aIzJdyMZlfo",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=lHlTTje9uZI",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "http://www.osen.co.kr/article/G1112916880",
-    "host": "osen.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.chosun.com/entertainments/broadcast/2026/01/22/HBSWINBYMJSDSN3GGE3GMZJVMM",
-    "host": "chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://mk.co.kr/amp/12180324",
+    "url": "https://mk.co.kr/amp/12198087",
     "host": "mk.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.newsis.com/entertainment/",
-    "host": "newsis.com",
+    "url": "https://www.yuljehospital.com/ko/",
+    "host": "yuljehospital.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=PlAhIO7_GJE",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.sportschosun.com/entertainment/2026-10-20/202610200100124710008115",
+    "host": "sportschosun.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://kstar.kbs.co.kr/list_view.html?idx=393465",
-    "host": "kstar.kbs.co.kr",
-    "grade": "S",
-    "lane": "landed"
+    "url": "https://www.mydaily.co.kr/",
+    "host": "mydaily.co.kr",
+    "grade": "A",
+    "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.elle.co.kr/article/61656",
+    "url": "https://www.esquirekorea.co.kr/article/1881691",
+    "host": "esquirekorea.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.elle.co.kr/article/1880222",
     "host": "elle.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16252056",
-    "host": "topstarnews.net",
+    "url": "http://www.osen.co.kr/article/G1112920286",
+    "host": "osen.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.disneypluskr.com/",
-    "host": "disneypluskr.com",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://commons.wikimedia.org/wiki/File:Go_Youn-jung_on_January_26%2C_2025.png",
-    "host": "commons.wikimedia.org",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/ja/star/2026/11/30/2026113018534865323",
-    "host": "starnewskorea.com",
+    "url": "https://search.daum.net/search?w=news&q=%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "search.daum.net",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://mydaily.co.kr/page/view/2026092717323954402",
-    "host": "mydaily.co.kr",
+    "url": "https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177",
+    "host": "sportschosun.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.xportsnews.com/article/2210684",
-    "host": "xportsnews.com",
+    "url": "https://www.chosun.com/entertainments/broadcast/2026/11/06/MZSTKZDGGBSDMMBQGMZTCNZWGU",
+    "host": "chosun.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=5B9Idd4Fciw",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/ja/music/2026/11/30/2026113011595049230",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/ja/music/2026/11/30/2026113012144955770",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://dkdleljh.github.io/goyounjung/images/photos/work-moving-580.webp",
-    "host": "dkdleljh.github.io",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://news.nate.com/view/20260227n09186",
-    "host": "news.nate.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.google.com/search?q=site%3Asports.chosun.com+%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "url": "https://www.google.com/search?q=site%3Aesquirekorea.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95",
     "host": "google.com",
     "grade": "BLOCK",
     "lane": "discard"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=hUpgREsUGdI",
+    "url": "https://www.mk.co.kr/news/hot-issues/12027904",
+    "host": "mk.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://thewaltdisneycompany.com/news/",
+    "host": "thewaltdisneycompany.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.chanel.com/kr/beauty/",
+    "host": "chanel.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://nwww.newsis.com/view/NISX20261025_0003840117",
+    "host": "nwww.newsis.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://news.jtbc.co.kr/article/NB12288396",
+    "host": "news.jtbc.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.marieclairekorea.com/fashion/fashion_pictorial/2026/10/quiet-paradox",
+    "host": "marieclairekorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=QRHwvUDqZB8",
     "host": "youtube.com",
     "grade": "B",
     "lane": "pool"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.sportschosun.com/search/?query=%EA%B3%A0%EC%9C%A4%EC%A0%95",
-    "host": "sportschosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://dkdleljh.github.io/goyounjung/images/photos/work-he-is-psychometric-459.webp",
+    "url": "https://dkdleljh.github.io/goyounjung/images/photos/work-sweethome-2-640.webp",
     "host": "dkdleljh.github.io",
     "grade": "BLOCK",
     "lane": "discard"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/entertainment/movie/2026/07/07/GM4DOMBTHA4WKN3DMVRTMYJVGE",
-    "host": "biz.chosun.com",
+    "url": "https://tv.jtbc.co.kr/lawschool",
+    "host": "tv.jtbc.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.sportschosun.com/en/k-beauty/2026-09-11/202609110100078900005110",
-    "host": "sportschosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.mydaily.co.kr/page/view/2026113012102210484",
-    "host": "mydaily.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/star/2026/12/06/2026120600381979707",
+    "url": "https://www.starnewskorea.com/",
     "host": "starnewskorea.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295272",
-    "host": "topstarnews.net",
+    "url": "https://www.starnewskorea.com/ja/star/2026/12/06/2026120523474963891",
+    "host": "starnewskorea.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.arenakorea.com/rss/allArticle.xml",
-    "host": "arenakorea.com",
+    "url": "https://www.youtube.com/watch?v=e7rCIazxSr8",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://kstar.kbs.co.kr/list_view.html?idx=387125",
+    "host": "kstar.kbs.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.cosmopolitan.co.kr/article/1912921",
+    "host": "cosmopolitan.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.koreatimes.co.kr/entertainment/films/20260708/lee-byung-hun-go-youn-jung-cast-in-upcoming-joseon-era-action-film",
+    "host": "koreatimes.co.kr",
     "grade": "A",
     "lane": "queue"
   },
@@ -4677,462 +4838,63 @@
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=sIr3JiMrQSc",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.google.com/search?q=site%3Aosen.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95",
-    "host": "google.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://v.daum.net/v/pL9xFqYCCF?f=p",
-    "host": "v.daum.net",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.harpersbazaar.co.kr/article/1881137",
-    "host": "harpersbazaar.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/en/en-photo-ent/2026/11/30/MVVRYWAIY5BQ5D2NLEKY6NJTZA?outputType=amp",
-    "host": "biz.chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.chosun.com/entertainments/entertain_photo/2026/11/30/GJRTKOBTGZRWEZRYHA4WGMZUGY",
-    "host": "chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/music/2026/12/05/2026120523430765840",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=j7LAxT8tJb8",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.mk.co.kr/news/photos/12122864",
-    "host": "mk.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.sportschosun.com/ext/2026-10-28/202610280100179890012020",
-    "host": "sportschosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/en/en-photo-ent/2026/11/30/J326SEDPMBBYHIHH3GTDHWFGGM?outputType=amp",
-    "host": "biz.chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/ja/star/2026/12/05/2026120514315037476",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.marieclairekorea.com/fashion/2024/06/chanel-25/",
-    "host": "marieclairekorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.sportsseoul.com/news/read/1639642",
-    "host": "sportsseoul.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=4MiwW5e8Zzw",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.osen.co.kr/article/G1112916869",
-    "host": "osen.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://sports.donga.com/photo?m=view&date=20261008&gid=134809436&rev=1",
-    "host": "sports.donga.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.google.com/search?q=site%3Agqkorea.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95",
-    "host": "google.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/11/30/GYYDQYJSMFRTSNLFMVRDIMDEMU?outputType=amp",
-    "host": "biz.chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.espoir.com/",
-    "host": "espoir.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.news1.kr/industry/distribution/6299795",
-    "host": "news1.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://v.daum.net/v/20260109205849832",
-    "host": "v.daum.net",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.osen.co.kr/article/G1112916874",
-    "host": "osen.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.goodal.com/",
-    "host": "goodal.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.slist.kr/news/articleView.html?idxno=783389",
-    "host": "slist.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://kstar.kbs.co.kr/list_view.html?idx=277651",
-    "host": "kstar.kbs.co.kr",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/playlist?list=PLr0T5CaHaPwVWLdtQIwORp6OT6hlvfVAN",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/star/2026/12/05/2026120514051874807",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/ja/music/2026/12/09/2026120911053775843",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.news1.kr/photos/8036194",
-    "host": "news1.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.harpersbazaar.co.kr/article/1889998",
-    "host": "harpersbazaar.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.harpersbazaar.co.kr/article/1869799",
-    "host": "harpersbazaar.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://prensa.disneylatino.com/press-kit/light-shop-entre-la-vida-y-la-muerte",
-    "host": "prensa.disneylatino.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.magnoliapictures.com/hunt-press-kit",
-    "host": "magnoliapictures.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=bQZxwsK6A7E",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://kstar.kbs.co.kr/list_view.html?idx=389846",
-    "host": "kstar.kbs.co.kr",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/en/music/2026/12/05/2026120522023984928",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=N1P8shHHxWc",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/06/X5PN4KXYKRFNZC3BRCVYDFSSXE",
-    "host": "chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=Usm8sN6emZI",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.osen.co.kr/article/G1112916903",
-    "host": "osen.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16225747",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16218888",
     "host": "topstarnews.net",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.harpersbazaar.co.kr/article/72641",
-    "host": "harpersbazaar.co.kr",
+    "url": "https://www.marieclairekorea.com/beauty/2026/10/the-crush-night",
+    "host": "marieclairekorea.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.segye.com/newsView/20261206502672",
-    "host": "segye.com",
+    "url": "https://www.cosmopolitan.co.kr/?s=%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "cosmopolitan.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/en/en-photo-ent/2026/11/30/RLBQIHZJQ5G2PL6INWBQ5VMWZM",
+    "url": "https://www.starnewskorea.com/media/shorts/24766",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.google.com/search?q=site%3Atenasia.hankyung.com+%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "google.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.sportschosun.com/en/celebrity/2026-10-19/202610190100116530007603",
+    "host": "sportschosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/en/star/2026/12/07/2026120606573433618",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://biz.chosun.com/en/en-entertainment/2026/09/20/FXB5PLKOTVEW5JFXLAIO4I2UCI",
     "host": "biz.chosun.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.marieclairekorea.com/celebrity/2020/08/goyoonjung-in-venice/",
-    "host": "marieclairekorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://carrotins.com/",
-    "host": "carrotins.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.sportsworldi.com/newsView/20261205504438",
-    "host": "sportsworldi.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.boucheron.com/",
-    "host": "boucheron.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.chosun.com/jp/culture-life-jp/2026/11/06/U7NQMAHYLREBDFHDL4OZ5ZXKSI",
-    "host": "chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260505/iu-go-youn-jung-shin-hae-sun-defy-ratings-slump-in-rare-weekend-drama-surge",
-    "host": "koreatimes.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/music/2026/12/09/2026120911053775843",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/ja/music/2026/11/30/2026113012173355039",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.chosun.com/entertainments/broadcast/2026/01/17/GBQTOZJTMRRDCYJTHFRDMNDFGQ",
-    "host": "chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/en/star/2026/12/05/2026120514315037476",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.newsen.com/news_view.php?uid=202611301212465510&code=100100",
-    "host": "newsen.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://v.daum.net/v/20260720101907247",
-    "host": "v.daum.net",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.marieclairekorea.com/beauty/2026/10/paris-in-absolu-color-2",
-    "host": "marieclairekorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/en/music/2026/11/30/2026113012192561324",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/entertainment/enter_general/2026/09/27/GQYTGODBMQ4TKZTEMU3TAN3DHA",
-    "host": "biz.chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=zILyZhJHai0",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.xportsnews.com/article/2202242",
-    "host": "xportsnews.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://dkdleljh.github.io/goyounjung/images/photos/chanel-720.webp",
-    "host": "dkdleljh.github.io",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=6iz4J7fb8RM",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.marieclairekorea.com/fashion/2024/07/chanel-26/",
-    "host": "marieclairekorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=GYBQ92_d4JU",
+    "url": "https://www.youtube.com/watch?v=uCuIfowTbCc",
     "host": "youtube.com",
     "grade": "B",
     "lane": "pool"
@@ -5146,36 +4908,316 @@
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.mk.co.kr/jp/hot-issues/12163132",
+    "url": "https://www.google.com/search?q=site%3Aelle.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "google.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=15996007",
+    "host": "topstarnews.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.sportsworldi.com/newsView/20261025503951",
+    "host": "sportsworldi.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=bts1JhfvtFc",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008373667",
+    "host": "news.sbs.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://isplus.com/article/view/isp202608020121",
+    "host": "isplus.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://v.daum.net/v/20260920222309450",
+    "host": "v.daum.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.lawissue.co.kr/view.php?ud=202606041207144463204ead0791_12",
+    "host": "lawissue.co.kr",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/06/O2DLP4DBBZHSXJG2GVUL7L4FVE",
+    "host": "chosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=DCUNSOcmqv0",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://v.daum.net/v/20260222160244500",
+    "host": "v.daum.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.newsis.com/view/NISX20261206_0003897275",
+    "host": "newsis.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://isplus.com/article/view/isp202612060019",
+    "host": "isplus.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=xk1G-IxgcQM",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.mk.co.kr/en/hot-issues/12184346",
     "host": "mk.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.google.com/search?q=site%3Asports.khan.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95",
-    "host": "google.com",
+    "url": "http://enter.etoday.co.kr/news/view/292714",
+    "host": "enter.etoday.co.kr",
     "grade": "BLOCK",
     "lane": "discard"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/star/2026/08/25/2026082507140631662",
+    "url": "https://kstar.kbs.co.kr/list_view.html?idx=396661",
+    "host": "kstar.kbs.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://dkdleljh.github.io/goyounjung/images/photos/work-nambeol-640.webp",
+    "host": "dkdleljh.github.io",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.mk.co.kr/jp/hot-issues/12161158",
+    "host": "mk.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://mbiz.heraldcorp.com/article/10898312",
+    "host": "mbiz.heraldcorp.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16256763",
+    "host": "topstarnews.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.yna.co.kr/search/index?query=%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "yna.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.chosun.com/entertainments/enter_general/2026/07/31/MMYDONTBMZSWMNZYGYYDQYZUGA",
+    "host": "chosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/en/star/2026/12/05/2026120522455015857",
     "host": "starnewskorea.com",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.google.com/search?q=site%3Awkorea.com+%EA%B3%A0%EC%9C%A4%EC%A0%95",
-    "host": "google.com",
+    "url": "https://www.wkorea.com/2026/06/22/고윤정과-샤넬의-향기로운-여정/",
+    "host": "wkorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010316722&cooper=ent.sbs.co.kr",
+    "host": "ent.sbs.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.sportschosun.com/en/celebrity/2026-10-20/202610200100124710008115",
+    "host": "sportschosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.yna.co.kr/view/AKR20260923185000030",
+    "host": "yna.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.mk.co.kr/news/entertain/12198087",
+    "host": "mk.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://tvn.cjenm.com/ko/%E3%85%8A/photo3/",
+    "host": "tvn.cjenm.com",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1014010",
+    "host": "spotvnews.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://kstar.kbs.co.kr/list_view.html?idx=274438",
+    "host": "kstar.kbs.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://dkdleljh.github.io/goyounjung/images/photos/work-resident-playbook-640.webp",
+    "host": "dkdleljh.github.io",
     "grade": "BLOCK",
     "lane": "discard"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.xportsnews.com/article/2200984",
-    "host": "xportsnews.com",
+    "url": "https://www.mk.co.kr/news/hot-issues/11941579",
+    "host": "mk.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.marieclairekorea.com/?s=%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "marieclairekorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.meconomynews.com/news/articleView.html?idxno=111782",
+    "host": "meconomynews.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://mk.co.kr/amp/12180324",
+    "host": "mk.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.marieclairekorea.com/fashion/fashion_pictorial/2026/10/quiet-paradox/",
+    "host": "marieclairekorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.marieclairekorea.com/?s=%EA%B3%A0%EC%9C%A4%EC%A0%95&feed=rss2",
+    "host": "marieclairekorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://dkdleljh.github.io/goyounjung/images/photos/awards-559.webp",
+    "host": "dkdleljh.github.io",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://news.nate.com/view/20250825n17937",
+    "host": "news.nate.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://biz.chosun.com/entertainment/enter_general/2026/11/06/G4YDGY3EGU4DQMZWHBQWINBQMY?outputType=amp",
+    "host": "biz.chosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.sisaweek.com/news/articleView.html?idxno=233219",
+    "host": "sisaweek.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://v.daum.net/v/20260319060143629",
+    "host": "v.daum.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://sports.donga.com/ent/article/all/20251030/132665690/1",
+    "host": "sports.donga.com",
     "grade": "A",
     "lane": "queue"
   },
@@ -5188,146 +5230,6 @@
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://v.daum.net/v/GOKVCTpXNR",
-    "host": "v.daum.net",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=JJBZ-rGbY74",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/11/30/GM3TSZLDGFRDSYZYGQYGGMLEMY?outputType=amp",
-    "host": "biz.chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.wkorea.com/wp-admin/admin-ajax.php",
-    "host": "wkorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://news.jtbc.co.kr/article/NB12294664",
-    "host": "news.jtbc.co.kr",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.marieclairekorea.com/culture/lifestyle/2023/09/goyj/",
-    "host": "marieclairekorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.marieclairekorea.com/beauty/2026/10/the-crush-night",
-    "host": "marieclairekorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.osen.co.kr/article/G1112916851",
-    "host": "osen.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/en/music/2026/12/05/2026120523430765840",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.gqkorea.co.kr/2022/08/26/%eb%b6%80%ec%89%90%eb%a1%a0%ec%9d%98-%ec%97%ac%ec%8b%a0-%ea%b3%a0%ec%9c%a4%ec%a0%95/",
-    "host": "gqkorea.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.singleskorea.com/api/article-search",
-    "host": "singleskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.newsen.com/news_view.php?uid=202611301201265510&code=100100",
-    "host": "newsen.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=LepbmPl-k7k",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.koreatimes.co.kr/entertainment/films/20260708/lee-byung-hun-go-youn-jung-cast-in-upcoming-joseon-era-action-film",
-    "host": "koreatimes.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=UExFBls3pBs",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://isplus.com/article/view/isp202612060019",
-    "host": "isplus.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/en/star/2026/12/06/2026120523474963891",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/04/MU3GMYJRMEZGCNLEG4ZDCOBUMQ?outputType=amp",
-    "host": "biz.chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=NpMje0IrZXU",
-    "host": "youtube.com",
-    "grade": "B",
-    "lane": "pool"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://sports.khan.co.kr/article/202609231144003",
-    "host": "sports.khan.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
     "url": "https://www.chosun.com/entertainments/broadcast/2026/10/19/G5RGMMBVMU2DQYLEHAZWKZJSG4",
     "host": "chosun.com",
     "grade": "A",
@@ -5335,70 +5237,231 @@
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.harpersbazaar.co.kr/article/1868020",
-    "host": "harpersbazaar.co.kr",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://isplus.com/article/view/isp202608020121",
-    "host": "isplus.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.google.com/search?q=site%3Aharpersbazaar.co.kr+%EA%B3%A0%EC%9C%A4%EC%A0%95",
-    "host": "google.com",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.starnewskorea.com/search?searchword=%EA%B3%A0%EC%9C%A4%EC%A0%95",
-    "host": "starnewskorea.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://commons.wikimedia.org/wiki/File:CTLBT_Presscon_01.jpg",
-    "host": "commons.wikimedia.org",
-    "grade": "BLOCK",
-    "lane": "discard"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008402376",
-    "host": "news.sbs.co.kr",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://news.jtbc.co.kr/article/NB12294929",
-    "host": "news.jtbc.co.kr",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://tvn.cjenm.com/ko/program/%EC%96%B8%EC%A0%A0%EA%B0%80%EB%8A%94-%EC%8A%AC%EA%B8%B0%EB%A1%9C%EC%9A%B8-%EC%A0%84%EA%B3%B5%EC%9D%98%EC%83%9D%ED%99%9C/",
-    "host": "tvn.cjenm.com",
-    "grade": "S",
-    "lane": "landed"
-  },
-  {
-    "page": "pages/link-health.md",
-    "url": "https://www.youtube.com/watch?v=xnoS32kajcU",
+    "url": "https://www.youtube.com/watch?v=8ECnuuSEL2g",
     "host": "youtube.com",
     "grade": "B",
     "lane": "pool"
   },
   {
     "page": "pages/link-health.md",
-    "url": "https://www.chosun.com/entertainments/enter_general/2026/07/31/MMYDONTBMZSWMNZYGYYDQYZUGA",
+    "url": "https://www.koreafilm.or.kr/library/search/video/114983",
+    "host": "koreafilm.or.kr",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.disneyplus.com/ko-kr/browse/entity-44e36964-f5f2-4c67-a2b0-aa3d609fc856",
+    "host": "disneyplus.com",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.newsis.com/view/NISX20261019_0003831141",
+    "host": "newsis.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://biz.chosun.com/entertainment/enter_general/2026/09/22/MEZGENTFMI2TMZBVGM4GKMTEMM",
+    "host": "biz.chosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://v.daum.net/v/20260109205849832",
+    "host": "v.daum.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/star/2026/10/19/2026101910190242365",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://news.jtbc.co.kr/article/NB12323835",
+    "host": "news.jtbc.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "search.naver.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=B5IQqZDSRjk",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.yna.co.kr/amp/view/AKR20260923185000030",
+    "host": "yna.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.youtube.com/watch?v=cXjP6D0FG3g",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://enews.imbc.com/News/RetrieveNewsInfo/497002",
+    "host": "enews.imbc.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/ja/star/2026/12/05/2026120522455015857",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://commons.wikimedia.org/wiki/File:Go_Youn-jung_on_January_26%2C_2025.png",
+    "host": "commons.wikimedia.org",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.google.com/search?q=site%3Astarnewskorea.com+%EA%B3%A0%EC%9C%A4%EC%A0%95",
+    "host": "google.com",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://v.daum.net/v/20260720101907247",
+    "host": "v.daum.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://dkdleljh.github.io/goyounjung/images/photos/work-he-is-psychometric-459.webp",
+    "host": "dkdleljh.github.io",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.mk.co.kr/jp/hot-issues/12163132",
+    "host": "mk.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16225747",
+    "host": "topstarnews.net",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://kstar.kbs.co.kr/list_view.html?idx=220920",
+    "host": "kstar.kbs.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://tenasia.hankyung.com/",
+    "host": "tenasia.hankyung.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.tving.com/contents/P001768976",
+    "host": "tving.com",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.wkorea.com/2026/06/22/%ea%b3%a0%ec%9c%a4%ec%a0%95%ea%b3%bc-%ec%83%a4%eb%84%ac%ec%9d%98-%ed%96%a5%ea%b8%b0%eb%a1%9c%ec%9a%b4-%ec%97%ac%ec%a0%95/",
+    "host": "wkorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://news.jtbc.co.kr/article/NB12294742",
+    "host": "news.jtbc.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://biz.chosun.com/entertainment/movie/2026/07/07/GM4DOMBTHA4WKN3DMVRTMYJVGE",
+    "host": "biz.chosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://kstar.kbs.co.kr/list_view.html?idx=391146",
+    "host": "kstar.kbs.co.kr",
+    "grade": "S",
+    "lane": "landed"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.sportsseoul.com/news/read/1642299",
+    "host": "sportsseoul.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://dkdleljh.github.io/goyounjung/images/photos/work-the-school-nurse-files-640.webp",
+    "host": "dkdleljh.github.io",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.starnewskorea.com/music/2026/12/05/2026120523512117645",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.wkorea.com/2024/05/17/%eb%9d%bc%eb%94%94%ec%98%a4-%ec%83%a4%eb%84%ac%ec%97%90-%ea%b3%a0%ec%9c%a4%ec%a0%95%ec%9d%b4-%eb%93%b1%ec%9e%a5%ed%96%88%eb%8b%a4/",
+    "host": "wkorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://mydaily.co.kr/page/view/2026120814385383842",
+    "host": "mydaily.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/link-health.md",
+    "url": "https://www.chosun.com/english/kpop-culture-en/2026/09/30/JXZ26MEHQFAQTAJATYLWZUOWXY",
     "host": "chosun.com",
     "grade": "A",
     "lane": "queue"
@@ -10599,36 +10662,22 @@
   },
   {
     "page": "pages/promotion-queue.md",
-    "url": "https://www.starnewskorea.com/ja/star/2026/12/18/2026121800463693492",
-    "host": "starnewskorea.com",
+    "url": "https://www.koreatimes.co.kr/lifestyle/trends/20261219/go-youn-jung-turns-rome-streets-into-her-own-chanel-runway",
+    "host": "koreatimes.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/promotion-queue.md",
-    "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/17/LVR74IRWYNADPOTK36OMZXVKNU",
-    "host": "chosun.com",
+    "url": "http://www.osen.co.kr/article/G1112924833",
+    "host": "osen.co.kr",
     "grade": "A",
     "lane": "queue"
   },
   {
     "page": "pages/promotion-queue.md",
-    "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQYDQN3FGE3TGMJUG5RDMNZVGI",
-    "host": "biz.chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/promotion-queue.md",
-    "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/17/A2EJLKUQJ5CMRDUHWAE5KG6MAY",
-    "host": "chosun.com",
-    "grade": "A",
-    "lane": "queue"
-  },
-  {
-    "page": "pages/promotion-queue.md",
-    "url": "https://www.starnewskorea.com/en/star/2026/12/18/2026121800463693492",
-    "host": "starnewskorea.com",
+    "url": "https://www.wkorea.com/2026/12/19/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B3%A0%EC%9C%A4%EC%A0%95%EC%B2%98%EB%9F%BC-%EC%8B%9C%EB%9F%BD-%EB%A6%BD-%ED%95%B4%EB%B3%BC%EA%B9%8C%EC%9A%94",
+    "host": "wkorea.com",
     "grade": "A",
     "lane": "queue"
   },
@@ -11996,6 +12045,97 @@
     "host": "mk.co.kr",
     "grade": "A",
     "lane": "queue"
+  },
+  {
+    "page": "pages/promotion-queue.md",
+    "url": "https://mk.co.kr/amp/12179279",
+    "host": "mk.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/promotion-queue.md",
+    "url": "https://mk.co.kr/amp/12179236",
+    "host": "mk.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.c",
+    "host": "youtube.c",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=slDGgsnI9_w",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=0EpoSxBqm6A",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=PhmAIoXoLRc",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=pcOnx6lup6I",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=xk1G-IxgcQM",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=ZqY2aicD2TY",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.yo",
+    "host": "yo",
+    "grade": "BLOCK",
+    "lane": "discard"
+  },
+  {
+    "page": "pages/quality-report.md",
+    "url": "https://www.youtube.com/watch?v=IP3rrFXMar0",
+    "host": "youtube.com",
+    "grade": "B",
+    "lane": "pool"
   },
   {
     "page": "pages/reviewed-news.md",
@@ -14290,6 +14430,41 @@
     "page": "pages/reviewed-news.md",
     "url": "https://www.osen.co.kr/article/G1112924833",
     "host": "osen.co.kr",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/reviewed-news.md",
+    "url": "https://www.starnewskorea.com/ja/star/2026/12/18/2026121800463693492",
+    "host": "starnewskorea.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/reviewed-news.md",
+    "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/17/LVR74IRWYNADPOTK36OMZXVKNU",
+    "host": "chosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/reviewed-news.md",
+    "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQYDQN3FGE3TGMJUG5RDMNZVGI",
+    "host": "biz.chosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/reviewed-news.md",
+    "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/17/A2EJLKUQJ5CMRDUHWAE5KG6MAY",
+    "host": "chosun.com",
+    "grade": "A",
+    "lane": "queue"
+  },
+  {
+    "page": "pages/reviewed-news.md",
+    "url": "https://www.starnewskorea.com/en/star/2026/12/18/2026121800463693492",
+    "host": "starnewskorea.com",
     "grade": "A",
     "lane": "queue"
   },

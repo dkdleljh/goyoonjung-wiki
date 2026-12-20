@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-19 09:32 (Asia/Seoul)
+> Updated: 2026-12-20 08:59 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,11 +11,9 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
-- 2026-12-19 · grade=A · JA_ALL · [コ・ユンジョン、赤ジャケット姿を公開 車内で見せた洗練の魅力 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/18/2026121800463693492)
-- 2026-12-19 · grade=A · JA_ALL · [コ・ユンジョン×キム・ドフン、私的にも電話する仲…「チャ・スンウォンはチート級キャラ」 - 조선일보](https://www.chosun.com/jp/culture-life-jp/2026/12/17/LVR74IRWYNADPOTK36OMZXVKNU)
-- 2026-12-19 · grade=A · FASHION · [고윤정, 국위선양 미모..C사 앰버서더 다운 ‘우아한 자태’ - Chosunbiz](https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQYDQN3FGE3TGMJUG5RDMNZVGI)
-- 2026-12-18 · grade=A · EN_ALL · [Go Youn-jung Shows Off Dazzling Beauty in European Street Photos - 조선일보](https://www.chosun.com/english/kpop-culture-en/2026/12/17/A2EJLKUQJ5CMRDUHWAE5KG6MAY)
-- 2026-12-18 · grade=A · EN_ALL · [Actor Go Youn-jung Poses in Red Jacket in New Instagram Photos - 스타뉴스](https://www.starnewskorea.com/en/star/2026/12/18/2026121800463693492)
+- 2026-12-19 · grade=A · EN_ALL · [Go Youn-jung turns Rome streets into her own Chanel runway - The Korea Times](https://www.koreatimes.co.kr/lifestyle/trends/20261219/go-youn-jung-turns-rome-streets-into-her-own-chanel-runway)
+- 2026-12-19 · grade=A · VARIETY_GENERAL · [고윤정x김도훈, 사적으로도 통화하는 사이라니.."차승원은 사기캐"('편스토랑') - OSEN](http://www.osen.co.kr/article/G1112924833)
+- 2026-12-19 · grade=A · W Korea · [크리스마스 데이트, 고윤정처럼 ‘시럽 립’ 해볼까요? - W Korea](https://www.wkorea.com/2026/12/19/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B3%A0%EC%9C%A4%EC%A0%95%EC%B2%98%EB%9F%BC-%EC%8B%9C%EB%9F%BD-%EB%A6%BD-%ED%95%B4%EB%B3%BC%EA%B9%8C%EC%9A%94)
 - 2026-12-18 · grade=A · EN_ALL · [Go Youn-jung and Kim Do-hoon Praise Cha Seung-won as Perfect Guy - 조선일보](https://www.chosun.com/english/kpop-culture-en/2026/12/17/YDFGSJXRXBHSFLYJ6DENJ7X2UA)
 - 2026-12-18 · grade=A · EN_ALL · [Go Youn-jung and Kim Do-hoon praise Cha Seung-won’s family devotion - Chosunbiz](https://biz.chosun.com/en/en-entertainment/2026/12/17/RVO6IAFSL5APZB54Q4RT4X65AI)
 - 2026-12-18 · grade=A · EN_ALL · [Go Youn-jung shares stylish snapshots from European outing - Chosunbiz](https://biz.chosun.com/en/en-entertainment/2026/12/17/ZDGNHULP4RGV5B7WYL57ULIUOU)
@@ -211,3 +209,5 @@
 - 2026-11-20 · grade=A · OSEN · [류승룡·김무열·지창욱·황인엽·고윤정, ‘골든디스크’ 시상자 출격…하노이 달군다 - OSEN](http://www.osen.co.kr/article/G1112912789)
 - 2026-11-05 · grade=A · WORKS · [고윤정, 한 손에 쌈 들고 오물오물…먹방 중에도 무결점 미모 - 매일경제](https://mk.co.kr/amp/12198087)
 - 2026-10-20 · grade=A · 매일경제 · [고윤정 “‘무빙2’ 가슴 웅장해져...몸이 희수 기억” [화보] - 매일경제](https://mk.co.kr/amp/12180324)
+- 2026-10-19 · grade=A · 매일경제 · [고윤정, 대학 시절부터 ‘얼굴 천재’...10년 전 포스터에 “역시 모세의 기적” [MK★이슈] - 매일경제](https://mk.co.kr/amp/12179279)
+- 2026-10-19 · grade=A · 매일경제 · [“만석은 당연”…고윤정, 10년 전 대학축제 뒤집은 ‘미대 여신’ 시절 - 매일경제](https://mk.co.kr/amp/12179236)

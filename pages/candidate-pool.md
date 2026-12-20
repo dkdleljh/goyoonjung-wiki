@@ -1,10 +1,16 @@
 # Candidate Pool (auto)
 
-> Updated: 2026-12-19 09:33 (Asia/Seoul)
+> Updated: 2026-12-20 09:00 (Asia/Seoul)
 
 B 등급 도메인 링크 보관소입니다. 자동 승격하지 않으며 수동 검증 대상으로만 유지합니다.
 
 ## Items
+- 2026-12-19 · grade=B · YOUTUBE_CLIPS · [[펀덱스어워드 2026] OTT 오리지널 드라마 여자 주연 | 고윤정 | 이 사랑 통역 되나요? | 20261216 방송 - YouTube](https://www.youtube.com/watch?v=y9vrDobv9a0)
+- 2026-12-19 · grade=B · YOUTUBE_CLIPS · [데뷔작이라는… #고윤정 #goyounjung #kdrama - YouTube](https://www.youtube.com/watch?v=lUU0p8uiIbM)
+- 2026-12-19 · grade=B · YOUTUBE_CLIPS · [Them🥹❤️ #CanThisLoveBeTranslated #이사랑통역되나요 #KimSeonho #김선호 #GoYounjung #고윤정 hojin cha muhee #kdrama - YouTube](https://www.youtube.com/watch?v=LpRdQtnbAGU)
+- 2026-12-19 · grade=B · YOUTUBE_CLIPS · [수포자 된 고윤정 #예능 #고윤정 #shorts - YouTube](https://www.youtube.com/watch?v=xpdvyGqCZg0)
+- 2026-12-19 · grade=B · YOUTUBE_CLIPS · [처음엔 낯가리더니 김선호까지 놀리는 고윤정ㅋㅋ - YouTube](https://www.youtube.com/watch?v=IGUqlqguZcU)
+- 2026-12-19 · grade=B · YOUTUBE_CLIPS · [함께한 사람들을 잊지 않았던 여배우 #고윤정 #Shorts - YouTube](https://www.youtube.com/watch?v=OT4P2F7uQro)
 - 2026-12-17 · grade=B · YOUTUBE_CLIPS · [고윤정이 내 이름을 불렀다｜부산에 놀러 오라는 팬레터에 정말 찾아간 배우 - YouTube](https://www.youtube.com/watch?v=q2mvwBruG88)
 - 2026-12-17 · grade=B · YOUTUBE_CLIPS · [🔥선배 손풍기는 사양하더니 김선호 손풍기는 바로 받은 고윤정ㅋㅋ #고윤정 #김선호 #배종옥 - YouTube](https://www.youtube.com/watch?v=MEt3iGGpeBE)
 - 2026-12-17 · grade=B · YOUTUBE_CLIPS · [세상 솔직하고 털털하게 다 대답해주는 고윤정 - YouTube](https://www.youtube.com/watch?v=zAGZri_dKQ0)

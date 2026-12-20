@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T17:04:33+09:00",
+  "checked_at": "2026-12-20T08:57:03+09:00",
   "status": "failed",
   "sources": [
     {
@@ -10,9 +10,9 @@
       "error": "Connection timeout (5 seconds)",
       "kind": "network",
       "retryable": true,
-      "checked_at": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
       "last_success": "2026-12-19T09:32:05+09:00",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     {
       "name": "Arena",
@@ -24,8 +24,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "e963a2672341f520aee59d828b08e36ff7b3f92cefbcbe766e8efafdaa9a8f61",
-      "checked_at": "2026-12-19T17:04:33+09:00",
-      "last_success": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
+      "last_success": "2026-12-20T08:57:03+09:00",
       "consecutive_failures": 0
     },
     {
@@ -38,8 +38,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "2937a00b489638c00522ea5c1f420bb48b899a3a8633795d4e18b972603c5a9f",
-      "checked_at": "2026-12-19T17:04:33+09:00",
-      "last_success": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
+      "last_success": "2026-12-20T08:57:03+09:00",
       "consecutive_failures": 0
     },
     {
@@ -52,8 +52,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "55bffeb6f7e3b167836a7d37187cac50ff54ef734addd4d33cae9c4300fdc494",
-      "checked_at": "2026-12-19T17:04:33+09:00",
-      "last_success": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
+      "last_success": "2026-12-20T08:57:03+09:00",
       "consecutive_failures": 0
     },
     {
@@ -66,8 +66,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "2f8b2de182bf5a1c8890d58c5591d3bdeed6d8beb301519b83283c97c36dd1b9",
-      "checked_at": "2026-12-19T17:04:33+09:00",
-      "last_success": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
+      "last_success": "2026-12-20T08:57:03+09:00",
       "consecutive_failures": 0
     },
     {
@@ -78,9 +78,9 @@
       "error": "Connection timeout (5 seconds)",
       "kind": "network",
       "retryable": true,
-      "checked_at": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
       "last_success": "2026-12-19T09:32:05+09:00",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     {
       "name": "Harper’s BAZAAR Korea",
@@ -92,8 +92,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "7e0ffd0e061bb9baa904b7543e9eecdb4685041e62c7cbe988c7763f7be32ea9",
-      "checked_at": "2026-12-19T17:04:33+09:00",
-      "last_success": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
+      "last_success": "2026-12-20T08:57:03+09:00",
       "consecutive_failures": 0
     },
     {
@@ -106,8 +106,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "58922cecf65bb1a6babde4dc2ae259b641527e907b419231da53f8687267a42a",
-      "checked_at": "2026-12-19T17:04:33+09:00",
-      "last_success": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
+      "last_success": "2026-12-20T08:57:03+09:00",
       "consecutive_failures": 0
     },
     {
@@ -120,8 +120,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "76c0c9921159712f51fc3f5d775e6dcb504ea2f8069982d2cb6b82945d0e6172",
-      "checked_at": "2026-12-19T17:04:33+09:00",
-      "last_success": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
+      "last_success": "2026-12-20T08:57:03+09:00",
       "consecutive_failures": 0
     },
     {
@@ -134,8 +134,8 @@
       "warnings": [],
       "page": 1,
       "page_fingerprint": "470c451523c53fae08fede665f38dff6f3f9698dd0570bbb080732d2a47e4d62",
-      "checked_at": "2026-12-19T17:04:33+09:00",
-      "last_success": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
+      "last_success": "2026-12-20T08:57:03+09:00",
       "consecutive_failures": 0
     },
     {
@@ -146,9 +146,9 @@
       "error": "Connection timeout (5 seconds)",
       "kind": "network",
       "retryable": true,
-      "checked_at": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
       "last_success": "2026-12-19T09:32:05+09:00",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     {
       "name": "W Korea",
@@ -158,9 +158,9 @@
       "error": "Connection timeout (5 seconds)",
       "kind": "network",
       "retryable": true,
-      "checked_at": "2026-12-19T17:04:33+09:00",
+      "checked_at": "2026-12-20T08:57:03+09:00",
       "last_success": "2026-12-19T09:32:05+09:00",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     }
   ]
 }

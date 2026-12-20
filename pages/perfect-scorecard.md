@@ -1,11 +1,11 @@
 # Operational Scorecard (auto)
 
-> Updated: 2026-12-19 (Asia/Seoul)
+> Updated: 2026-12-20 (Asia/Seoul)
 
 ## Snapshot
 - pages_total: 124
-- urls_total(markdown): 1356
-- seen_urls(db): 767
+- urls_total(markdown): 1368
+- seen_urls(db): 776
 - allowlist_domains: 105
 - google_news_sites: 40
 - google_news_queries(lines): 20
@@ -33,27 +33,27 @@
 
 - C_current: 79  (actual accumulated scale (grows over time))
 - C_capacity: 100  (system capacity / coverage potential)
-- urls_total: 1356  (unique Markdown URLs, not independent facts)
-- seen_urls_db: 767  (dedupe DB size)
+- urls_total: 1368  (unique Markdown URLs, not independent facts)
+- seen_urls_db: 776  (dedupe DB size)
 - source_width: 100  (allowlist/sites/queries/yt)
 - work_pages: 17  (pages/works/*.md)
 - i18n: 100  (i18n query support)
 
-### D. Content quality heuristic: **30/100**
+### D. Content quality heuristic: **41/100**
 
 - placeholder: 0  (debt=462)
-- link_health: 0  (measured results and report age)
+- link_health: 55  (measured results and report age)
 - lint: 100  (actual findings)
 - provenance: 100  (official vs press vs secondary)
 - coverage_readiness: 0  (official coverage audit)
 
 ## Top URL-heavy pages (top 10)
-- 328: pages/reviewed-news.md
-- 223: pages/link-health.md
+- 333: pages/reviewed-news.md
+- 226: pages/link-health.md
 - 211: pages/pictorials/editorial.md
 - 206: pages/promotion-queue.md
+- 136: pages/candidate-pool.md
 - 130: pages/verification-queue.md
-- 130: pages/candidate-pool.md
 - 129: pages/youtube-archive.md
 - 124: pages/pictorials/by-year.md
 - 95: pages/notes/translation-love-filming-locations-google-maps.md

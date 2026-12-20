@@ -1,9 +1,9 @@
 {
   "kind": "daily",
   "executor": "github-actions",
-  "started_at": "2026-12-19T00:24:25+00:00",
-  "timestamp": "2026-12-19T00:33:25.684250+00:00",
-  "duration_seconds": 540.68,
+  "started_at": "2026-12-19T23:51:17+00:00",
+  "timestamp": "2026-12-20T00:00:05.994862+00:00",
+  "duration_seconds": 528.99,
   "status": "partial",
   "steps": [
     {
@@ -72,7 +72,7 @@
     },
     {
       "name": "RC_GNEWS_QUERIES",
-      "returncode": 1
+      "returncode": 0
     },
     {
       "name": "RC_GNEWS_SITES",
@@ -96,7 +96,7 @@
     },
     {
       "name": "RC_MAG_RSS",
-      "returncode": 0
+      "returncode": 1
     },
     {
       "name": "RC_MV_CAND",
@@ -120,7 +120,7 @@
     },
     {
       "name": "RC_PORTAL_NEWS",
-      "returncode": 0
+      "returncode": 1
     },
     {
       "name": "RC_PROMOTE_APP",
