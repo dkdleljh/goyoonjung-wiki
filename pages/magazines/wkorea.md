@@ -36,6 +36,8 @@
 
 - [배우 고윤정과 함께한 ‘티파니 하드웨어’ 캠페인](https://www.wkorea.com/2026/09/07/%eb%b0%b0%ec%9a%b0-%ea%b3%a0%ec%9c%a4%ec%a0%95%ea%b3%bc-%ed%95%a8%ea%bb%98%ed%95%9c-%ed%8b%b0%ed%8c%8c%eb%8b%88-%ed%95%98%eb%93%9c%ec%9b%a8%ec%96%b4-%ec%ba%a0%ed%8e%98%ec%9d%b8/)  _(출처: pictorials/editorial.md)_
 
+- [크리스마스 데이트, 고윤정처럼 '시럽 립' 해볼까요?](https://www.wkorea.com/2026/12/19/%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%eb%8d%b0%ec%9d%b4%ed%8a%b8-%ea%b3%a0%ec%9c%a4%ec%a0%95%ec%b2%98%eb%9f%bc-%ec%8b%9c%eb%9f%bd-%eb%a6%bd-%ed%95%b4%eb%b3%bc%ea%b9%8c%ec%9a%94/)  _(출처: pictorials/editorial.md)_
+
 - [고윤정이 '여친룩 장인'으로 주목받는 이유](https://www.wkorea.com/2025/04/23/%ec%82%ac%eb%9e%91%ec%8a%a4%eb%9f%bd%ea%b3%a0%eb%8f%84-%ec%bf%a8%ed%95%9c-%ea%b3%a0%ec%9c%a4%ec%a0%95%ed%91%9c-%ec%97%ac%ec%b9%9c%eb%a3%a9/)  _(출처: pictorials/editorial.md)_
 
 - ['라디오 샤넬'에 고윤정이 등장했다](https://www.wkorea.com/2024/05/17/%eb%9d%bc%eb%94%94%ec%98%a4-%ec%83%a4%eb%84%ac%ec%97%90-%ea%b3%a0%ec%9c%a4%ec%a0%95%ec%9d%b4-%eb%93%b1%ec%9e%a5%ed%96%88%eb%8b%a4/)  _(출처: pictorials/editorial.md)_
