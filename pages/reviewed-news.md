@@ -343,3 +343,9 @@
 - [고윤정, 니트 하나만 입어도 럭셔리! 강렬한 레드 니트 카디건으로 완성한 럭셔리 여행룩](https://v.daum.net/v/xhhAuxRfTd) · Daum · 내용은 원문 보도 기준
 - [Go Youn-jung turns Rome streets into her own Chanel runway - The Korea Times](https://www.koreatimes.co.kr/lifestyle/trends/20261219/go-youn-jung-turns-rome-streets-into-her-own-chanel-runway) · EN_ALL · 내용은 원문 보도 기준
 - [Go Youn-jung and Kim Do-hoon Praise Cha Seung-won as Perfect Guy](https://www.chosun.com/english/kpop-culture-en/2026/12/17/YDFGSJXRXBHSFLYJ6DENJ7X2UA) · EN_ALL · 내용은 원문 보도 기준
+- [고윤정, 국위선양 미모..C사 앰버서더 다운 ‘우아한 자태’](https://www.osen.co.kr/article/G1112924742) · OSEN · 내용은 원문 보도 기준
+- [演員高允貞分享車內照　紅色外套展現優雅氣質](https://www.starnewskorea.com/zh-hant/star/2026/12/18/2026121800463693492) · ZH_ALL · 내용은 원문 보도 기준
+- ['로마와 샤넬' 그리고 고윤정의 2027 샤넬 공방 컬렉션](https://www.elle.co.kr/article/1915293) · 엘르 코리아 │ ELLE KOREA · 내용은 원문 보도 기준
+- [Go Youn-jung and Kim Do-hoon praise Cha Seung-won’s family devotion](https://biz.chosun.com/en/en-entertainment/2026/12/17/RVO6IAFSL5APZB54Q4RT4X65AI) · EN_ALL · 내용은 원문 보도 기준
+- [Go Youn-jung shares stylish snapshots from European outing](https://biz.chosun.com/en/en-entertainment/2026/12/17/ZDGNHULP4RGV5B7WYL57ULIUOU) · EN_ALL · 내용은 원문 보도 기준
+- [고윤정, 올백 핀 꽂아도 색다르게 예쁘네 또…샤넬 범벅 눈길 ［★해시태그］](https://www.xportsnews.com/article/2230052) · 엑스포츠뉴스 · 내용은 원문 보도 기준

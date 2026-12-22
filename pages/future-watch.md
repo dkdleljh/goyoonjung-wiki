@@ -1,6 +1,6 @@
 # Future Watch (auto)
 
-> Updated: 2026-12-22 11:46 (Asia/Seoul)
+> Updated: 2026-12-22 18:07 (Asia/Seoul)
 
 ## Summary
 - future_candidates: 6
