@@ -1,11 +1,12 @@
 {
   "Allure Korea": {
-    "page": 2,
-    "checked_at": "2026-12-16T18:59:31.698388+00:00",
-    "next_scan": "2026-12-16T18:59:31.698388+00:00",
+    "page": 3,
+    "checked_at": "2026-12-22T16:56:56.810589+00:00",
+    "next_scan": "2026-12-22T16:56:56.810589+00:00",
     "status": "in_progress",
     "fingerprints": [
-      "031b84907683b9e67592bac40a8683717e640a5fe94611b4e789e22956ce3c91"
+      "031b84907683b9e67592bac40a8683717e640a5fe94611b4e789e22956ce3c91",
+      "da4c6f02b3d7237ca9e7557c0851c92c49de20ae90e7b5974555dd8c31c573a1"
     ],
     "items_added": 0,
     "years_observed": [
@@ -63,9 +64,9 @@
   },
   "Esquire Korea": {
     "page": 2,
-    "checked_at": "2026-12-16T18:59:31.698388+00:00",
-    "next_scan": "2026-12-16T18:59:31.698388+00:00",
-    "status": "in_progress",
+    "checked_at": "2026-12-22T16:56:56.810589+00:00",
+    "next_scan": "2026-12-22T17:56:56.810589+00:00",
+    "status": "retry_pending",
     "fingerprints": [
       "2f8b2de182bf5a1c8890d58c5591d3bdeed6d8beb301519b83283c97c36dd1b9"
     ],
@@ -171,12 +172,13 @@
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
   },
   "W Korea": {
-    "page": 2,
-    "checked_at": "2026-12-18T12:58:18.983245+00:00",
-    "next_scan": "2026-12-18T12:58:18.983245+00:00",
+    "page": 3,
+    "checked_at": "2026-12-22T16:56:56.810589+00:00",
+    "next_scan": "2026-12-22T16:56:56.810589+00:00",
     "status": "in_progress",
     "fingerprints": [
-      "8989de169c36c1442d858d58b5b445da583b799251d7fa5cb241438553c1512c"
+      "8989de169c36c1442d858d58b5b445da583b799251d7fa5cb241438553c1512c",
+      "66b3fb7db5d8b7017d1bcb917388b561f10508e7e2b07ef66c1f12ffbc77fec5"
     ],
     "items_added": 13,
     "years_observed": [
