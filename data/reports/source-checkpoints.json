@@ -24,10 +24,10 @@
     "last_success": "2026-12-19T22:17:18.309366+00:00"
   },
   "i18n:ZH_ALL": {
-    "last_attempt": "2026-12-19T22:17:18.904451+00:00",
+    "last_attempt": "2026-12-22T02:46:27.215575+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-19T22:17:18.904451+00:00"
+    "last_success": "2026-12-22T02:46:27.215575+00:00"
   },
   "official:about.netflix.com": {
     "last_attempt": "2026-12-22T01:34:56.020352+00:00",
@@ -100,9 +100,9 @@
     "last_success": "2026-12-22T01:34:58.967324+00:00"
   },
   "query:AWARDS": {
-    "last_attempt": "2026-12-19T00:31:57.209656+00:00",
-    "status": "success",
-    "failures": 0,
+    "last_attempt": "2026-12-22T02:46:09.313952+00:00",
+    "status": "failed",
+    "failures": 1,
     "last_success": "2026-12-19T00:31:57.209656+00:00"
   },
   "query:BROADCAST_PR": {
@@ -112,10 +112,10 @@
     "last_success": "2026-12-21T00:28:38.572780+00:00"
   },
   "query:CARROT": {
-    "last_attempt": "2026-12-19T00:31:56.641932+00:00",
+    "last_attempt": "2026-12-22T02:46:09.312620+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-19T00:31:56.641932+00:00"
+    "last_success": "2026-12-22T02:46:09.312620+00:00"
   },
   "query:DISCOVERY": {
     "last_attempt": "2026-12-21T19:10:57.538490+00:00",
@@ -124,10 +124,10 @@
     "last_success": "2026-12-21T19:10:57.538490+00:00"
   },
   "query:FASHION": {
-    "last_attempt": "2026-12-19T00:31:58.284728+00:00",
-    "status": "failed",
-    "failures": 2,
-    "last_success": "2026-12-17T01:51:45.371957+00:00"
+    "last_attempt": "2026-12-22T02:46:10.655790+00:00",
+    "status": "success",
+    "failures": 0,
+    "last_success": "2026-12-22T02:46:10.655790+00:00"
   },
   "query:GOODAL": {
     "last_attempt": "2026-12-21T19:10:57.317122+00:00",
@@ -166,10 +166,10 @@
     "last_success": "2026-12-20T06:34:18.619493+00:00"
   },
   "query:PURADAK": {
-    "last_attempt": "2026-12-19T00:31:56.418197+00:00",
+    "last_attempt": "2026-12-22T02:46:09.096091+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-19T00:31:56.418197+00:00"
+    "last_success": "2026-12-22T02:46:09.096091+00:00"
   },
   "query:RYO": {
     "last_attempt": "2026-12-21T00:28:39.368806+00:00",
@@ -184,10 +184,10 @@
     "last_success": "2026-12-20T06:34:19.402609+00:00"
   },
   "query:VARIETY_GENERAL": {
-    "last_attempt": "2026-12-19T23:56:42.938553+00:00",
+    "last_attempt": "2026-12-22T02:46:18.514860+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-19T23:56:42.938553+00:00"
+    "last_success": "2026-12-22T02:46:18.514860+00:00"
   },
   "query:VARIETY_TALK": {
     "last_attempt": "2026-12-21T00:28:38.346710+00:00",
@@ -196,10 +196,10 @@
     "last_success": "2026-12-21T00:28:38.346710+00:00"
   },
   "query:VARIETY_WORK": {
-    "last_attempt": "2026-12-19T23:56:41.263347+00:00",
+    "last_attempt": "2026-12-22T02:46:17.742071+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-19T23:56:41.263347+00:00"
+    "last_success": "2026-12-22T02:46:17.742071+00:00"
   },
   "query:VODANA": {
     "last_attempt": "2026-12-21T00:28:39.122833+00:00",
@@ -208,22 +208,22 @@
     "last_success": "2026-12-21T00:28:39.122833+00:00"
   },
   "query:WORKS": {
-    "last_attempt": "2026-12-19T23:56:40.651918+00:00",
+    "last_attempt": "2026-12-22T02:46:16.660634+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-19T23:56:40.651918+00:00"
+    "last_success": "2026-12-22T02:46:16.660634+00:00"
   },
   "query:YOUTUBE_CLIPS": {
-    "last_attempt": "2026-12-19T23:56:42.328600+00:00",
-    "status": "success",
-    "failures": 0,
+    "last_attempt": "2026-12-22T02:46:17.743180+00:00",
+    "status": "failed",
+    "failures": 1,
     "last_success": "2026-12-19T23:56:42.328600+00:00"
   },
   "site:about.netflix.com": {
-    "last_attempt": "2026-12-16T08:05:48.444350+00:00",
+    "last_attempt": "2026-12-22T02:46:07.705571+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-16T08:05:48.444350+00:00"
+    "last_success": "2026-12-22T02:46:07.705571+00:00"
   },
   "site:imnews.imbc.com": {
     "last_attempt": "2026-12-21T00:28:36.717688+00:00",
@@ -316,16 +316,16 @@
     "last_success": "2026-12-19T23:56:39.348820+00:00"
   },
   "site:www.disneyplus.com": {
-    "last_attempt": "2026-12-16T08:05:48.798363+00:00",
+    "last_attempt": "2026-12-22T02:46:08.150566+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-16T08:05:48.798363+00:00"
+    "last_success": "2026-12-22T02:46:08.150566+00:00"
   },
   "site:www.disneypluskr.com": {
-    "last_attempt": "2026-12-16T08:05:48.620385+00:00",
+    "last_attempt": "2026-12-22T02:46:07.950523+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-16T08:05:48.620385+00:00"
+    "last_success": "2026-12-22T02:46:07.950523+00:00"
   },
   "site:www.edaily.co.kr": {
     "last_attempt": "2026-12-18T00:35:20.661714+00:00",
@@ -418,10 +418,10 @@
     "last_success": "2026-12-17T23:41:57.152894+00:00"
   },
   "site:www.spotvnews.co.kr": {
-    "last_attempt": "2026-12-16T08:05:49.272455+00:00",
+    "last_attempt": "2026-12-22T02:46:08.579424+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-16T08:05:49.272455+00:00"
+    "last_success": "2026-12-22T02:46:08.579424+00:00"
   },
   "site:www.starnewskorea.com": {
     "last_attempt": "2026-12-16T09:32:08.933301+00:00",

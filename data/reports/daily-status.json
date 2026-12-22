@@ -1,9 +1,9 @@
 {
   "kind": "daily",
   "executor": "github-actions",
-  "started_at": "2026-12-21T00:22:19+00:00",
-  "timestamp": "2026-12-21T00:29:56.064373+00:00",
-  "duration_seconds": 457.06,
+  "started_at": "2026-12-22T02:39:15+00:00",
+  "timestamp": "2026-12-22T02:47:35.621580+00:00",
+  "duration_seconds": 500.62,
   "status": "partial",
   "steps": [
     {
@@ -72,7 +72,7 @@
     },
     {
       "name": "RC_GNEWS_QUERIES",
-      "returncode": 0
+      "returncode": 1
     },
     {
       "name": "RC_GNEWS_SITES",

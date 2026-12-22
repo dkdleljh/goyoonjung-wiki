@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-21 09:29 (Asia/Seoul)
+> Updated: 2026-12-22 11:46 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,8 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-22 · grade=A · ZH_ALL · [演員高允貞分享車內照紅色外套展現優雅氣質| STARNEWS - 스타뉴스](https://www.starnewskorea.com/zh-hant/star/2026/12/18/2026121800463693492)
+- 2026-12-22 · grade=A · 엘르 코리아 │ ELLE KOREA · ['로마와 샤넬' 그리고 고윤정의 2027 샤넬 공방 컬렉션 - 엘르 코리아 │ ELLE KOREA](https://www.elle.co.kr/article/1915293)
 - 2026-12-19 · grade=A · VARIETY_GENERAL · [고윤정x김도훈, 사적으로도 통화하는 사이라니.."차승원은 사기캐"('편스토랑') - OSEN](http://www.osen.co.kr/article/G1112924833)
 - 2026-12-19 · grade=A · W Korea · [크리스마스 데이트, 고윤정처럼 ‘시럽 립’ 해볼까요? - W Korea](https://www.wkorea.com/2026/12/19/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B3%A0%EC%9C%A4%EC%A0%95%EC%B2%98%EB%9F%BC-%EC%8B%9C%EB%9F%BD-%EB%A6%BD-%ED%95%B4%EB%B3%BC%EA%B9%8C%EC%9A%94)
 - 2026-12-18 · grade=A · EN_ALL · [Go Youn-jung and Kim Do-hoon praise Cha Seung-won’s family devotion - Chosunbiz](https://biz.chosun.com/en/en-entertainment/2026/12/17/RVO6IAFSL5APZB54Q4RT4X65AI)
@@ -209,5 +211,3 @@
 - 2026-10-20 · grade=A · 매일경제 · [고윤정 “‘무빙2’ 가슴 웅장해져...몸이 희수 기억” [화보] - 매일경제](https://mk.co.kr/amp/12180324)
 - 2026-10-19 · grade=A · 매일경제 · [고윤정, 대학 시절부터 ‘얼굴 천재’...10년 전 포스터에 “역시 모세의 기적” [MK★이슈] - 매일경제](https://mk.co.kr/amp/12179279)
 - 2026-10-19 · grade=A · 매일경제 · [“만석은 당연”…고윤정, 10년 전 대학축제 뒤집은 ‘미대 여신’ 시절 - 매일경제](https://mk.co.kr/amp/12179236)
-- 2026-10-19 · grade=A · 세계일보 · [고윤정, 10년 전 대학 축제 주점 포스터 등장…이미 여신 비주얼 "당연히 만석" - 세계일보](https://segye.com/ampView/20261019503806)
-- 2026-10-18 · grade=A · OSEN · [고윤정, 서울여대 모세의 기적 납득..주점 포스터 한장에 '성형설' 종결 [Oh!쎈 이슈] - OSEN](http://www.osen.co.kr/article/G1112894851)
