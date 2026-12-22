@@ -1752,3 +1752,11 @@
 - 링크(원문): https://www.harpersbazaar.co.kr/article/1914704
 - 상태: 원문 메타데이터 수집
 - id: https://www.harpersbazaar.co.kr/article/1914704
+
+- 날짜: (페이지 내 표기 확인 필요)
+- 매체: ELLE Korea
+- 구분: 화보/기사(공식 출처)
+- 제목: '로마와 샤넬' 그리고고윤정의 2027 샤넬 공방 컬렉션
+- 링크(원문): https://www.elle.co.kr/article/1915293
+- 상태: 원문 메타데이터 수집
+- id: https://www.elle.co.kr/article/1915293
