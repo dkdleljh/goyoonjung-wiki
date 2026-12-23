@@ -1,11 +1,11 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-22 11:46 (Asia/Seoul)
+> Updated: 2026-12-23 10:25 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2618
+- total_urls: 2625
 - S: 282
-- A: 1301
+- A: 1308
 - B: 614
 - BLOCK: 421
 
@@ -25,13 +25,13 @@
 | youtu.be | 69 | B:69 |
 | wkorea.com | 57 | A:57 |
 | biz.chosun.com | 54 | A:54 |
-| mk.co.kr | 41 | A:41 |
+| mk.co.kr | 42 | A:42 |
 | v.daum.net | 37 | A:37 |
 | chosun.com | 37 | A:37 |
 | mydaily.co.kr | 36 | A:36 |
 | news.jtbc.co.kr | 33 | S:33 |
+| osen.co.kr | 30 | A:30 |
 | news.sbs.co.kr | 29 | S:29 |
-| osen.co.kr | 28 | A:28 |
 | esquirekorea.co.kr | 27 | A:27 |
 | tvn.cjenm.com | 25 | S:25 |
 | xportsnews.com | 25 | A:25 |

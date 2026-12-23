@@ -1,10 +1,10 @@
 # 데일리 리포트
 
-> 갱신: 2026-12-22 11:47 (Asia/Seoul)
+> 갱신: 2026-12-23 10:26 (Asia/Seoul)
 
 ## 1) 최신 커밋
 
-- 41c5112 2026-12-22 10:36:03 +0900 docs: sync collected wiki content for website
+- 267b8e7 2026-12-23 01:57:26 +0900 docs: sync collected wiki content for website
 
 ## 2) 변경 파일(최근 커밋 기준)
 
@@ -129,7 +129,7 @@
 - docs/unmanned-collection-automation-roadmap.md
 - docs/ux-automation-system.md
 
-## 3) 오늘 실행 상태(news/2026-12-22.md)
+## 3) 오늘 실행 상태(news/2026-12-23.md)
 
 ## 실행 상태
 
@@ -143,11 +143,11 @@
 ## 5) KPI 스냅샷
 
 ## Daily Metrics
-- new_urls: 2
+- new_urls: 0
 - landed_urls: 0
-- duplicate_rate: 58.00% (29/50)
+- duplicate_rate: 35.29% (12/34)
 - collected_urls_by_source_grade (fact verification is separate):
   - S: 0
-  - A: 2
+  - A: 0
   - B: 0
 
