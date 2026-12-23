@@ -349,3 +349,6 @@
 - [Go Youn-jung and Kim Do-hoon praise Cha Seung-won’s family devotion](https://biz.chosun.com/en/en-entertainment/2026/12/17/RVO6IAFSL5APZB54Q4RT4X65AI) · EN_ALL · 내용은 원문 보도 기준
 - [Go Youn-jung shares stylish snapshots from European outing](https://biz.chosun.com/en/en-entertainment/2026/12/17/ZDGNHULP4RGV5B7WYL57ULIUOU) · EN_ALL · 내용은 원문 보도 기준
 - [고윤정, 올백 핀 꽂아도 색다르게 예쁘네 또…샤넬 범벅 눈길 ［★해시태그］](https://www.xportsnews.com/article/2230052) · 엑스포츠뉴스 · 내용은 원문 보도 기준
+- [コ・ユンジョン、欧州でまぶしい美貌…C社アンバサダーの優雅な姿](https://www.chosun.com/jp/culture-life-jp/2026/12/17/IYGUR7VLZZCTPNEZDTUJV2KQPA) · JA_CAST · 내용은 원문 보도 기준
+- [카리나 다음은 고윤정?…‘산타 고윤정’ 변신, 빨간 카디건 입고 유럽 거리 누볐다](https://www.sportsseoul.com/news/read/1657428) · 스포츠서울 · 내용은 원문 보도 기준
+- [고윤정, 샤넬 패션 완성한 레드 니트](https://www.topstarnews.net/news/articleView.html?idxno=16303455) · 톱스타뉴스 · 내용은 원문 보도 기준
