@@ -30,16 +30,16 @@
     "last_success": "2026-12-22T02:46:27.215575+00:00"
   },
   "official:about.netflix.com": {
-    "last_attempt": "2026-12-22T16:56:46.656676+00:00",
+    "last_attempt": "2026-12-23T02:33:35.760007+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-22T16:56:46.656676+00:00"
+    "last_success": "2026-12-23T02:33:35.760007+00:00"
   },
   "official:baeksangawards.co.kr": {
-    "last_attempt": "2026-12-22T16:56:56.571618+00:00",
-    "status": "failed",
-    "failures": 1,
-    "last_success": "2026-12-22T09:07:06.838910+00:00"
+    "last_attempt": "2026-12-23T02:33:40.125764+00:00",
+    "status": "success",
+    "failures": 0,
+    "last_success": "2026-12-23T02:33:40.125764+00:00"
   },
   "official:boucheron.com": {
     "last_attempt": "2026-12-22T16:56:56.575088+00:00",
@@ -58,46 +58,46 @@
     "failures": 4049
   },
   "official:cjenm.com": {
-    "last_attempt": "2026-12-22T16:56:56.568452+00:00",
+    "last_attempt": "2026-12-23T02:33:40.120863+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-22T16:56:56.568452+00:00"
+    "last_success": "2026-12-23T02:33:40.120863+00:00"
   },
   "official:clubclio.co.kr": {
-    "last_attempt": "2026-12-22T16:56:56.576148+00:00",
+    "last_attempt": "2026-12-23T02:33:40.129011+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-22T16:56:56.576148+00:00"
+    "last_success": "2026-12-23T02:33:40.129011+00:00"
   },
   "official:penshoppe.com": {
-    "last_attempt": "2026-12-22T16:56:56.577147+00:00",
+    "last_attempt": "2026-12-23T02:33:40.130600+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-22T16:56:56.577147+00:00"
+    "last_success": "2026-12-23T02:33:40.130600+00:00"
   },
   "official:thewaltdisneycompany.com": {
-    "last_attempt": "2026-12-22T16:56:56.569498+00:00",
+    "last_attempt": "2026-12-23T02:33:40.122582+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-22T16:56:56.569498+00:00"
+    "last_success": "2026-12-23T02:33:40.122582+00:00"
   },
   "official:tv.jtbc.co.kr": {
-    "last_attempt": "2026-12-22T16:56:56.566657+00:00",
-    "status": "failed",
-    "failures": 1,
-    "last_success": "2026-12-22T09:07:06.828776+00:00"
+    "last_attempt": "2026-12-23T02:33:40.118752+00:00",
+    "status": "success",
+    "failures": 0,
+    "last_success": "2026-12-23T02:33:40.118752+00:00"
   },
   "official:tving.com": {
-    "last_attempt": "2026-12-22T16:56:56.570522+00:00",
+    "last_attempt": "2026-12-23T02:33:40.124161+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-22T16:56:56.570522+00:00"
+    "last_success": "2026-12-23T02:33:40.124161+00:00"
   },
   "official:tvn.cjenm.com": {
-    "last_attempt": "2026-12-22T16:56:50.795116+00:00",
+    "last_attempt": "2026-12-23T02:33:37.721680+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-22T16:56:50.795116+00:00"
+    "last_success": "2026-12-23T02:33:37.721680+00:00"
   },
   "query:AWARDS": {
     "last_attempt": "2026-12-22T02:46:09.313952+00:00",
@@ -106,10 +106,10 @@
     "last_success": "2026-12-19T00:31:57.209656+00:00"
   },
   "query:BROADCAST_PR": {
-    "last_attempt": "2026-12-21T00:28:38.572780+00:00",
+    "last_attempt": "2026-12-23T02:34:02.517245+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-21T00:28:38.572780+00:00"
+    "last_success": "2026-12-23T02:34:02.517245+00:00"
   },
   "query:CARROT": {
     "last_attempt": "2026-12-22T02:46:09.312620+00:00",
@@ -172,10 +172,10 @@
     "last_success": "2026-12-22T02:46:09.096091+00:00"
   },
   "query:RYO": {
-    "last_attempt": "2026-12-21T00:28:39.368806+00:00",
+    "last_attempt": "2026-12-23T02:34:03.249086+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-21T00:28:39.368806+00:00"
+    "last_success": "2026-12-23T02:34:03.249086+00:00"
   },
   "query:VARIETY": {
     "last_attempt": "2026-12-23T01:25:30.181116+00:00",
@@ -190,10 +190,10 @@
     "last_success": "2026-12-22T02:46:18.514860+00:00"
   },
   "query:VARIETY_TALK": {
-    "last_attempt": "2026-12-21T00:28:38.346710+00:00",
+    "last_attempt": "2026-12-23T02:34:02.312261+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-21T00:28:38.346710+00:00"
+    "last_success": "2026-12-23T02:34:02.312261+00:00"
   },
   "query:VARIETY_WORK": {
     "last_attempt": "2026-12-22T02:46:17.742071+00:00",
@@ -202,10 +202,10 @@
     "last_success": "2026-12-22T02:46:17.742071+00:00"
   },
   "query:VODANA": {
-    "last_attempt": "2026-12-21T00:28:39.122833+00:00",
+    "last_attempt": "2026-12-23T02:34:02.990338+00:00",
     "status": "success",
     "failures": 0,
-    "last_success": "2026-12-21T00:28:39.122833+00:00"
+    "last_success": "2026-12-23T02:34:02.990338+00:00"
   },
   "query:WORKS": {
     "last_attempt": "2026-12-22T02:46:16.660634+00:00",
