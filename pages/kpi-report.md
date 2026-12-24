@@ -1,11 +1,11 @@
 # KPI Report (auto)
 
-> Updated: 2026-12-23 10:26 (Asia/Seoul)
+> Updated: 2026-12-24 10:32 (Asia/Seoul)
 
 ## Daily Metrics
 - new_urls: 0
 - landed_urls: 0
-- duplicate_rate: 35.29% (12/34)
+- duplicate_rate: 16.00% (4/25)
 - collected_urls_by_source_grade (fact verification is separate):
   - S: 0
   - A: 0
