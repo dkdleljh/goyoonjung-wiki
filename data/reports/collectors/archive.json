@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T01:57:15+09:00",
+  "checked_at": "2026-12-24T12:27:06+09:00",
   "status": "failed",
   "sources": [
     {
@@ -19,29 +19,29 @@
     {
       "name": "Arena",
       "url": "https://www.arenakorea.com/rss/allArticle.xml",
-      "scope": "historical pagination page 4",
+      "scope": "historical pagination page 5",
       "status": "success",
       "fetched": 50,
       "matched": 0,
       "warnings": [],
-      "page": 4,
-      "page_fingerprint": "d9d6920fba937137db23b84880a52718c2a122b0643eb9f140d75370fcd4a0b5",
-      "checked_at": "2026-12-18T21:58:26+09:00",
-      "last_success": "2026-12-18T21:58:26+09:00",
+      "page": 5,
+      "page_fingerprint": "ff0356f7742bed9862c8a8594d177cfb954ce7f3dd3428029d125aa03d3a5a3c",
+      "checked_at": "2026-12-24T12:27:06+09:00",
+      "last_success": "2026-12-24T12:27:06+09:00",
       "consecutive_failures": 0
     },
     {
       "name": "Cosmopolitan Korea",
       "url": "https://www.cosmopolitan.co.kr/search",
-      "scope": "historical pagination page 4",
+      "scope": "historical pagination page 5",
       "status": "success",
-      "fetched": 18,
-      "matched": 8,
+      "fetched": 3,
+      "matched": 1,
       "warnings": [],
-      "page": 4,
-      "page_fingerprint": "02a59a11d26021a8fca349dacceda02c68d4b7d7bd752e73dd9cdfff33e345a2",
-      "checked_at": "2026-12-18T21:58:26+09:00",
-      "last_success": "2026-12-18T21:58:26+09:00",
+      "page": 5,
+      "page_fingerprint": "ccc25fa61331ad4f9b7cc9eefdb678b97a6f8382e4f82e88d8aa32a0abc72918",
+      "checked_at": "2026-12-24T12:27:06+09:00",
+      "last_success": "2026-12-24T12:27:06+09:00",
       "consecutive_failures": 0
     },
     {
@@ -127,15 +127,15 @@
     {
       "name": "Singles",
       "url": "https://www.singleskorea.com/api/article-search",
-      "scope": "historical pagination page 2",
+      "scope": "historical pagination page 1",
       "status": "success",
-      "fetched": 0,
-      "matched": 0,
+      "fetched": 6,
+      "matched": 2,
       "warnings": [],
-      "page": 2,
-      "page_fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "checked_at": "2026-12-17T03:59:38+09:00",
-      "last_success": "2026-12-17T03:59:38+09:00",
+      "page": 1,
+      "page_fingerprint": "470c451523c53fae08fede665f38dff6f3f9698dd0570bbb080732d2a47e4d62",
+      "checked_at": "2026-12-24T12:27:06+09:00",
+      "last_success": "2026-12-24T12:27:06+09:00",
       "consecutive_failures": 0
     },
     {
