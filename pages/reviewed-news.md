@@ -352,3 +352,6 @@
 - [コ・ユンジョン、欧州でまぶしい美貌…C社アンバサダーの優雅な姿](https://www.chosun.com/jp/culture-life-jp/2026/12/17/IYGUR7VLZZCTPNEZDTUJV2KQPA) · JA_CAST · 내용은 원문 보도 기준
 - [카리나 다음은 고윤정?…‘산타 고윤정’ 변신, 빨간 카디건 입고 유럽 거리 누볐다](https://www.sportsseoul.com/news/read/1657428) · 스포츠서울 · 내용은 원문 보도 기준
 - [고윤정, 샤넬 패션 완성한 레드 니트](https://www.topstarnews.net/news/articleView.html?idxno=16303455) · 톱스타뉴스 · 내용은 원문 보도 기준
+- [입체감 살리는 '메이크업 참고용'이라는 고윤정 초근접 샷.zip](https://mydaily.co.kr/page/view/2026122114314854385) · 마이데일리 · 내용은 원문 보도 기준
+- [고윤정, 팬들 사랑에 시선 뺏겼는데&hellip;피묻은 손가락 '눈길'](https://mydaily.co.kr/page/view/2026122416260130423) · 마이데일리 · 내용은 원문 보도 기준
+- [이준영·임지연·박지훈·고윤정, '펀덱스 어워드 2026' 화제성 주연상 영예](https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQ4DKZRUG5TGGMTBGVRDCMTCG4) · Chosunbiz · 내용은 원문 보도 기준
