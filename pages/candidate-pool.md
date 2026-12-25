@@ -1,10 +1,15 @@
 # Candidate Pool (auto)
 
-> Updated: 2026-12-24 10:32 (Asia/Seoul)
+> Updated: 2026-12-25 10:25 (Asia/Seoul)
 
 B 등급 도메인 링크 보관소입니다. 자동 승격하지 않으며 수동 검증 대상으로만 유지합니다.
 
 ## Items
+- 2026-12-25 · grade=B · YOUTUBE_CLIPS · [고윤정 저음 놀린 김선호 본전도 못 찾은 이유 | 채널십오야 나불나불 - YouTube](https://www.youtube.com/watch?v=vbA2M-nIGUE)
+- 2026-12-25 · grade=B · YOUTUBE_CLIPS · [소개하다 멈춘 고윤정 김선호의 수습법 | 채널십오야 나불나불 - YouTube](https://www.youtube.com/watch?v=51cJA96AUqg)
+- 2026-12-25 · grade=B · YOUTUBE_CLIPS · [고윤정 "왜 대답 안 해?" 김선호를 홀린 주인공 | 채널십오야 나불나불 - YouTube](https://www.youtube.com/watch?v=2UApePCOhmI)
+- 2026-12-25 · grade=B · YOUTUBE_CLIPS · [예상하지 못한 반응들 #고윤정 - YouTube](https://www.youtube.com/watch?v=TEr78cl-dcE)
+- 2026-12-25 · grade=B · YOUTUBE_CLIPS · [고윤정이 대답하기 전 눈치부터 본 이유 - YouTube](https://www.youtube.com/watch?v=6TKz3IY1_Fo)
 - 2026-12-19 · grade=B · YOUTUBE_CLIPS · [[펀덱스어워드 2026] OTT 오리지널 드라마 여자 주연 | 고윤정 | 이 사랑 통역 되나요? | 20261216 방송 - YouTube](https://www.youtube.com/watch?v=y9vrDobv9a0)
 - 2026-12-19 · grade=B · YOUTUBE_CLIPS · [데뷔작이라는… #고윤정 #goyounjung #kdrama - YouTube](https://www.youtube.com/watch?v=lUU0p8uiIbM)
 - 2026-12-19 · grade=B · YOUTUBE_CLIPS · [Them🥹❤️ #CanThisLoveBeTranslated #이사랑통역되나요 #KimSeonho #김선호 #GoYounjung #고윤정 hojin cha muhee #kdrama - YouTube](https://www.youtube.com/watch?v=LpRdQtnbAGU)

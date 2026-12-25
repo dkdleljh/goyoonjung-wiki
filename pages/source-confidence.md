@@ -1,47 +1,47 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-24 10:31 (Asia/Seoul)
+> Updated: 2026-12-25 10:24 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2624
-- S: 277
-- A: 1301
-- B: 613
-- BLOCK: 433
+- total_urls: 2630
+- S: 280
+- A: 1308
+- B: 617
+- BLOCK: 425
 
 ## Top Hosts
 | host | urls | grade_counts |
 |---|---|---|
-| youtube.com | 525 | B:525 |
-| starnewskorea.com | 144 | A:144 |
-| marieclairekorea.com | 130 | A:130 |
-| kstar.kbs.co.kr | 126 | S:126 |
-| google.com | 120 | BLOCK:120 |
-| harpersbazaar.co.kr | 102 | A:102 |
-| elle.co.kr | 94 | A:94 |
-| maa.co.kr | 70 | BLOCK:70 |
-| youtu.be | 68 | B:68 |
+| youtube.com | 532 | B:532 |
+| starnewskorea.com | 137 | A:137 |
+| marieclairekorea.com | 132 | A:132 |
+| kstar.kbs.co.kr | 128 | S:128 |
+| google.com | 118 | BLOCK:118 |
+| harpersbazaar.co.kr | 99 | A:99 |
+| elle.co.kr | 93 | A:93 |
+| maa.co.kr | 72 | BLOCK:72 |
+| vogue.co.kr | 69 | A:69 |
 | cosmopolitan.co.kr | 68 | A:68 |
-| vogue.co.kr | 67 | A:67 |
-| wkorea.com | 57 | A:57 |
+| youtu.be | 65 | B:65 |
+| wkorea.com | 55 | A:55 |
 | biz.chosun.com | 54 | A:54 |
-| mk.co.kr | 46 | A:46 |
-| v.daum.net | 38 | A:38 |
-| chosun.com | 36 | A:36 |
-| mydaily.co.kr | 33 | A:33 |
-| news.jtbc.co.kr | 30 | S:30 |
-| news.sbs.co.kr | 29 | S:29 |
-| osen.co.kr | 29 | A:29 |
-| esquirekorea.co.kr | 28 | A:28 |
-| xportsnews.com | 26 | A:26 |
-| tving.com | 24 | S:24 |
+| mk.co.kr | 50 | A:50 |
+| v.daum.net | 37 | A:37 |
+| mydaily.co.kr | 35 | A:35 |
+| chosun.com | 34 | A:34 |
+| news.jtbc.co.kr | 33 | S:33 |
+| osen.co.kr | 31 | A:31 |
+| news.sbs.co.kr | 30 | S:30 |
+| xportsnews.com | 28 | A:28 |
+| esquirekorea.co.kr | 27 | A:27 |
 | tvn.cjenm.com | 24 | S:24 |
-| dkdleljh.github.io | 24 | BLOCK:24 |
-| topstarnews.net | 24 | A:24 |
+| tving.com | 23 | S:23 |
+| dkdleljh.github.io | 23 | BLOCK:23 |
+| topstarnews.net | 23 | A:23 |
+| sportschosun.com | 22 | A:22 |
 | enews.imbc.com | 21 | A:21 |
 | allurekorea.com | 21 | A:21 |
 | instagram.com | 20 | B:20 |
-| sportschosun.com | 20 | A:20 |
 
 ## Policy
 - S/A 출처는 자동 반영 후보입니다.
