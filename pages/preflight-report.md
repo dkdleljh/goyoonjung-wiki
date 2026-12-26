@@ -1,6 +1,6 @@
 # Automation Preflight Report (auto)
 
-> Updated: 2026-12-25 10:16 (Asia/Seoul)
+> Updated: 2026-12-26 10:06 (Asia/Seoul)
 
 ## Summary
 - status: WARN
@@ -13,6 +13,6 @@
 | .venv/bin/bandit | WARN | missing |
 | .venv/bin/pytest | WARN | missing |
 | Discord webhook | OK | configured |
-| disk free | OK | 87684 MiB |
+| disk free | OK | 87689 MiB |
 | run lock | WARN | present |
 | goyoonjung-wiki-daily.timer | WARN | not listed |

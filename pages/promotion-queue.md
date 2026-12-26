@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-25 10:24 (Asia/Seoul)
+> Updated: 2026-12-26 10:13 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,15 +11,10 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
-- 2026-12-25 · grade=A · 마이데일리 · [입체감 살리는 `메이크업 참고용`이라는 고윤정 초근접 샷.zip - 마이데일리](https://mydaily.co.kr/page/view/2026122114314854385)
-- 2026-12-24 · grade=A · 마이데일리 · [고윤정, 팬들 사랑에 시선 뺏겼는데…피묻은 손가락 `눈길` - 마이데일리](https://mydaily.co.kr/page/view/2026122416260130423)
+- 2026-12-26 · grade=A · EN_ALL · [From Park Jeong-min, the ‘Blue Dragon Awards Ex-Boyfriend,’ to Rom-Com Favorites Heo Nam-jun and Kim Seon-ho: A Look at Next Year’s New Shows - 파이낸셜뉴스](https://en.fnnews.com/news/202612241104068953)
 - 2026-12-19 · grade=A · VARIETY_GENERAL · [고윤정x김도훈, 사적으로도 통화하는 사이라니.."차승원은 사기캐"('편스토랑') - OSEN](http://www.osen.co.kr/article/G1112924833)
 - 2026-12-19 · grade=A · W Korea · [크리스마스 데이트, 고윤정처럼 ‘시럽 립’ 해볼까요? - W Korea](https://www.wkorea.com/2026/12/19/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B3%A0%EC%9C%A4%EC%A0%95%EC%B2%98%EB%9F%BC-%EC%8B%9C%EB%9F%BD-%EB%A6%BD-%ED%95%B4%EB%B3%BC%EA%B9%8C%EC%9A%94)
 - 2026-12-17 · grade=A · OSEN · [고윤정, 국위선양 미모..C사 앰버서더 다운 ‘우아한 자태’ - OSEN](http://www.osen.co.kr/article/G1112924742)
-- 2026-12-17 · grade=A · Chosunbiz · [이준영·임지연·박지훈·고윤정, '펀덱스 어워드 2026' 화제성 주연상 영예 - Chosunbiz](https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQ4DKZRUG5TGGMTBGVRDCMTCG4)
-- 2026-12-17 · grade=A · JA_ALL · [パク・ボゴム、3度目の「今年を輝かせたタレント」1位…キム・ジウォン、キム・ユジョン、ピョン・ウソクを抑える - 매일경제](https://www.mk.co.kr/jp/hot-issues/12235546)
-- 2026-12-17 · grade=A · JA_ALL · [［韓流］今年最も活躍したタレント パク・ボゴムが2年連続1位に - 聯合ニュース](https://m-jp.yna.co.kr/view/AJP20261216002700882)
-- 2026-12-16 · grade=A · EN_ALL · [Park Bo-gum Tops South Korea's Actor of the Year Survey for Third Time - 매일경제](https://www.mk.co.kr/en/hot-issues/12235546)
 - 2026-12-16 · grade=A · EN_ALL · [Park Bo-gum tops Gallup Korea TV actor survey for second straight year - Chosunbiz](https://biz.chosun.com/en/en-society/2026/12/16/IT5CXWFKPVEXPPLDVEMKTC3DWY)
 - 2026-12-16 · grade=A · 마이데일리 · [김선호, 고윤정 `통역`하더니…7년전 짝사랑 수지에 `현혹` [MD피플] - 마이데일리](https://mydaily.co.kr/page/view/2026121701150784837)
 - 2026-12-16 · grade=A · 스타뉴스 · [[#AAA2026] 김선호X고윤정, ‘처음부터 끝까지 시선을 떼지 못하는’ - 스타뉴스](https://www.starnewskorea.com/media/shorts/25346)
