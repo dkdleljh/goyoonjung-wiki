@@ -8,10 +8,10 @@
 | publication_to_first_fetch_p50_seconds | 63751.125619 |
 | publication_to_first_fetch_p95_seconds | 12974121.428597 |
 | sample_count | 2000 |
-| avg_execution_seconds | 22.04 |
+| avg_execution_seconds | 22.03 |
 | execution_p95_seconds | 85.3 |
 | fast_run_success_percent | 0.31 |
-| oldest_source_success_age_minutes | 49214.1 |
+| oldest_source_success_age_minutes | 49944.2 |
 | monitored_sources | 77 |
 | recall | 미측정 |
 | precision | 미측정 |
