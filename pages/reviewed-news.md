@@ -355,3 +355,6 @@
 - [입체감 살리는 '메이크업 참고용'이라는 고윤정 초근접 샷.zip](https://mydaily.co.kr/page/view/2026122114314854385) · 마이데일리 · 내용은 원문 보도 기준
 - [고윤정, 팬들 사랑에 시선 뺏겼는데&hellip;피묻은 손가락 '눈길'](https://mydaily.co.kr/page/view/2026122416260130423) · 마이데일리 · 내용은 원문 보도 기준
 - [이준영·임지연·박지훈·고윤정, '펀덱스 어워드 2026' 화제성 주연상 영예](https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQ4DKZRUG5TGGMTBGVRDCMTCG4) · Chosunbiz · 내용은 원문 보도 기준
+- [김선호, 고윤정 '통역'하더니&hellip;7년전 짝사랑 수지에 '현혹' ［MD피플］](https://mydaily.co.kr/page/view/2026121701150784837) · 마이데일리 · 내용은 원문 보도 기준
+- [［#AAA2026］ 김선호X고윤정, ‘처음부터 끝까지 시선을 떼지 못하는’](https://www.starnewskorea.com/media/shorts/25346) · 스타뉴스 · 내용은 원문 보도 기준
+- [김대호, 고윤정이 이상형이라더니.."드라마 보고 김지원으로 바뀌어"［아침마당］](https://www.starnewskorea.com/star/2026/12/15/2026121509132878496) · 스타뉴스 · 내용은 원문 보도 기준
