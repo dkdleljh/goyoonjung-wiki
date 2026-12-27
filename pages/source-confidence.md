@@ -1,44 +1,44 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-26 10:13 (Asia/Seoul)
+> Updated: 2026-12-27 09:46 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2629
-- S: 269
-- A: 1308
-- B: 625
+- total_urls: 2635
+- S: 265
+- A: 1320
+- B: 623
 - BLOCK: 427
 
 ## Top Hosts
 | host | urls | grade_counts |
 |---|---|---|
-| youtube.com | 538 | B:538 |
-| marieclairekorea.com | 131 | A:131 |
-| starnewskorea.com | 128 | A:128 |
-| kstar.kbs.co.kr | 122 | S:122 |
-| google.com | 116 | BLOCK:116 |
-| harpersbazaar.co.kr | 104 | A:104 |
-| elle.co.kr | 96 | A:96 |
-| cosmopolitan.co.kr | 76 | A:76 |
-| vogue.co.kr | 72 | A:72 |
-| maa.co.kr | 71 | BLOCK:71 |
-| youtu.be | 67 | B:67 |
-| wkorea.com | 56 | A:56 |
-| biz.chosun.com | 56 | A:56 |
-| mk.co.kr | 45 | A:45 |
-| v.daum.net | 39 | A:39 |
-| mydaily.co.kr | 33 | A:33 |
-| chosun.com | 33 | A:33 |
-| news.jtbc.co.kr | 30 | S:30 |
-| news.sbs.co.kr | 29 | S:29 |
-| osen.co.kr | 29 | A:29 |
-| xportsnews.com | 28 | A:28 |
-| esquirekorea.co.kr | 27 | A:27 |
-| dkdleljh.github.io | 25 | BLOCK:25 |
-| tvn.cjenm.com | 24 | S:24 |
+| youtube.com | 537 | B:537 |
+| starnewskorea.com | 131 | A:131 |
+| marieclairekorea.com | 128 | A:128 |
+| kstar.kbs.co.kr | 124 | S:124 |
+| google.com | 120 | BLOCK:120 |
+| harpersbazaar.co.kr | 103 | A:103 |
+| elle.co.kr | 94 | A:94 |
+| maa.co.kr | 72 | BLOCK:72 |
+| cosmopolitan.co.kr | 71 | A:71 |
+| vogue.co.kr | 70 | A:70 |
+| youtu.be | 66 | B:66 |
+| biz.chosun.com | 65 | A:65 |
+| wkorea.com | 53 | A:53 |
+| mk.co.kr | 44 | A:44 |
+| mydaily.co.kr | 39 | A:39 |
+| v.daum.net | 36 | A:36 |
+| chosun.com | 35 | A:35 |
+| osen.co.kr | 35 | A:35 |
+| xportsnews.com | 32 | A:32 |
+| news.jtbc.co.kr | 27 | S:27 |
+| news.sbs.co.kr | 27 | S:27 |
+| esquirekorea.co.kr | 25 | A:25 |
+| dkdleljh.github.io | 24 | BLOCK:24 |
 | allurekorea.com | 24 | A:24 |
-| tving.com | 23 | S:23 |
-| topstarnews.net | 23 | A:23 |
+| tvn.cjenm.com | 23 | S:23 |
+| tving.com | 22 | S:22 |
+| topstarnews.net | 22 | A:22 |
 | instagram.com | 20 | B:20 |
 | enews.imbc.com | 20 | A:20 |
 | sportschosun.com | 19 | A:19 |

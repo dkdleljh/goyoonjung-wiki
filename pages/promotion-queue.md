@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-26 10:13 (Asia/Seoul)
+> Updated: 2026-12-27 09:46 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,15 +11,9 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
-- 2026-12-26 · grade=A · EN_ALL · [From Park Jeong-min, the ‘Blue Dragon Awards Ex-Boyfriend,’ to Rom-Com Favorites Heo Nam-jun and Kim Seon-ho: A Look at Next Year’s New Shows - 파이낸셜뉴스](https://en.fnnews.com/news/202612241104068953)
 - 2026-12-19 · grade=A · VARIETY_GENERAL · [고윤정x김도훈, 사적으로도 통화하는 사이라니.."차승원은 사기캐"('편스토랑') - OSEN](http://www.osen.co.kr/article/G1112924833)
 - 2026-12-19 · grade=A · W Korea · [크리스마스 데이트, 고윤정처럼 ‘시럽 립’ 해볼까요? - W Korea](https://www.wkorea.com/2026/12/19/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B3%A0%EC%9C%A4%EC%A0%95%EC%B2%98%EB%9F%BC-%EC%8B%9C%EB%9F%BD-%EB%A6%BD-%ED%95%B4%EB%B3%BC%EA%B9%8C%EC%9A%94)
 - 2026-12-17 · grade=A · OSEN · [고윤정, 국위선양 미모..C사 앰버서더 다운 ‘우아한 자태’ - OSEN](http://www.osen.co.kr/article/G1112924742)
-- 2026-12-16 · grade=A · EN_ALL · [Park Bo-gum tops Gallup Korea TV actor survey for second straight year - Chosunbiz](https://biz.chosun.com/en/en-society/2026/12/16/IT5CXWFKPVEXPPLDVEMKTC3DWY)
-- 2026-12-16 · grade=A · 마이데일리 · [김선호, 고윤정 `통역`하더니…7년전 짝사랑 수지에 `현혹` [MD피플] - 마이데일리](https://mydaily.co.kr/page/view/2026121701150784837)
-- 2026-12-16 · grade=A · 스타뉴스 · [[#AAA2026] 김선호X고윤정, ‘처음부터 끝까지 시선을 떼지 못하는’ - 스타뉴스](https://www.starnewskorea.com/media/shorts/25346)
-- 2026-12-15 · grade=A · 뉴스엔 · [김대호, 이상형 고윤정→♥김지원으로 변경 “‘닥터X’ 보고 바뀌었다”(아침마당) - 뉴스엔](https://www.newsen.com/news_view.php?uid=202612151056510310&code=100100)
-- 2026-12-15 · grade=A · 스타뉴스 · [김대호, 고윤정이 이상형이라더니.."드라마 보고 김지원으로 바뀌어"[아침마당] - 스타뉴스](https://www.starnewskorea.com/star/2026/12/15/2026121509132878496)
 - 2026-12-14 · grade=A · JA_ALL · [「コ・ユンジョンかと思った」ホン・ヒョニ、合ってる？ 体重の先頭の桁が入れ替わって…磨きのかかった美貌 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/10/2026121009280397545)
 - 2026-12-14 · grade=A · JA_ALL · [コ・ユンジョン、AAA 2026で3冠 ドレス姿の写真公開 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/13/2026121309525931067)
 - 2026-12-14 · grade=A · JA_ALL · [独占 リセンヌ、コ・ユンジョンと「AAA 2026」で再会 受賞も祝福【AAA 2026 ビハインド】 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/12/2026121120282050649)

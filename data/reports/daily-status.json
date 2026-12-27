@@ -1,9 +1,9 @@
 {
   "kind": "daily",
   "executor": "github-actions",
-  "started_at": "2026-12-26T01:06:10+00:00",
-  "timestamp": "2026-12-26T01:14:28.889420+00:00",
-  "duration_seconds": 498.89,
+  "started_at": "2026-12-27T00:39:34+00:00",
+  "timestamp": "2026-12-27T00:47:32.465615+00:00",
+  "duration_seconds": 478.47,
   "status": "partial",
   "steps": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "name": "RC_LINK",
-      "returncode": 0
+      "returncode": 1
     },
     {
       "name": "RC_MAG_RSS",
