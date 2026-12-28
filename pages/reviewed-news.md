@@ -358,3 +358,8 @@
 - [김선호, 고윤정 '통역'하더니&hellip;7년전 짝사랑 수지에 '현혹' ［MD피플］](https://mydaily.co.kr/page/view/2026121701150784837) · 마이데일리 · 내용은 원문 보도 기준
 - [［#AAA2026］ 김선호X고윤정, ‘처음부터 끝까지 시선을 떼지 못하는’](https://www.starnewskorea.com/media/shorts/25346) · 스타뉴스 · 내용은 원문 보도 기준
 - [김대호, 고윤정이 이상형이라더니.."드라마 보고 김지원으로 바뀌어"［아침마당］](https://www.starnewskorea.com/star/2026/12/15/2026121509132878496) · 스타뉴스 · 내용은 원문 보도 기준
+- [「コ・ユンジョンかと思った」ホン・ヒョニ、合ってる？ 体重の先頭の桁が入れ替わって…磨きのかかった美貌](https://www.starnewskorea.com/ja/star/2026/12/10/2026121009280397545) · JA_ALL · 내용은 원문 보도 기준
+- [コ・ユンジョン、AAA 2026で3冠　ドレス姿の写真公開](https://www.starnewskorea.com/ja/star/2026/12/13/2026121309525931067) · JA_ALL · 내용은 원문 보도 기준
+- [［独自］ RESCENE ジェナ、AAA 2026でコ・ユンジョンと再会　温かな交流に注目【AAA 2026 ビハインド】](https://www.starnewskorea.com/ja/star/2026/12/12/2026121120282050649) · JA_ALL · 내용은 원문 보도 기준
+- [「AAA2026」 コ・ユンジョン、「絶世美人の祝福が絶えない」リアクション集zip ［AAA2026］](https://www.starnewskorea.com/ja/music/2026/12/10/2026121014401920664) · JA_ALL · 내용은 원문 보도 기준
+- [고윤정, 한 줌 허리라인 드러낸 딱 붙는 드레스…미모 클래스가 "AAA"](https://biz.chosun.com/entertainment/tv/2026/12/13/HFQTAZBZHE2GEMZSGY4WENZQMU?outputType=amp) · WORKS · 내용은 원문 보도 기준
