@@ -1,47 +1,47 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-27 09:46 (Asia/Seoul)
+> Updated: 2026-12-28 10:05 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2635
-- S: 265
-- A: 1320
-- B: 623
-- BLOCK: 427
+- total_urls: 2640
+- S: 266
+- A: 1338
+- B: 618
+- BLOCK: 418
 
 ## Top Hosts
 | host | urls | grade_counts |
 |---|---|---|
-| youtube.com | 537 | B:537 |
-| starnewskorea.com | 131 | A:131 |
-| marieclairekorea.com | 128 | A:128 |
+| youtube.com | 534 | B:534 |
+| marieclairekorea.com | 130 | A:130 |
+| starnewskorea.com | 126 | A:126 |
 | kstar.kbs.co.kr | 124 | S:124 |
-| google.com | 120 | BLOCK:120 |
-| harpersbazaar.co.kr | 103 | A:103 |
-| elle.co.kr | 94 | A:94 |
-| maa.co.kr | 72 | BLOCK:72 |
-| cosmopolitan.co.kr | 71 | A:71 |
-| vogue.co.kr | 70 | A:70 |
-| youtu.be | 66 | B:66 |
-| biz.chosun.com | 65 | A:65 |
-| wkorea.com | 53 | A:53 |
-| mk.co.kr | 44 | A:44 |
-| mydaily.co.kr | 39 | A:39 |
-| v.daum.net | 36 | A:36 |
-| chosun.com | 35 | A:35 |
-| osen.co.kr | 35 | A:35 |
-| xportsnews.com | 32 | A:32 |
+| google.com | 113 | BLOCK:113 |
+| harpersbazaar.co.kr | 108 | A:108 |
+| elle.co.kr | 99 | A:99 |
+| cosmopolitan.co.kr | 72 | A:72 |
+| maa.co.kr | 70 | BLOCK:70 |
+| vogue.co.kr | 68 | A:68 |
+| biz.chosun.com | 66 | A:66 |
+| youtu.be | 64 | B:64 |
+| wkorea.com | 52 | A:52 |
+| mk.co.kr | 47 | A:47 |
+| v.daum.net | 43 | A:43 |
+| mydaily.co.kr | 42 | A:42 |
+| chosun.com | 38 | A:38 |
+| osen.co.kr | 36 | A:36 |
 | news.jtbc.co.kr | 27 | S:27 |
 | news.sbs.co.kr | 27 | S:27 |
-| esquirekorea.co.kr | 25 | A:25 |
+| xportsnews.com | 27 | A:27 |
+| esquirekorea.co.kr | 26 | A:26 |
+| tvn.cjenm.com | 24 | S:24 |
 | dkdleljh.github.io | 24 | BLOCK:24 |
-| allurekorea.com | 24 | A:24 |
-| tvn.cjenm.com | 23 | S:23 |
-| tving.com | 22 | S:22 |
-| topstarnews.net | 22 | A:22 |
+| tving.com | 23 | S:23 |
+| allurekorea.com | 23 | A:23 |
+| topstarnews.net | 23 | A:23 |
+| enews.imbc.com | 22 | A:22 |
 | instagram.com | 20 | B:20 |
-| enews.imbc.com | 20 | A:20 |
-| sportschosun.com | 19 | A:19 |
+| sportschosun.com | 20 | A:20 |
 
 ## Policy
 - S/A 출처는 자동 반영 후보입니다.

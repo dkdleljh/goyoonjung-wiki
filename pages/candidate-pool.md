@@ -1,10 +1,18 @@
 # Candidate Pool (auto)
 
-> Updated: 2026-12-27 09:47 (Asia/Seoul)
+> Updated: 2026-12-28 10:05 (Asia/Seoul)
 
 B 등급 도메인 링크 보관소입니다. 자동 승격하지 않으며 수동 검증 대상으로만 유지합니다.
 
 ## Items
+- 2026-12-28 · grade=B · YOUTUBE_CLIPS · [필터 없이 말하는 고윤정 TOP5 - YouTube](https://www.youtube.com/watch?v=6VGcip-TnsI)
+- 2026-12-28 · grade=B · YOUTUBE_CLIPS · [어릴 때 발레까지 배운 고윤정에게 가족이 한 말ㅋㅋㅋ - YouTube](https://www.youtube.com/watch?v=VBRWQjCl6BE)
+- 2026-12-28 · grade=B · YOUTUBE_CLIPS · [외국어는 맞히는데 루트에서 멈춘 고윤정ㅋㅋ - YouTube](https://www.youtube.com/watch?v=nS3Vl9El-9c)
+- 2026-12-28 · grade=B · YOUTUBE_CLIPS · [고윤정의 털털함 #예능 #고윤정 #장도연 #shorts - YouTube](https://www.youtube.com/watch?v=46utbKQGAiA)
+- 2026-12-28 · grade=B · YOUTUBE_CLIPS · [드라마 소개하던 김선호 고윤정이 다급해진 순간 | 나영석의 나불나불 - YouTube](https://www.youtube.com/watch?v=BLV6SeuhwiA)
+- 2026-12-28 · grade=B · YOUTUBE_CLIPS · [김선호 예능 본 고윤정이 놀리다가 건넨 사과 | 나영석의 나불나불 - YouTube](https://www.youtube.com/watch?v=2Hv2v_Vwbm0)
+- 2026-12-28 · grade=B · YOUTUBE_CLIPS · [고윤정만 신난 심리테스트 김선호가 찾은 살길 | 채널십오야 나불나불 - YouTube](https://www.youtube.com/watch?v=9ByrG3u317k)
+- 2026-12-28 · grade=B · YOUTUBE_CLIPS · [홍보만 시키면 고장 나는 고윤정과 옆에서 더 바쁜 김선호 | 고윤정 하이라이트3 - YouTube](https://www.youtube.com/watch?v=jijblDpTBpY)
 - 2026-12-25 · grade=B · YOUTUBE_CLIPS · [고윤정 저음 놀린 김선호 본전도 못 찾은 이유 | 채널십오야 나불나불 - YouTube](https://www.youtube.com/watch?v=vbA2M-nIGUE)
 - 2026-12-25 · grade=B · YOUTUBE_CLIPS · [소개하다 멈춘 고윤정 김선호의 수습법 | 채널십오야 나불나불 - YouTube](https://www.youtube.com/watch?v=51cJA96AUqg)
 - 2026-12-25 · grade=B · YOUTUBE_CLIPS · [고윤정 "왜 대답 안 해?" 김선호를 홀린 주인공 | 채널십오야 나불나불 - YouTube](https://www.youtube.com/watch?v=2UApePCOhmI)
