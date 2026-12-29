@@ -1,11 +1,11 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-28 10:05 (Asia/Seoul)
+> Updated: 2026-12-29 12:46 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2640
+- total_urls: 2652
 - S: 266
-- A: 1338
+- A: 1350
 - B: 618
 - BLOCK: 418
 
@@ -14,7 +14,7 @@
 |---|---|---|
 | youtube.com | 534 | B:534 |
 | marieclairekorea.com | 130 | A:130 |
-| starnewskorea.com | 126 | A:126 |
+| starnewskorea.com | 127 | A:127 |
 | kstar.kbs.co.kr | 124 | S:124 |
 | google.com | 113 | BLOCK:113 |
 | harpersbazaar.co.kr | 108 | A:108 |
@@ -26,8 +26,8 @@
 | youtu.be | 64 | B:64 |
 | wkorea.com | 52 | A:52 |
 | mk.co.kr | 47 | A:47 |
+| mydaily.co.kr | 44 | A:44 |
 | v.daum.net | 43 | A:43 |
-| mydaily.co.kr | 42 | A:42 |
 | chosun.com | 38 | A:38 |
 | osen.co.kr | 36 | A:36 |
 | news.jtbc.co.kr | 27 | S:27 |
@@ -40,8 +40,8 @@
 | allurekorea.com | 23 | A:23 |
 | topstarnews.net | 23 | A:23 |
 | enews.imbc.com | 22 | A:22 |
+| isplus.com | 21 | A:21 |
 | instagram.com | 20 | B:20 |
-| sportschosun.com | 20 | A:20 |
 
 ## Policy
 - S/A 출처는 자동 반영 후보입니다.

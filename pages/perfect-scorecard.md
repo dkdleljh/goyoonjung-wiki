@@ -1,11 +1,11 @@
 # Operational Scorecard (auto)
 
-> Updated: 2026-12-28 (Asia/Seoul)
+> Updated: 2026-12-29 (Asia/Seoul)
 
 ## Snapshot
 - pages_total: 124
-- urls_total(markdown): 1368
-- seen_urls(db): 799
+- urls_total(markdown): 1380
+- seen_urls(db): 811
 - allowlist_domains: 105
 - google_news_sites: 40
 - google_news_queries(lines): 20
@@ -33,8 +33,8 @@
 
 - C_current: 79  (actual accumulated scale (grows over time))
 - C_capacity: 100  (system capacity / coverage potential)
-- urls_total: 1368  (unique Markdown URLs, not independent facts)
-- seen_urls_db: 799  (dedupe DB size)
+- urls_total: 1380  (unique Markdown URLs, not independent facts)
+- seen_urls_db: 811  (dedupe DB size)
 - source_width: 100  (allowlist/sites/queries/yt)
 - work_pages: 17  (pages/works/*.md)
 - i18n: 100  (i18n query support)
@@ -48,10 +48,10 @@
 - coverage_readiness: 0  (official coverage audit)
 
 ## Top URL-heavy pages (top 10)
-- 353: pages/reviewed-news.md
+- 358: pages/reviewed-news.md
 - 243: pages/link-health.md
 - 213: pages/pictorials/editorial.md
-- 192: pages/promotion-queue.md
+- 199: pages/promotion-queue.md
 - 149: pages/candidate-pool.md
 - 130: pages/verification-queue.md
 - 129: pages/youtube-archive.md

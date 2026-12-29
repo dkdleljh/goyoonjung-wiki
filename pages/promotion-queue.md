@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-28 10:05 (Asia/Seoul)
+> Updated: 2026-12-29 12:46 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,14 +11,21 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-29 · grade=A · 스포츠동아 · [이병헌·이동욱·고윤정…이모개 데뷔작 ‘남벌’ 초호화 라인업 - 스포츠동아](https://sports.donga.com/ent/article/all/20261229/135281270/1)
+- 2026-12-29 · grade=A · 뉴스1 · [크랭크업 '남벌', 이병헌·이동욱·고윤정·이도현·우즈 등 캐스팅 라인업 - 뉴스1](https://www.news1.kr/entertain/movie/6401072)
+- 2026-12-29 · grade=A · 마이데일리 · [`SM 소속 배우` 조준영, `남벌` 캐스팅…이병헌·고윤정과 호흡 - 마이데일리](https://www.mydaily.co.kr/page/view/2026122910015581074)
+- 2026-12-29 · grade=A · 이데일리 · [이병헌→고윤정 '남벌', 23일 크랭크인…이모개 감독 첫 연출작 - 이데일리](https://www.edaily.co.kr/News/Read?newsId=03116006645683440&mediaCodeNo=257)
+- 2026-12-29 · grade=A · 디스패치 · [이병헌·이동욱·고윤정, 무협 앙상블...'남벌', 본격 촬영 돌입 - 디스패치](https://www.dispatch.co.kr/2352753)
+- 2026-12-29 · grade=A · 일간스포츠 · [이병헌·이동욱→고윤정·이도현…‘남벌’ 시상식 라인업 완성 - 일간스포츠](https://isplus.com/article/view/isp202612290007)
+- 2026-12-29 · grade=A · 아주경제 · [이모개 촬영감독 연출 데뷔작 '남벌', 이병헌·이동욱·고윤정 합류…23일 크랭크인 - 아주경제](https://www.ajunews.com/view/20261229090536568)
+- 2026-12-29 · grade=A · 스포츠서울 · [‘남벌’ 이병헌→고윤정, 마침내 대마도로 향한다 - 스포츠서울](https://www.sportsseoul.com/news/read/1659303)
+- 2026-12-29 · grade=A · 스포츠동아 · [이병헌·이동욱·고윤정·이도현·이광수·이상이·우즈 뭉쳤다…‘남벌’ 크랭크인 - 스포츠동아](https://sports.donga.com/ent/article/all/20261229/135281000/1)
+- 2026-12-29 · grade=A · 스타뉴스 · [[공식] 이상이 'AAA' 수상 이어 겹경사..이병헌·고윤정과 '남벌' 합류 - 스타뉴스](https://www.starnewskorea.com/movie/2026/12/29/2026122909053574829)
+- 2026-12-29 · grade=A · 마이데일리 · [[공식] 이병헌→고윤정 초호화 캐스팅…`남벌` 23일 크랭크인 - 마이데일리](https://www.mydaily.co.kr/page/view/2026122908222246289)
+- 2026-12-29 · grade=A · 싱글리스트 · [이병헌·이동욱·고윤정·이도현, ‘남벌’ 대본리딩 현장 공개...23일 크랭크인 - 싱글리스트](https://www.slist.kr/news/articleView.html?idxno=793248)
 - 2026-12-19 · grade=A · VARIETY_GENERAL · [고윤정x김도훈, 사적으로도 통화하는 사이라니.."차승원은 사기캐"('편스토랑') - OSEN](http://www.osen.co.kr/article/G1112924833)
 - 2026-12-19 · grade=A · W Korea · [크리스마스 데이트, 고윤정처럼 ‘시럽 립’ 해볼까요? - W Korea](https://www.wkorea.com/2026/12/19/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B3%A0%EC%9C%A4%EC%A0%95%EC%B2%98%EB%9F%BC-%EC%8B%9C%EB%9F%BD-%EB%A6%BD-%ED%95%B4%EB%B3%BC%EA%B9%8C%EC%9A%94)
 - 2026-12-17 · grade=A · OSEN · [고윤정, 국위선양 미모..C사 앰버서더 다운 ‘우아한 자태’ - OSEN](http://www.osen.co.kr/article/G1112924742)
-- 2026-12-14 · grade=A · JA_ALL · [「コ・ユンジョンかと思った」ホン・ヒョニ、合ってる？ 体重の先頭の桁が入れ替わって…磨きのかかった美貌 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/10/2026121009280397545)
-- 2026-12-14 · grade=A · JA_ALL · [コ・ユンジョン、AAA 2026で3冠 ドレス姿の写真公開 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/13/2026121309525931067)
-- 2026-12-14 · grade=A · JA_ALL · [独占 リセンヌ、コ・ユンジョンと「AAA 2026」で再会 受賞も祝福【AAA 2026 ビハインド】 - 스타뉴스](https://www.starnewskorea.com/ja/star/2026/12/12/2026121120282050649)
-- 2026-12-14 · grade=A · JA_ALL · [「AAA2026」 コ・ユンジョン、「絶世美人の祝福が絶えない」リアクション集zip [AAA2026] - 스타뉴스](https://www.starnewskorea.com/ja/music/2026/12/10/2026121014401920664)
-- 2026-12-14 · grade=A · WORKS · [고윤정, 한 줌 허리라인 드러낸 딱 붙는 드레스…미모 클래스가 "AAA" - Chosunbiz](https://biz.chosun.com/entertainment/tv/2026/12/13/HFQTAZBZHE2GEMZSGY4WENZQMU?outputType=amp)
 - 2026-12-14 · grade=A · 뉴스1 · [고윤정, 작은 얼굴에 '뼈말라' 몸매…독보적 미모 [N샷] - 뉴스1](https://www.news1.kr/entertain/celebrity-topic/6386517)
 - 2026-12-14 · grade=A · EN_CAST · [Kim Seon-ho Wins Grand Prize, "Best Actor (OTT)," at AAA 2026 [Video] - 스타뉴스](https://www.starnewskorea.com/en/music/2026/12/10/2026121013093219799)
 - 2026-12-14 · grade=A · EN_ALL · [Go Youn-jung Shares Mirror Selfies After 3 Wins at AAA 2026 - 스타뉴스](https://www.starnewskorea.com/en/star/2026/12/13/2026121309525931067)
