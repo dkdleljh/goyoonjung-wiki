@@ -11,7 +11,7 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
-- 2026-12-29 · grade=A · 스포츠동아 · [이병헌·이동욱·고윤정…이모개 데뷔작 ‘남벌’ 초호화 라인업 - 스포츠동아](https://sports.donga.com/ent/article/all/20261229/135281270/1)
+- 2026-12-29 · grade=A · 스포츠동아 · [이병헌·이동욱·고윤정…이모개 데뷔작 ‘남벌’ 초호화 라인업 - 스포츠동아](https://sports.donga.com/ent/article/all/20261229/135281270/1) <!-- Broken/404: 2026-12-29 -->
 - 2026-12-29 · grade=A · 뉴스1 · [크랭크업 '남벌', 이병헌·이동욱·고윤정·이도현·우즈 등 캐스팅 라인업 - 뉴스1](https://www.news1.kr/entertain/movie/6401072)
 - 2026-12-29 · grade=A · 마이데일리 · [`SM 소속 배우` 조준영, `남벌` 캐스팅…이병헌·고윤정과 호흡 - 마이데일리](https://www.mydaily.co.kr/page/view/2026122910015581074)
 - 2026-12-29 · grade=A · 이데일리 · [이병헌→고윤정 '남벌', 23일 크랭크인…이모개 감독 첫 연출작 - 이데일리](https://www.edaily.co.kr/News/Read?newsId=03116006645683440&mediaCodeNo=257)
