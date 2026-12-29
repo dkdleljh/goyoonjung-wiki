@@ -363,3 +363,9 @@
 - [［独自］ RESCENE ジェナ、AAA 2026でコ・ユンジョンと再会　温かな交流に注目【AAA 2026 ビハインド】](https://www.starnewskorea.com/ja/star/2026/12/12/2026121120282050649) · JA_ALL · 내용은 원문 보도 기준
 - [「AAA2026」 コ・ユンジョン、「絶世美人の祝福が絶えない」リアクション集zip ［AAA2026］](https://www.starnewskorea.com/ja/music/2026/12/10/2026121014401920664) · JA_ALL · 내용은 원문 보도 기준
 - [고윤정, 한 줌 허리라인 드러낸 딱 붙는 드레스…미모 클래스가 "AAA"](https://biz.chosun.com/entertainment/tv/2026/12/13/HFQTAZBZHE2GEMZSGY4WENZQMU?outputType=amp) · WORKS · 내용은 원문 보도 기준
+- [［공식］ 조준영, 영화 ‘남벌’ 합류…이병헌·이동욱·고윤정과 호흡](https://sports.donga.com/ent/article/all/20261229/135287483/1) · 스포츠동아 · 내용은 원문 보도 기준
+- [［포토］ 리센느 제나, 신라 고윤정](https://enews.imbc.com/News/ViewAmp/529869) · iMBC 연예 · 내용은 원문 보도 기준
+- ['남벌', 이병헌부터 고윤정·이도현·우즈까지…초호화 군단 첫 촬영](https://www.dailian.co.kr/news/view/1733009/%EB%82%A8%EB%B2%8C-%EC%9D%B4%EB%B3%91%ED%97%8C-%EA%B3%A0%EC%9C%A4%EC%A0%95%EC%9D%B4%EB%8F%84%ED%98%84%EC%9A%B0%EC%A6%88%EA%B9%8C%EC%A7%80%EC%B4%88%ED%98%B8%ED%99%94-2026) · 데일리안 · 내용은 원문 보도 기준
+- [이병헌·이동욱·고윤정·이도현 뭉쳤다…‘남벌’ 촬영 돌입](https://www.sportsworldi.com/newsView/20261229510025) · 스포츠월드 · 내용은 원문 보도 기준
+- ['SM 소속 배우' 조준영, '남벌' 캐스팅&hellip;이병헌&middot;고윤정과 호흡](https://mydaily.co.kr/page/view/2026122910015581074) · 마이데일리 · 내용은 원문 보도 기준
+- [［공식］ 이병헌&rarr;고윤정 초호화 캐스팅&hellip;'남벌' 23일 크랭크인](https://mydaily.co.kr/page/view/2026122908222246289) · 마이데일리 · 내용은 원문 보도 기준
