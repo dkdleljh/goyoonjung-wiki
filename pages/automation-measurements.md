@@ -11,7 +11,7 @@
 | avg_execution_seconds | 22.86 |
 | execution_p95_seconds | 85.82 |
 | fast_run_success_percent | 0.31 |
-| oldest_source_success_age_minutes | 55018.2 |
+| oldest_source_success_age_minutes | 55470.4 |
 | monitored_sources | 77 |
 | recall | 미측정 |
 | precision | 미측정 |
