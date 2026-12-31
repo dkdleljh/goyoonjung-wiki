@@ -1,10 +1,17 @@
 # Candidate Pool (auto)
 
-> Updated: 2026-12-30 10:58 (Asia/Seoul)
+> Updated: 2026-12-31 10:49 (Asia/Seoul)
 
 B 등급 도메인 링크 보관소입니다. 자동 승격하지 않으며 수동 검증 대상으로만 유지합니다.
 
 ## Items
+- 2026-12-31 · grade=B · YOUTUBE_CLIPS · [[펀덱스어워드 2026] OTT 오리지널 드라마 여자 주연 | 고윤정 | 이 사랑 통역 되나요? | 수상 소감 - YouTube](https://www.youtube.com/watch?v=CaHTudKJa74)
+- 2026-12-31 · grade=B · YOUTUBE_CLIPS · [고윤정의 건강한 멘탈 비결 | 일상 속 심리학 #심리학 - YouTube](https://www.youtube.com/watch?v=vgxoxYsgeCE)
+- 2026-12-31 · grade=B · YOUTUBE_CLIPS · [커플이라 말했는데 주변반응 #고윤정 - YouTube](https://www.youtube.com/watch?v=dlL0pc0uxdQ)
+- 2026-12-31 · grade=B · YOUTUBE_CLIPS · [고윤정 대답 한번에 장도연이 말 바꾼 이유?ㅋㅋ #고윤정 #장도연 - YouTube](https://www.youtube.com/watch?v=uzH4joLIzwI)
+- 2026-12-31 · grade=B · YOUTUBE_CLIPS · ['품위 있게' 부탁한 고윤정에게 김선호가 한 행동 - YouTube](https://www.youtube.com/watch?v=_6RMcMes8FA)
+- 2026-12-31 · grade=B · YOUTUBE_CLIPS · [엄마가 수학 선생님인데 "수학 싫어해요"ㅋㅋㅋ｜고윤정 웃긴 순간 모음 - YouTube](https://www.youtube.com/watch?v=EjA9QScw2HM)
+- 2026-12-31 · grade=B · YOUTUBE_CLIPS · [고윤정이 “장욱이”를 외치자 이재욱에게 떨어진 세 글자 미션 | 고윤정 하이라이트4 - YouTube](https://www.youtube.com/watch?v=Bv_6t39HnvY)
 - 2026-12-28 · grade=B · YOUTUBE_CLIPS · [필터 없이 말하는 고윤정 TOP5 - YouTube](https://www.youtube.com/watch?v=6VGcip-TnsI)
 - 2026-12-28 · grade=B · YOUTUBE_CLIPS · [어릴 때 발레까지 배운 고윤정에게 가족이 한 말ㅋㅋㅋ - YouTube](https://www.youtube.com/watch?v=VBRWQjCl6BE)
 - 2026-12-28 · grade=B · YOUTUBE_CLIPS · [외국어는 맞히는데 루트에서 멈춘 고윤정ㅋㅋ - YouTube](https://www.youtube.com/watch?v=nS3Vl9El-9c)

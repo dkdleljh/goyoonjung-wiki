@@ -1,47 +1,47 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-30 10:57 (Asia/Seoul)
+> Updated: 2026-12-31 10:48 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2656
-- S: 262
-- A: 1362
-- B: 621
-- BLOCK: 411
+- total_urls: 2662
+- S: 263
+- A: 1373
+- B: 620
+- BLOCK: 406
 
 ## Top Hosts
 | host | urls | grade_counts |
 |---|---|---|
-| youtube.com | 537 | B:537 |
-| marieclairekorea.com | 131 | A:131 |
-| starnewskorea.com | 131 | A:131 |
-| kstar.kbs.co.kr | 124 | S:124 |
-| harpersbazaar.co.kr | 107 | A:107 |
-| google.com | 105 | BLOCK:105 |
-| elle.co.kr | 99 | A:99 |
-| cosmopolitan.co.kr | 72 | A:72 |
+| youtube.com | 536 | B:536 |
+| starnewskorea.com | 132 | A:132 |
+| marieclairekorea.com | 129 | A:129 |
+| kstar.kbs.co.kr | 123 | S:123 |
+| harpersbazaar.co.kr | 105 | A:105 |
+| google.com | 96 | BLOCK:96 |
+| elle.co.kr | 94 | A:94 |
+| cosmopolitan.co.kr | 74 | A:74 |
 | maa.co.kr | 71 | BLOCK:71 |
+| biz.chosun.com | 70 | A:70 |
 | vogue.co.kr | 69 | A:69 |
 | youtu.be | 64 | B:64 |
-| biz.chosun.com | 64 | A:64 |
 | wkorea.com | 53 | A:53 |
 | mydaily.co.kr | 45 | A:45 |
-| mk.co.kr | 45 | A:45 |
-| v.daum.net | 42 | A:42 |
-| chosun.com | 39 | A:39 |
-| osen.co.kr | 37 | A:37 |
+| mk.co.kr | 44 | A:44 |
+| chosun.com | 43 | A:43 |
+| v.daum.net | 38 | A:38 |
+| osen.co.kr | 35 | A:35 |
+| topstarnews.net | 30 | A:30 |
 | xportsnews.com | 29 | A:29 |
+| dkdleljh.github.io | 27 | BLOCK:27 |
 | news.jtbc.co.kr | 27 | S:27 |
 | news.sbs.co.kr | 27 | S:27 |
-| topstarnews.net | 26 | A:26 |
+| sportschosun.com | 25 | A:25 |
 | esquirekorea.co.kr | 25 | A:25 |
-| dkdleljh.github.io | 24 | BLOCK:24 |
-| enews.imbc.com | 23 | A:23 |
-| allurekorea.com | 23 | A:23 |
-| tving.com | 22 | S:22 |
-| tvn.cjenm.com | 22 | S:22 |
-| sportschosun.com | 22 | A:22 |
-| news1.kr | 21 | A:21 |
+| enews.imbc.com | 24 | A:24 |
+| allurekorea.com | 24 | A:24 |
+| tving.com | 23 | S:23 |
+| tvn.cjenm.com | 23 | S:23 |
+| instagram.com | 20 | B:20 |
 
 ## Policy
 - S/A 출처는 자동 반영 후보입니다.

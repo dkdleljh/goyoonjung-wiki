@@ -1,11 +1,11 @@
 # Operational Scorecard (auto)
 
-> Updated: 2026-12-30 (Asia/Seoul)
+> Updated: 2026-12-31 (Asia/Seoul)
 
 ## Snapshot
 - pages_total: 124
-- urls_total(markdown): 1386
-- seen_urls(db): 820
+- urls_total(markdown): 1404
+- seen_urls(db): 833
 - allowlist_domains: 105
 - google_news_sites: 40
 - google_news_queries(lines): 20
@@ -29,12 +29,12 @@
 - observability: 100  (status/daily/lint reports)
 - runtime_guards: 100  (file presence only; does not prove deployment)
 
-### C. Content scale heuristic: **79/100**
+### C. Content scale heuristic: **80/100**
 
-- C_current: 79  (actual accumulated scale (grows over time))
+- C_current: 80  (actual accumulated scale (grows over time))
 - C_capacity: 100  (system capacity / coverage potential)
-- urls_total: 1386  (unique Markdown URLs, not independent facts)
-- seen_urls_db: 820  (dedupe DB size)
+- urls_total: 1404  (unique Markdown URLs, not independent facts)
+- seen_urls_db: 833  (dedupe DB size)
 - source_width: 100  (allowlist/sites/queries/yt)
 - work_pages: 17  (pages/works/*.md)
 - i18n: 100  (i18n query support)
@@ -49,10 +49,10 @@
 
 ## Top URL-heavy pages (top 10)
 - 364: pages/reviewed-news.md
-- 238: pages/link-health.md
+- 233: pages/link-health.md
 - 213: pages/pictorials/editorial.md
-- 202: pages/promotion-queue.md
-- 149: pages/candidate-pool.md
+- 206: pages/promotion-queue.md
+- 156: pages/candidate-pool.md
 - 130: pages/verification-queue.md
 - 129: pages/youtube-archive.md
 - 125: pages/pictorials/by-year.md

@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-30 10:57 (Asia/Seoul)
+> Updated: 2026-12-31 10:48 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,12 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2026-12-31 · grade=A · WORKS · [이병헌X이동욱X고윤정에 우즈까지..무협 액션 '남벌' 마침내 첫 삽 떴다 - 조선일보](https://www.chosun.com/entertainments/movie/2026/12/29/GQ4WKMBQGBSWENBWGA3WGM3FGQ)
+- 2026-12-31 · grade=A · 텐아시아 · [고윤정·수지 연이어 만나더니…김선호, 이번엔 김윤석과 손잡고 파격 변신 ('의원님이') - 텐아시아](https://www.tenasia.co.kr/article/2026123099874)
+- 2026-12-30 · grade=A · EN_ALL · [Lee Byung-hun, Lee Dong-wook, Go Youn-jung and Even WOODZ... Martial Arts Action Film 'Nambol' Finally Gets Underway - 스포츠조선](https://www.sportschosun.com/en/movie/2026-12-29/202612290100164990012342)
+- 2026-12-30 · grade=A · EN_ALL · [Southward Expedition Script Reading Draws Attention With Dream Cast - 조선일보](https://www.chosun.com/english/kpop-culture-en/2026/12/29/6O26GIDSXNGADPK6IRK6NODVUI)
+- 2026-12-30 · grade=A · EN_ALL · [Lee Byung-hun and Lee Dongwook lead star-studded historical action film Nambeol - Chosunbiz](https://biz.chosun.com/en/en-entertainment/2026/12/29/XTMUR77BBJE27FSUFNLFMXZZ2A)
+- 2026-12-30 · grade=A · EN_ALL · [Lee Byung-hun, Lee Dong-wook, Go Youn-jung Lead 'Southern Expedition' - 조선일보](https://www.chosun.com/english/kpop-culture-en/2026/12/29/C2CLIFMQR5F3BPBCLD6JBVINWI)
 - 2026-12-30 · grade=A · JA_CAST · [「映画授賞式？」イ・ビョンホンらにウッズも『南伐』台本読み合わせ話題 - 조선일보](https://www.chosun.com/jp-entame/entame-topics/2026/12/29/43R66LUXZNHT7NP6ZZFTCGIO4U)
 - 2026-12-30 · grade=A · JA_CAST · [【公式】イ・サンイ、映画『ナムボル』出演決定 朝鮮初期が舞台の武侠アクション - 스타뉴스](https://www.starnewskorea.com/ja/movie/2026/12/29/2026122909053574829)
 - 2026-12-30 · grade=A · iMBC 연예 · [[포토] 리센느 제나, 신라 고윤정 - iMBC 연예](https://enews.imbc.com/M/Detail/529869)
@@ -205,5 +211,3 @@
 - 2026-10-19 · grade=A · 세계일보 · [고윤정, 10년 전 대학 축제 주점 포스터 등장…이미 여신 비주얼 "당연히 만석" - 세계일보](https://segye.com/ampView/20261019503806)
 - 2026-10-18 · grade=A · OSEN · [고윤정, 서울여대 모세의 기적 납득..주점 포스터 한장에 '성형설' 종결 [Oh!쎈 이슈] - OSEN](http://www.osen.co.kr/article/G1112894851)
 - 2026-10-18 · grade=A · VARIETY_WORK · [내셔널지오그래픽, 허남준 모델 발탁…고윤정과 캠페인 영상 공개 - 아이뉴스24](http://www.inews24.com/view/2008864)
-- 2026-10-18 · grade=A · FASHION · [고윤정, 파리에 화보 찍으러 갔나…막 찍어도 ‘레전드 미모’ - 매일경제](https://mk.co.kr/amp/12162117)
-- 2026-10-12 · grade=A · AWARDS · [고윤정, 현시점 K-예쁨 대표 배우 [엔터포커싱] - 아이뉴스24](http://www.inews24.com/view/1991164)
