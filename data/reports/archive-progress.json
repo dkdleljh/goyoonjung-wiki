@@ -43,9 +43,9 @@
   },
   "ELLE Korea": {
     "page": 6,
-    "checked_at": "2026-12-25T14:06:27.004326+00:00",
-    "next_scan": "2026-12-25T14:06:27.004326+00:00",
-    "status": "in_progress",
+    "checked_at": "2026-12-31T21:56:06.742756+00:00",
+    "next_scan": "2026-12-31T22:56:06.742756+00:00",
+    "status": "retry_pending",
     "fingerprints": [
       "55bffeb6f7e3b167836a7d37187cac50ff54ef734addd4d33cae9c4300fdc494",
       "921c791e1a13890d49192b3b102b2be944d15510032f96d1f389881f1b8dea10",
@@ -86,16 +86,17 @@
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
   },
   "Harper’s BAZAAR Korea": {
-    "page": 6,
-    "checked_at": "2026-12-25T14:06:27.004326+00:00",
-    "next_scan": "2026-12-25T14:06:27.004326+00:00",
+    "page": 7,
+    "checked_at": "2026-12-31T21:56:06.742756+00:00",
+    "next_scan": "2026-12-31T21:56:06.742756+00:00",
     "status": "in_progress",
     "fingerprints": [
       "8c45249a7c3edd1d2e9b84f2ea826862aa623c16c0880be5477714a0481e736d",
       "8cb16dcef8a28872acb5e2ce766d218c4c12f6735e44b4af8d79524fec034e5c",
       "44b367ae0798f87059c4d9917fdabc1c7d6310ef37017ea8a9e876e56188e80c",
       "61940a01fa4b8915e63aeb4f16c632a6238dd1cf821c3dfa85fc7242a84ba387",
-      "886e417f0e0285cd6840ab9bb5a72be9435f3f26381b0a99a78cd913aff75a3e"
+      "886e417f0e0285cd6840ab9bb5a72be9435f3f26381b0a99a78cd913aff75a3e",
+      "cecef0325fe083b4908b6a919224aa8552be1d58783c00912ec63e6183ccd624"
     ],
     "items_added": 39,
     "years_observed": [],
@@ -147,17 +148,11 @@
     "coverage": "검색으로 관측한 범위이며 과거 전체 수집 완료를 의미하지 않음"
   },
   "Vogue Korea": {
-    "page": 6,
-    "checked_at": "2026-12-25T14:06:27.004326+00:00",
-    "next_scan": "2026-12-25T14:06:27.004326+00:00",
-    "status": "in_progress",
-    "fingerprints": [
-      "52d784334718d72deb873bc37304c36c793473ac7e8ceb0688a6277800a99d9b",
-      "e1f38f15e062dc3fd7fc309ba81a7f0966223babda85e785ac516b1c5848075c",
-      "f119b7433419fba7b567b44add78d5faaf2a9f11fb2657aeebe71139e8a56bd8",
-      "c2c05de761c7fe2f51271d39690d362799198dead74f3c5b1983634998cd2b4a",
-      "e4cc5c0faada07bfecade9cc03f9c6ca75938c759020c5de4a183e62306d4508"
-    ],
+    "page": 1,
+    "checked_at": "2026-12-31T21:56:06.742756+00:00",
+    "next_scan": "2027-01-07T21:56:06.742756+00:00",
+    "status": "pagination_unavailable",
+    "fingerprints": [],
     "items_added": 9,
     "years_observed": [
       2021,
