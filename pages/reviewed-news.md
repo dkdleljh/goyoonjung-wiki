@@ -369,3 +369,8 @@
 - [이병헌·이동욱·고윤정·이도현 뭉쳤다…‘남벌’ 촬영 돌입](https://www.sportsworldi.com/newsView/20261229510025) · 스포츠월드 · 내용은 원문 보도 기준
 - ['SM 소속 배우' 조준영, '남벌' 캐스팅&hellip;이병헌&middot;고윤정과 호흡](https://mydaily.co.kr/page/view/2026122910015581074) · 마이데일리 · 내용은 원문 보도 기준
 - [［공식］ 이병헌&rarr;고윤정 초호화 캐스팅&hellip;'남벌' 23일 크랭크인](https://mydaily.co.kr/page/view/2026122908222246289) · 마이데일리 · 내용은 원문 보도 기준
+- ['기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 ［공식］](https://www.osen.co.kr/article/G1112930593) · OSEN · 내용은 원문 보도 기준
+- ["상 감사하다 휴우.." '태도논란' 정준원, 한숨 수차례..'바들바들' 고윤정도 재소환［핫피플］](https://www.osen.co.kr/article/G1112930545) · OSEN · 내용은 원문 보도 기준
+- [이병헌X이동욱X고윤정에 우즈까지..무협 액션 '남벌' 마침내 첫 삽 떴다](https://www.chosun.com/entertainments/movie/2026/12/29/GQ4WKMBQGBSWENBWGA3WGM3FGQ) · WORKS · 내용은 원문 보도 기준
+- [고윤정·수지 연이어 만나더니…김선호, 이번엔 김윤석과 손잡고 파격 변신 ('의원님이') | 텐아시아](https://www.tenasia.co.kr/article/2026123099874) · 텐아시아 · 내용은 원문 보도 기준
+- [Lee Byung-hun, Lee Dong-wook, Go Youn-jung and Even WOODZ... Martial Arts Action Film 'Nambol' Finally Gets Underway](https://www.sportschosun.com/en/movie/2026-12-29/202612290100164990012342) · EN_ALL · 내용은 원문 보도 기준
