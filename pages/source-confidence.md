@@ -1,11 +1,11 @@
 # Source Confidence Report (auto)
 
-> Updated: 2026-12-31 10:48 (Asia/Seoul)
+> Updated: 2027-01-01 10:59 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2662
+- total_urls: 2667
 - S: 263
-- A: 1373
+- A: 1378
 - B: 620
 - BLOCK: 406
 
@@ -27,9 +27,9 @@
 | wkorea.com | 53 | A:53 |
 | mydaily.co.kr | 45 | A:45 |
 | mk.co.kr | 44 | A:44 |
-| chosun.com | 43 | A:43 |
+| chosun.com | 44 | A:44 |
 | v.daum.net | 38 | A:38 |
-| osen.co.kr | 35 | A:35 |
+| osen.co.kr | 37 | A:37 |
 | topstarnews.net | 30 | A:30 |
 | xportsnews.com | 29 | A:29 |
 | dkdleljh.github.io | 27 | BLOCK:27 |

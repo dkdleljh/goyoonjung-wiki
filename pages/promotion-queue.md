@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2026-12-31 10:48 (Asia/Seoul)
+> Updated: 2027-01-01 10:58 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,10 +11,10 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
-- 2026-12-31 · grade=A · WORKS · [이병헌X이동욱X고윤정에 우즈까지..무협 액션 '남벌' 마침내 첫 삽 떴다 - 조선일보](https://www.chosun.com/entertainments/movie/2026/12/29/GQ4WKMBQGBSWENBWGA3WGM3FGQ)
-- 2026-12-31 · grade=A · 텐아시아 · [고윤정·수지 연이어 만나더니…김선호, 이번엔 김윤석과 손잡고 파격 변신 ('의원님이') - 텐아시아](https://www.tenasia.co.kr/article/2026123099874)
-- 2026-12-30 · grade=A · EN_ALL · [Lee Byung-hun, Lee Dong-wook, Go Youn-jung and Even WOODZ... Martial Arts Action Film 'Nambol' Finally Gets Underway - 스포츠조선](https://www.sportschosun.com/en/movie/2026-12-29/202612290100164990012342)
-- 2026-12-30 · grade=A · EN_ALL · [Southward Expedition Script Reading Draws Attention With Dream Cast - 조선일보](https://www.chosun.com/english/kpop-culture-en/2026/12/29/6O26GIDSXNGADPK6IRK6NODVUI)
+- 2027-01-01 · grade=A · 싱글리스트 · [방탄소년단, 새해 첫 광고모델 브랜드평판 1위…'남벌' 고윤정 3위 - 싱글리스트](https://www.slist.kr/news/articleView.html?idxno=794120)
+- 2026-12-31 · grade=A · JA_ALL · [『パラサイト』チョン・ヒョンジュン、『南伐』でコ・ユンジョンの弟役 - 조선일보](https://www.chosun.com/jp-entame/entame-topics/2026/12/31/OHDYLJA6KND7VLT3DTJHEWPBBE)
+- 2026-12-31 · grade=A · JA_ALL · [「態度論争」チョン・ジュンウォン、授賞式で何度も息を整え…「震えた」コ・ユンジョンも再注目 - 조선일보](https://www.chosun.com/jp-entame/entame-topics/2026/12/31/3H5EIFQBXVDETL6PCLYTW3AUZM)
+- 2026-12-31 · grade=A · 싱글리스트 · [‘기생충’ 다송이 정현준, ‘남벌’ 고윤정 동생 변신 - 싱글리스트](https://www.slist.kr/news/articleView.html?idxno=793979)
 - 2026-12-30 · grade=A · EN_ALL · [Lee Byung-hun and Lee Dongwook lead star-studded historical action film Nambeol - Chosunbiz](https://biz.chosun.com/en/en-entertainment/2026/12/29/XTMUR77BBJE27FSUFNLFMXZZ2A)
 - 2026-12-30 · grade=A · EN_ALL · [Lee Byung-hun, Lee Dong-wook, Go Youn-jung Lead 'Southern Expedition' - 조선일보](https://www.chosun.com/english/kpop-culture-en/2026/12/29/C2CLIFMQR5F3BPBCLD6JBVINWI)
 - 2026-12-30 · grade=A · JA_CAST · [「映画授賞式？」イ・ビョンホンらにウッズも『南伐』台本読み合わせ話題 - 조선일보](https://www.chosun.com/jp-entame/entame-topics/2026/12/29/43R66LUXZNHT7NP6ZZFTCGIO4U)
