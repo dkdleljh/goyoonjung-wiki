@@ -1,6 +1,6 @@
 # Facts Index (auto)
 
-> Updated: 2027-01-01 10:59 (Asia/Seoul)
+> Updated: 2027-01-01 20:22 (Asia/Seoul)
 
 ## 목적
 - Markdown에 흩어진 주요 사실을 구조화 데이터로 추출한 결과입니다.
