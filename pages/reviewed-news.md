@@ -374,3 +374,7 @@
 - [이병헌X이동욱X고윤정에 우즈까지..무협 액션 '남벌' 마침내 첫 삽 떴다](https://www.chosun.com/entertainments/movie/2026/12/29/GQ4WKMBQGBSWENBWGA3WGM3FGQ) · WORKS · 내용은 원문 보도 기준
 - [고윤정·수지 연이어 만나더니…김선호, 이번엔 김윤석과 손잡고 파격 변신 ('의원님이') | 텐아시아](https://www.tenasia.co.kr/article/2026123099874) · 텐아시아 · 내용은 원문 보도 기준
 - [Lee Byung-hun, Lee Dong-wook, Go Youn-jung and Even WOODZ... Martial Arts Action Film 'Nambol' Finally Gets Underway](https://www.sportschosun.com/en/movie/2026-12-29/202612290100164990012342) · EN_ALL · 내용은 원문 보도 기준
+- [Jeong Hyeon-jun Joins Martial Arts Film Nambeol as Go Youn-jung's Brother](https://www.chosun.com/english/kpop-culture-en/2026/12/31/I6KX52XG3FFTFKXUWUQ4OPLSWY) · EN_ALL · 내용은 원문 보도 기준
+- [Jung Hyun-joon joins martial arts film ‘Nambeol’ as Go Youn-jung’s brother](https://biz.chosun.com/en/en-entertainment/2026/12/31/C3BHKYJKDZFDHGPNIQQR7DNFVQ) · EN_ALL · 내용은 원문 보도 기준
+- [방탄소년단, 새해 첫 광고모델 브랜드평판 1위…'남벌' 고윤정 3위](https://www.slist.kr/news/articleView.html?idxno=794120) · 싱글리스트 · 내용은 원문 보도 기준
+- [『パラサイト』チョン・ヒョンジュン、『南伐』でコ・ユンジョンの弟役](https://www.chosun.com/jp-entame/entame-topics/2026/12/31/OHDYLJA6KND7VLT3DTJHEWPBBE) · JA_ALL · 내용은 원문 보도 기준

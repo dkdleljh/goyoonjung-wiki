@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T03:57:10+09:00",
+  "checked_at": "2027-01-02T16:51:09+09:00",
   "status": "failed",
   "sources": [
     {
@@ -15,20 +15,18 @@
       ],
       "checked_at": "2027-01-02T03:57:10+09:00",
       "last_success": null,
-      "consecutive_failures": 4058
+      "consecutive_failures": 4058,
+      "deferred": true
     },
     {
       "name": "CJ ENM",
       "url": "https://www.cjenm.com/ko/news/",
       "scope": "official search + original page",
-      "status": "success",
-      "fetched": 0,
-      "index_checked": true,
-      "matched": 0,
-      "warnings": [],
-      "checked_at": "2027-01-02T03:57:10+09:00",
+      "status": "failed",
+      "error": "HTTP 503",
+      "checked_at": "2027-01-02T16:51:09+09:00",
       "last_success": "2027-01-02T03:57:10+09:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "name": "Chanel",
@@ -43,113 +41,88 @@
       ],
       "checked_at": "2027-01-02T03:57:10+09:00",
       "last_success": null,
-      "consecutive_failures": 4058
+      "consecutive_failures": 4058,
+      "deferred": true
     },
     {
       "name": "Disney",
       "url": "https://thewaltdisneycompany.com/news/",
       "scope": "official search + original page",
-      "status": "success",
-      "fetched": 0,
-      "index_checked": true,
-      "matched": 0,
-      "warnings": [],
-      "checked_at": "2027-01-02T03:57:10+09:00",
+      "status": "failed",
+      "error": "HTTP 503",
+      "checked_at": "2027-01-02T16:51:09+09:00",
       "last_success": "2027-01-02T03:57:10+09:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "name": "Goodal",
       "url": "https://clubclio.co.kr/shop/brandsList/121733000000000/brand/3",
       "scope": "official search + original page",
-      "status": "success",
-      "fetched": 0,
-      "index_checked": true,
-      "matched": 0,
-      "warnings": [],
-      "checked_at": "2027-01-02T03:57:10+09:00",
+      "status": "failed",
+      "error": "HTTP 503",
+      "checked_at": "2027-01-02T16:51:09+09:00",
       "last_success": "2027-01-02T03:57:10+09:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "name": "JTBC",
       "url": "https://tv.jtbc.co.kr/",
       "scope": "official search + original page",
-      "status": "success",
-      "fetched": 1,
-      "index_checked": true,
-      "matched": 1,
-      "warnings": [],
-      "checked_at": "2027-01-02T03:57:10+09:00",
+      "status": "failed",
+      "error": "HTTP 503",
+      "checked_at": "2027-01-02T16:51:09+09:00",
       "last_success": "2027-01-02T03:57:10+09:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "name": "Netflix",
       "url": "https://about.netflix.com/ko",
       "scope": "official search + original page",
-      "status": "success",
-      "fetched": 1,
-      "index_checked": true,
-      "matched": 0,
-      "warnings": [],
-      "checked_at": "2027-01-02T03:57:10+09:00",
+      "status": "failed",
+      "error": "HTTP 503",
+      "checked_at": "2027-01-02T16:51:09+09:00",
       "last_success": "2027-01-02T03:57:10+09:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "name": "Penshoppe",
       "url": "https://www.penshoppe.com/",
       "scope": "official search + original page",
       "status": "failed",
-      "fetched": 0,
-      "index_checked": false,
-      "matched": 0,
-      "warnings": [
-        "Index unavailable: HTTP 403"
-      ],
-      "checked_at": "2027-01-02T03:57:10+09:00",
+      "error": "HTTP 503",
+      "checked_at": "2027-01-02T16:51:09+09:00",
       "last_success": "2027-01-01T20:22:04+09:00",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     {
       "name": "TVING",
       "url": "https://www.tving.com/",
       "scope": "official search + original page",
-      "status": "success",
-      "fetched": 0,
-      "index_checked": true,
-      "matched": 0,
-      "warnings": [],
-      "checked_at": "2027-01-02T03:57:10+09:00",
+      "status": "failed",
+      "error": "HTTP 503",
+      "checked_at": "2027-01-02T16:51:09+09:00",
       "last_success": "2027-01-02T03:57:10+09:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "name": "tvN",
       "url": "https://tvn.cjenm.com/ko/",
       "scope": "official search + original page",
-      "status": "success",
-      "fetched": 1,
-      "index_checked": true,
-      "matched": 0,
-      "warnings": [],
-      "checked_at": "2027-01-02T03:57:10+09:00",
+      "status": "failed",
+      "error": "HTTP 503",
+      "checked_at": "2027-01-02T16:51:09+09:00",
       "last_success": "2027-01-02T03:57:10+09:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "name": "백상예술대상",
       "url": "https://www.baeksangawards.co.kr/",
       "scope": "official search + original page",
-      "status": "success",
-      "fetched": 0,
-      "index_checked": true,
-      "matched": 0,
-      "warnings": [],
-      "checked_at": "2027-01-02T03:57:10+09:00",
+      "status": "failed",
+      "error": "HTTP 503",
+      "checked_at": "2027-01-02T16:51:09+09:00",
       "last_success": "2027-01-02T03:57:10+09:00",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "name": "청룡시리즈어워즈",
@@ -164,7 +137,8 @@
       ],
       "checked_at": "2027-01-02T03:57:10+09:00",
       "last_success": "2026-11-22T06:00:26+09:00",
-      "consecutive_failures": 42
+      "consecutive_failures": 42,
+      "deferred": true
     }
   ]
 }
