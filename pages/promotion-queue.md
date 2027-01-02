@@ -1,6 +1,6 @@
 # Promotion Queue (auto)
 
-> Updated: 2027-01-01 10:58 (Asia/Seoul)
+> Updated: 2027-01-02 11:04 (Asia/Seoul)
 
 ## 대상(승격/정리 필요)
 - 2026-02-16 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/appearances.md · https://www.sportschosun.com/entertainment/2026-02-16/202602160100103840007177
@@ -11,6 +11,10 @@
 - 2026-10-12 · 보도(2차) 오래됨 → 공식/원문 승격 필요 · pages/filmography.md · https://news.sbs.co.kr/news/endPage.do?news_id=N1008665295
 
 ## 도메인 A 등급 후보(자동 수집)
+- 2027-01-02 · grade=A · EN_ALL · [Jeong Hyeon-jun Joins Martial Arts Film Nambeol as Go Youn-jung's Brother - 조선일보](https://www.chosun.com/english/kpop-culture-en/2026/12/31/I6KX52XG3FFTFKXUWUQ4OPLSWY)
+- 2027-01-02 · grade=A · EN_ALL · [Jung Hyun-joon joins martial arts film ‘Nambeol’ as Go Youn-jung’s brother - Chosunbiz](https://biz.chosun.com/en/en-entertainment/2026/12/31/C3BHKYJKDZFDHGPNIQQR7DNFVQ)
+- 2027-01-02 · grade=A · EN_ALL · [Jeong Jun-won Panting Through Acceptance Speech at MBC Drama Awards - 조선일보](https://www.chosun.com/english/kpop-culture-en/2026/12/31/DINQF6BNNRCLRFPACJX22PGE2E)
+- 2027-01-02 · grade=A · EN_ALL · [Jung Jun-won’s nervous awards speech revives discussion of his attitude controversy - Chosunbiz](https://biz.chosun.com/en/en-entertainment/2026/12/31/CDPG2YOIDVAC5C4Y7LZNIO2ZFQ)
 - 2027-01-01 · grade=A · 싱글리스트 · [방탄소년단, 새해 첫 광고모델 브랜드평판 1위…'남벌' 고윤정 3위 - 싱글리스트](https://www.slist.kr/news/articleView.html?idxno=794120)
 - 2026-12-31 · grade=A · JA_ALL · [『パラサイト』チョン・ヒョンジュン、『南伐』でコ・ユンジョンの弟役 - 조선일보](https://www.chosun.com/jp-entame/entame-topics/2026/12/31/OHDYLJA6KND7VLT3DTJHEWPBBE)
 - 2026-12-31 · grade=A · JA_ALL · [「態度論争」チョン・ジュンウォン、授賞式で何度も息を整え…「震えた」コ・ユンジョンも再注目 - 조선일보](https://www.chosun.com/jp-entame/entame-topics/2026/12/31/3H5EIFQBXVDETL6PCLYTW3AUZM)
@@ -207,7 +211,3 @@
 - 2026-11-05 · grade=A · WORKS · [고윤정, 한 손에 쌈 들고 오물오물…먹방 중에도 무결점 미모 - 매일경제](https://mk.co.kr/amp/12198087)
 - 2026-10-20 · grade=A · 매일경제 · [고윤정 “‘무빙2’ 가슴 웅장해져...몸이 희수 기억” [화보] - 매일경제](https://mk.co.kr/amp/12180324)
 - 2026-10-19 · grade=A · 매일경제 · [고윤정, 대학 시절부터 ‘얼굴 천재’...10년 전 포스터에 “역시 모세의 기적” [MK★이슈] - 매일경제](https://mk.co.kr/amp/12179279)
-- 2026-10-19 · grade=A · 매일경제 · [“만석은 당연”…고윤정, 10년 전 대학축제 뒤집은 ‘미대 여신’ 시절 - 매일경제](https://mk.co.kr/amp/12179236)
-- 2026-10-19 · grade=A · 세계일보 · [고윤정, 10년 전 대학 축제 주점 포스터 등장…이미 여신 비주얼 "당연히 만석" - 세계일보](https://segye.com/ampView/20261019503806)
-- 2026-10-18 · grade=A · OSEN · [고윤정, 서울여대 모세의 기적 납득..주점 포스터 한장에 '성형설' 종결 [Oh!쎈 이슈] - OSEN](http://www.osen.co.kr/article/G1112894851)
-- 2026-10-18 · grade=A · VARIETY_WORK · [내셔널지오그래픽, 허남준 모델 발탁…고윤정과 캠페인 영상 공개 - 아이뉴스24](http://www.inews24.com/view/2008864)

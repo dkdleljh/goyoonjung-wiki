@@ -1,9 +1,9 @@
 {
   "kind": "daily",
   "executor": "github-actions",
-  "started_at": "2027-01-01T01:53:26+00:00",
-  "timestamp": "2027-01-01T01:59:44.060897+00:00",
-  "duration_seconds": 378.06,
+  "started_at": "2027-01-02T01:57:06+00:00",
+  "timestamp": "2027-01-02T02:05:31.602944+00:00",
+  "duration_seconds": 505.6,
   "status": "partial",
   "steps": [
     {
@@ -120,7 +120,7 @@
     },
     {
       "name": "RC_PORTAL_NEWS",
-      "returncode": 0
+      "returncode": 1
     },
     {
       "name": "RC_PROMOTE_APP",

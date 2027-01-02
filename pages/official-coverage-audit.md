@@ -1,6 +1,6 @@
 # Official Coverage Audit (auto)
 
-> Updated: 2027-01-01 10:59 (Asia/Seoul)
+> Updated: 2027-01-02 11:05 (Asia/Seoul)
 
 ## Scores
 - official_work_sync: **측정 불가 (기준 출처 수집 종료)**
@@ -16,7 +16,7 @@
 ## Critical Verification Debt
 - unresolved_awards: 11
 - unresolved_profile: 2
-- unresolved_sns: 1
+- unresolved_sns: 2
 - verification_queue_items: 301
 
 ## Future Coverage

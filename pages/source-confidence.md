@@ -1,46 +1,46 @@
 # Source Confidence Report (auto)
 
-> Updated: 2027-01-01 10:59 (Asia/Seoul)
+> Updated: 2027-01-02 11:04 (Asia/Seoul)
 
 ## Summary
-- total_urls: 2667
-- S: 263
-- A: 1378
-- B: 620
+- total_urls: 2668
+- S: 267
+- A: 1374
+- B: 621
 - BLOCK: 406
 
 ## Top Hosts
 | host | urls | grade_counts |
 |---|---|---|
-| youtube.com | 536 | B:536 |
-| starnewskorea.com | 132 | A:132 |
-| marieclairekorea.com | 129 | A:129 |
-| kstar.kbs.co.kr | 123 | S:123 |
-| harpersbazaar.co.kr | 105 | A:105 |
-| google.com | 96 | BLOCK:96 |
-| elle.co.kr | 94 | A:94 |
-| cosmopolitan.co.kr | 74 | A:74 |
+| youtube.com | 537 | B:537 |
+| starnewskorea.com | 143 | A:143 |
+| marieclairekorea.com | 136 | A:136 |
+| kstar.kbs.co.kr | 124 | S:124 |
+| harpersbazaar.co.kr | 104 | A:104 |
+| google.com | 100 | BLOCK:100 |
+| elle.co.kr | 92 | A:92 |
+| vogue.co.kr | 73 | A:73 |
 | maa.co.kr | 71 | BLOCK:71 |
 | biz.chosun.com | 70 | A:70 |
-| vogue.co.kr | 69 | A:69 |
+| cosmopolitan.co.kr | 68 | A:68 |
 | youtu.be | 64 | B:64 |
-| wkorea.com | 53 | A:53 |
+| wkorea.com | 52 | A:52 |
+| chosun.com | 47 | A:47 |
 | mydaily.co.kr | 45 | A:45 |
-| mk.co.kr | 44 | A:44 |
-| chosun.com | 44 | A:44 |
-| v.daum.net | 38 | A:38 |
-| osen.co.kr | 37 | A:37 |
-| topstarnews.net | 30 | A:30 |
-| xportsnews.com | 29 | A:29 |
-| dkdleljh.github.io | 27 | BLOCK:27 |
-| news.jtbc.co.kr | 27 | S:27 |
-| news.sbs.co.kr | 27 | S:27 |
-| sportschosun.com | 25 | A:25 |
-| esquirekorea.co.kr | 25 | A:25 |
-| enews.imbc.com | 24 | A:24 |
-| allurekorea.com | 24 | A:24 |
-| tving.com | 23 | S:23 |
-| tvn.cjenm.com | 23 | S:23 |
+| mk.co.kr | 40 | A:40 |
+| v.daum.net | 40 | A:40 |
+| osen.co.kr | 35 | A:35 |
+| news.jtbc.co.kr | 28 | S:28 |
+| news.sbs.co.kr | 28 | S:28 |
+| xportsnews.com | 28 | A:28 |
+| tvn.cjenm.com | 24 | S:24 |
+| dkdleljh.github.io | 24 | BLOCK:24 |
+| esquirekorea.co.kr | 24 | A:24 |
+| topstarnews.net | 24 | A:24 |
+| enews.imbc.com | 23 | A:23 |
+| tving.com | 22 | S:22 |
+| sportschosun.com | 22 | A:22 |
+| allurekorea.com | 22 | A:22 |
 | instagram.com | 20 | B:20 |
 
 ## Policy
